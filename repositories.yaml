@@ -2312,6 +2312,7 @@ categories:
             description: "Monitors servers, networks, and applications"
           - url: https://github.com/louislam/uptime-kuma
             description: "Checks uptime of sites and services, with a status page"
+          - url: https://github.com/NikKurkov/sitewatcher
           - url: https://github.com/TwiN/gatus
             description: "Health checks with a status page"
           - url: https://github.com/openstatusHQ/openstatus
