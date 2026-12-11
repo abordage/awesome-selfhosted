@@ -2596,27 +2596,25 @@ categories:
       - url: https://github.com/Zhoros/SuperBin
         description: "Pastebin, file sharing, and a URL shortener"
   - name: Polls
-    subcategories:
-      - name: Surveys
-        repos:
-          - url: https://github.com/clearflask/clearflask
-            description: "Collects product feedback from users"
-          - url: https://github.com/formbricks/formbricks
-            description: "Runs in-app, website, link, and email surveys"
-          - url: https://github.com/fsinfuhh/Bitpoll
-            description: "Polls on dates, times, and general questions"
-          - url: https://github.com/getfider/fider
-            description: "Collects feature requests and suggestions"
-          - url: https://github.com/heyform/heyform
-            description: "Builds conversational forms, surveys, quizzes, and polls"
-          - url: https://github.com/LimeSurvey/LimeSurvey
-            description: "Surveys with skip logic, templates, and many languages"
-          - url: https://github.com/OpnForm/OpnForm
-            description: "Form builder with logic, analytics, and embeds"
-          - url: https://github.com/didi/xiaoju-survey
-            description: "Questionnaires, exams, polls, and quizzes with analysis"
-          - url: https://github.com/ClaperCo/Claper
-            description: "Polls, quizzes, Q&A, and captions on a slide deck"
+    repos:
+      - url: https://github.com/clearflask/clearflask
+        description: "Collects product feedback from users"
+      - url: https://github.com/formbricks/formbricks
+        description: "Runs in-app, website, link, and email surveys"
+      - url: https://github.com/fsinfuhh/Bitpoll
+        description: "Polls on dates, times, and general questions"
+      - url: https://github.com/getfider/fider
+        description: "Collects feature requests and suggestions"
+      - url: https://github.com/heyform/heyform
+        description: "Builds conversational forms, surveys, quizzes, and polls"
+      - url: https://github.com/LimeSurvey/LimeSurvey
+        description: "Surveys with skip logic, templates, and many languages"
+      - url: https://github.com/OpnForm/OpnForm
+        description: "Form builder with logic, analytics, and embeds"
+      - url: https://github.com/didi/xiaoju-survey
+        description: "Questionnaires, exams, polls, and quizzes with analysis"
+      - url: https://github.com/ClaperCo/Claper
+        description: "Polls, quizzes, Q&A, and captions on a slide deck"
   - name: Radio
     repos:
       - url: https://github.com/wavelog/wavelog
