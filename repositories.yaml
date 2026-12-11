@@ -318,33 +318,6 @@ categories:
         description: "Backs up Docker volumes and host paths"
       - url: https://github.com/rhoopr/kei
         description: "Backs up an iCloud Photos library to a folder"
-  - name: Blogging
-    repos:
-      - url: https://github.com/antville/antville
-        description: "Blog host for many sites"
-      - url: https://github.com/flatpressblog/flatpress
-        description: "Blog engine in PHP, with no database"
-      - url: https://github.com/havenweb/haven
-        description: "Private blog shared with chosen people, with RSS"
-      - url: https://github.com/idno/idno
-        description: "Social publishing platform"
-      - url: https://github.com/mataroablog/mataroa
-      - url: https://github.com/rikhuijzer/bloglite
-        description: "Microblog like Twitter or Bluesky, written in Markdown"
-      - url: https://github.com/s9y/serendipity
-        description: "PHP blog with an expandable framework"
-      - url: https://github.com/TryGhost/Ghost
-        description: "Publishing platform for memberships and subscriptions"
-      - url: https://github.com/writefreely/writefreely
-        description: "Publishing site for writers, in Markdown"
-      - url: https://github.com/xenocrat/chyrp-lite
-        description: "Hosts a blog or a tumbleblog on your web server"
-      - url: https://github.com/lin-snow/Ech0
-        description: "Personal microblog you can share and discuss"
-      - url: https://github.com/typecho/typecho
-        description: "PHP blog with Markdown, plugins, and themes"
-      - url: https://github.com/talen8/FlecBlog
-        description: "Blog engine with posts and comments"
   - name: Booking
     repos:
       - url: https://github.com/alextselegidis/easyappointments
@@ -509,6 +482,31 @@ categories:
             description: "TypeScript CMS based on Astro"
           - url: https://github.com/buildingopen/openpage
             description: "Website builder you host yourself"
+      - name: Blogs
+        repos:
+          - url: https://github.com/antville/antville
+            description: "Blog host for many sites"
+          - url: https://github.com/havenweb/haven
+            description: "Private blog shared with chosen people, with RSS"
+          - url: https://github.com/idno/idno
+            description: "Social publishing platform"
+          - url: https://github.com/mataroablog/mataroa
+          - url: https://github.com/rikhuijzer/bloglite
+            description: "Microblog like Twitter or Bluesky, written in Markdown"
+          - url: https://github.com/s9y/serendipity
+            description: "PHP blog with an expandable framework"
+          - url: https://github.com/TryGhost/Ghost
+            description: "Publishing platform for memberships and subscriptions"
+          - url: https://github.com/writefreely/writefreely
+            description: "Publishing site for writers, in Markdown"
+          - url: https://github.com/xenocrat/chyrp-lite
+            description: "Hosts a blog or a tumbleblog on your web server"
+          - url: https://github.com/lin-snow/Ech0
+            description: "Personal microblog you can share and discuss"
+          - url: https://github.com/typecho/typecho
+            description: "PHP blog with Markdown, plugins, and themes"
+          - url: https://github.com/talen8/FlecBlog
+            description: "Blog engine with posts and comments"
       - name: Headless
         repos:
           - url: https://github.com/Cockpit-HQ/Cockpit
@@ -558,6 +556,8 @@ categories:
           - url: https://github.com/picocms/Pico
           - url: https://github.com/pluxml/PluXml
             description: "Flat-file CMS for sites, with no database"
+          - url: https://github.com/flatpressblog/flatpress
+            description: "Blog engine in PHP, with no database"
   - name: Commerce
     repos:
       - url: https://github.com/aimeos/aimeos
