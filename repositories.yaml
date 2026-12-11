@@ -980,43 +980,47 @@ categories:
           - url: https://github.com/iceburgcrm/iceburgcrm
             description: "CRM with custom modules and fields"
   - name: Dashboards
-    repos:
-      - url: https://github.com/adinhodovic/compass
-        description: "Landing page that discovers services on its own"
-      - url: https://github.com/gethomepage/homepage
-        description: "Dashboard of apps, configured in YAML"
-      - url: https://github.com/glanceapp/glance
-        description: "Dashboard that gathers your feeds in one place"
-      - url: https://github.com/homarr-labs/homarr
-        description: "Dashboard of your apps, arranged by drag and drop"
-      - url: https://github.com/homer-dashboard/homer
-        description: "Static homepage for your server"
-      - url: https://github.com/hywax/mafl
-        description: "Homepage you arrange for your services"
-      - url: https://github.com/knrdl/hubleys-dashboard
-        description: "Dashboard of links, one page per user"
-      - url: https://github.com/kodehat/portkey
-        description: "Start page that lists links and small custom pages"
-      - url: https://github.com/LinkStackOrg/LinkStack
-        description: "Page of links, like a self-run Linktree"
-      - url: https://github.com/linuxserver/Heimdall
-        description: "Dashboard and launcher for your web apps"
-      - url: https://github.com/lissy93/dashy
-        description: "Homepage dashboard for a homelab"
-      - url: https://github.com/notclickable-jordan/starbase-80
-        description: "Homepage for services, not tied to Docker"
-      - url: https://github.com/sethcottle/littlelink
-        description: "Link page with ready-made branded buttons"
-      - url: https://github.com/tomershvueli/homepage
-      - url: https://github.com/Turbootzz/Nimbus
-        description: "Homelab dashboard with live health checks"
-      - url: https://github.com/pawelmalak/flame
-        description: "Start page for your services"
-      - url: https://github.com/causefx/Organizr
-      - url: https://github.com/Coyenn/iso
-        description: "Dashboard for your services, from one config file"
-      - url: https://github.com/soulteary/flare
-        description: "Start page and bookmark dashboard"
+    subcategories:
+      - name: Homelab
+        repos:
+          - url: https://github.com/adinhodovic/compass
+            description: "Landing page that discovers services on its own"
+          - url: https://github.com/gethomepage/homepage
+            description: "Dashboard of apps, configured in YAML"
+          - url: https://github.com/glanceapp/glance
+            description: "Dashboard that gathers your feeds in one place"
+          - url: https://github.com/homarr-labs/homarr
+            description: "Dashboard of your apps, arranged by drag and drop"
+          - url: https://github.com/homer-dashboard/homer
+            description: "Static homepage for your server"
+          - url: https://github.com/hywax/mafl
+            description: "Homepage you arrange for your services"
+          - url: https://github.com/knrdl/hubleys-dashboard
+            description: "Dashboard of links, one page per user"
+          - url: https://github.com/linuxserver/Heimdall
+            description: "Dashboard and launcher for your web apps"
+          - url: https://github.com/lissy93/dashy
+            description: "Homepage dashboard for a homelab"
+          - url: https://github.com/notclickable-jordan/starbase-80
+            description: "Homepage for services, not tied to Docker"
+          - url: https://github.com/tomershvueli/homepage
+          - url: https://github.com/Turbootzz/Nimbus
+            description: "Homelab dashboard with live health checks"
+          - url: https://github.com/pawelmalak/flame
+            description: "Start page for your services"
+          - url: https://github.com/causefx/Organizr
+          - url: https://github.com/Coyenn/iso
+            description: "Dashboard for your services, from one config file"
+          - url: https://github.com/soulteary/flare
+            description: "Start page and bookmark dashboard"
+      - name: Link Pages
+        repos:
+          - url: https://github.com/kodehat/portkey
+            description: "Start page that lists links and small custom pages"
+          - url: https://github.com/LinkStackOrg/LinkStack
+            description: "Page of links, like a self-run Linktree"
+          - url: https://github.com/sethcottle/littlelink
+            description: "Link page with ready-made branded buttons"
   - name: Databases
     repos:
       - url: https://github.com/baserow/baserow
