@@ -2646,59 +2646,65 @@ categories:
       - url: https://github.com/MadeInPierre/cuicuit
         description: "Early app that imports recipes and builds a shopping list"
   - name: Remote Access
-    repos:
-      - url: https://github.com/m1k1o/neko
-        description: "Streams a shared browser or desktop over WebRTC"
-      - url: https://github.com/screego/server
-        description: "Low-latency screen sharing over WebRTC"
-      - url: https://github.com/gethopp/hopp
-        description: "Screen sharing for remote pair programming"
-      - url: https://github.com/SunshineStream/Sunshine
-        description: "Hosts a game stream for Moonlight clients"
-      - url: https://github.com/apache/guacamole-server
-        description: "Server side of the Guacamole remote desktop gateway"
-      - url: https://github.com/butlerx/wetty
-        description: "Browser terminal over HTTP, with an SSH option"
-      - url: https://github.com/engity-com/bifroest
-        description: "SSH gateway for standard clients, with OIDC and recording"
-      - url: https://github.com/fatedier/frp
-        description: "Exposes a local service through a relay"
-      - url: https://github.com/firezone/firezone
-        description: "Identity-based WireGuard access to private resources"
-      - url: https://github.com/fosrl/pangolin
-        description: "Role-based access to private apps over WireGuard"
-      - url: https://github.com/gravitational/teleport
-        description: "Access gateway for SSH, Kubernetes, and apps"
-      - url: https://github.com/hectorm/cardea
-        description: "SSH bastion that records sessions"
-      - url: https://github.com/juanfont/headscale
-        description: "Implementation of the Tailscale control server"
-      - url: https://github.com/netbirdio/netbird
-        description: "WireGuard network with identity-based access"
-      - url: https://github.com/nirui/sshwifty
-        description: "SSH and Telnet client in the browser"
-      - url: https://github.com/openziti/ziti
-        description: "Zero-trust network for your services"
-      - url: https://github.com/shellhub-io/shellhub
-        description: "SSH access to machines behind NAT"
-      - url: https://github.com/Termix-SSH/Termix
-        description: "Manages hosts, with SSH, files, and plugins"
-      - url: https://github.com/warp-tech/warpgate
-        description: "Bastion for SSH, HTTPS, databases, and remote desktops"
-      - url: https://github.com/wg-easy/wg-easy
-        description: "WireGuard VPN with a web UI to manage clients"
-      - url: https://github.com/Ylianst/MeshCentral
-        description: "Remote desktop, terminal, and files through an installed agent"
-      - url: https://github.com/rustdesk/rustdesk
-        description: "Remote desktop you can host yourself"
-      - url: https://github.com/trailofbits/algo
-        description: "Ansible scripts for a personal WireGuard and IPsec VPN"
-      - url: https://github.com/hwdsl2/setup-ipsec-vpn
-        description: "Installer for an IPsec VPN server"
-      - url: https://github.com/Azumi67/WG_Panel
-        description: "Panel for WireGuard and AmneziaWG"
-      - url: https://github.com/Priyanshu-1622/skiff
-        description: "SSH manager that keeps commands, output, and file diffs"
+    subcategories:
+      - name: VPN
+        repos:
+          - url: https://github.com/firezone/firezone
+            description: "Identity-based WireGuard access to private resources"
+          - url: https://github.com/fosrl/pangolin
+            description: "Role-based access to private apps over WireGuard"
+          - url: https://github.com/juanfont/headscale
+            description: "Implementation of the Tailscale control server"
+          - url: https://github.com/netbirdio/netbird
+            description: "WireGuard network with identity-based access"
+          - url: https://github.com/openziti/ziti
+            description: "Zero-trust network for your services"
+          - url: https://github.com/wg-easy/wg-easy
+            description: "WireGuard VPN with a web UI to manage clients"
+          - url: https://github.com/trailofbits/algo
+            description: "Ansible scripts for a personal WireGuard and IPsec VPN"
+          - url: https://github.com/hwdsl2/setup-ipsec-vpn
+            description: "Installer for an IPsec VPN server"
+          - url: https://github.com/Azumi67/WG_Panel
+            description: "Panel for WireGuard and AmneziaWG"
+          - url: https://github.com/fatedier/frp
+            description: "Exposes a local service through a relay"
+      - name: Desktop
+        repos:
+          - url: https://github.com/m1k1o/neko
+            description: "Streams a shared browser or desktop over WebRTC"
+          - url: https://github.com/screego/server
+            description: "Low-latency screen sharing over WebRTC"
+          - url: https://github.com/gethopp/hopp
+            description: "Screen sharing for remote pair programming"
+          - url: https://github.com/SunshineStream/Sunshine
+            description: "Hosts a game stream for Moonlight clients"
+          - url: https://github.com/apache/guacamole-server
+            description: "Server side of the Guacamole remote desktop gateway"
+          - url: https://github.com/Ylianst/MeshCentral
+            description: "Remote desktop, terminal, and files through an installed agent"
+          - url: https://github.com/rustdesk/rustdesk
+            description: "Remote desktop you can host yourself"
+      - name: SSH
+        repos:
+          - url: https://github.com/butlerx/wetty
+            description: "Browser terminal over HTTP, with an SSH option"
+          - url: https://github.com/engity-com/bifroest
+            description: "SSH gateway for standard clients, with OIDC and recording"
+          - url: https://github.com/gravitational/teleport
+            description: "Access gateway for SSH, Kubernetes, and apps"
+          - url: https://github.com/hectorm/cardea
+            description: "SSH bastion that records sessions"
+          - url: https://github.com/nirui/sshwifty
+            description: "SSH and Telnet client in the browser"
+          - url: https://github.com/shellhub-io/shellhub
+            description: "SSH access to machines behind NAT"
+          - url: https://github.com/Termix-SSH/Termix
+            description: "Manages hosts, with SSH, files, and plugins"
+          - url: https://github.com/warp-tech/warpgate
+            description: "Bastion for SSH, HTTPS, databases, and remote desktops"
+          - url: https://github.com/Priyanshu-1622/skiff
+            description: "SSH manager that keeps commands, output, and file diffs"
   - name: Search
     subcategories:
       - name: Engines
