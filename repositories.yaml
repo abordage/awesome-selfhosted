@@ -1199,7 +1199,7 @@ categories:
           - url: https://github.com/mcarbonne/minimal-git-server
             description: "Minimal Git server run from one configuration file"
           - url: https://github.com/octobox/octobox
-            description: "Inbox for GitHub notifications, with an archived state"
+            description: "Inbox for GitHub notifications, with archives"
           - url: https://github.com/reviewboard/reviewboard
             description: "Code and document review"
           - url: https://github.com/scm-manager/scm-manager
@@ -2646,7 +2646,7 @@ categories:
       - url: https://github.com/mikebgrep/fork.recipes
         description: "Recipe site for ForkApi, with plans and shopping lists"
       - url: https://github.com/reaper47/recipya
-        description: "Household recipe manager; the Go repository will be archived"
+        description: "Household recipe manager"
       - url: https://github.com/MadeInPierre/cuicuit
         description: "Early app that imports recipes and builds a shopping list"
   - name: Remote Access
