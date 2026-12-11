@@ -1603,7 +1603,7 @@ categories:
             description: "File sharing on disk or S3"
   - name: Games
     subcategories:
-      - name: Panels
+      - name: Server Panels
         repos:
           - url: https://github.com/calagopus/panel
             description: "Game server management panel built in Rust"
@@ -1619,7 +1619,6 @@ categories:
             description: "Panel for running game servers"
           - url: https://github.com/pufferpanel/pufferpanel
             description: "Manages many game servers and hands each user their own"
-          - url: https://github.com/sbpp/sourcebans-pp
           - url: https://github.com/MCSManager/MCSManager
             description: "Panel for Minecraft and other game servers"
           - url: https://github.com/pyrohost/pyrodactyl
@@ -1634,8 +1633,6 @@ categories:
             description: "Nintendo Switch library manager and shop"
           - url: https://github.com/Accessory/minus_games
             description: "Sends games from a home server and runs them on a client"
-          - url: https://github.com/Chnapy/PKVault
-            description: "Stores Pokemon, edits saves, and keeps a Pokedex"
           - url: https://github.com/Drop-OSS/drop
             description: "Distributes games without DRM from your server"
           - url: https://github.com/gameyfin/gameyfin
@@ -1652,8 +1649,11 @@ categories:
             description: "Catalog of your game library"
           - url: https://github.com/Maikboarder/Playerr
             description: "Game collection manager"
-      - name: Titles
+      - name: Games
         repos:
+          - url: https://github.com/sbpp/sourcebans-pp
+          - url: https://github.com/Chnapy/PKVault
+            description: "Stores Pokemon, edits saves, and keeps a Pokedex"
           - url: https://github.com/abrenaut/posio
           - url: https://github.com/Anuken/Mindustry
             description: "Automation tower defense RTS"
