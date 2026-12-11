@@ -4,7 +4,7 @@
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-selfhosted?label=last%20update)](README.md)
 ![Repositories](https://img.shields.io/badge/repositories-1,387-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-selfhosted?color=blue)](https://github.com/abordage/awesome-selfhosted/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-13,572,934-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-13,573,066-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-selfhosted)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -345,7 +345,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Operations panel for hosts and deploys [openspug/spug](https://github.com/openspug/spug) ☆`11,129`
 - Takes actions across your tools when events arrive [StackStorm/st2](https://github.com/StackStorm/st2) ☆`6,577`
 - Distributed task scheduler, version 1 ends in 2026 [jhuckaby/Cronicle](https://github.com/jhuckaby/Cronicle) ☆`5,886`
-- Workflow runner for scripts, SSH, and containers [dagucloud/dagu](https://github.com/dagucloud/dagu) ☆`4,794`
+- Workflow runner for scripts, SSH, and containers [dagucloud/dagu](https://github.com/dagucloud/dagu) ☆`4,805`
 - Web buttons that run shell commands you defined [OliveTin/OliveTin](https://github.com/OliveTin/OliveTin) ☆`3,915`
 - Watches European housing sites and sends alerts [orangecoding/fredy](https://github.com/orangecoding/fredy) ☆`1,696`
 - Web UI for cron jobs, with live logs [fccview/cronmaster](https://github.com/fccview/cronmaster) ☆`1,420`
@@ -357,7 +357,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Job scheduler with history and retries [ptweezy/cronstable](https://github.com/ptweezy/cronstable) ☆`141`
 ## Backup
 
-- Fast, secure, efficient backup program [restic/restic](https://github.com/restic/restic) ☆`37,854`
+- Fast, secure, efficient backup program [restic/restic](https://github.com/restic/restic) ☆`37,875`
 - Stores encrypted incremental backups on remote storage [duplicati/duplicati](https://github.com/duplicati/duplicati) ☆`15,265`
 - Backup tool with encryption and incremental copies [kopia/kopia](https://github.com/kopia/kopia) ☆`15,131`
 - Deduplicating backup program, and Borg 2 is still in beta [borgbackup/borg](https://github.com/borgbackup/borg) ☆`14,001`
@@ -875,7 +875,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - Feature flags that control a rollout [Unleash/unleash](https://github.com/Unleash/unleash) ☆`14,376`
 - Feature flags and remote configuration [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) ☆`10,619`
-- Feature flags stored in your Git repository [flipt-io/flipt](https://github.com/flipt-io/flipt) ☆`4,961`
+- Feature flags stored in your Git repository [flipt-io/flipt](https://github.com/flipt-io/flipt) ☆`4,962`
 - Feature flags in your code, through a relay proxy [thomaspoignant/go-feature-flag](https://github.com/thomaspoignant/go-feature-flag) ☆`2,163`
 - Rolls a feature out and rolls it back [featbit/featbit](https://github.com/featbit/featbit) ☆`2,009`
 - Feature flags and remote configuration [Ryware/nona-config](https://github.com/Ryware/nona-config) ☆`53`
@@ -907,13 +907,13 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="development--git"></a>
 **Git**
 
-- Git hosting on your own server [go-gitea/gitea](https://github.com/go-gitea/gitea) ☆`59,562`
+- Git hosting on your own server [go-gitea/gitea](https://github.com/go-gitea/gitea) ☆`59,587`
 - Git service you run from one binary [gogs/gogs](https://github.com/gogs/gogs) ☆`48,038`
 - Git hosting, CI, and development environments [harness/harness](https://github.com/harness/harness) ☆`39,072`
 - Git hosting with issues and CI [gitlabhq/gitlabhq](https://github.com/gitlabhq/gitlabhq) ☆`24,580`
 - Code review, CI, and an issue board [theonedev/onedev](https://github.com/theonedev/onedev) ☆`15,401`
 - Git platform on Scala, compatible with the GitHub API [gitbucket/gitbucket](https://github.com/gitbucket/gitbucket) ☆`9,433`
-- Inbox for GitHub notifications, with an archived state [octobox/octobox](https://github.com/octobox/octobox) ☆`4,496`
+- Inbox for GitHub notifications, with archives [octobox/octobox](https://github.com/octobox/octobox) ☆`4,496`
 - Code and document review [reviewboard/reviewboard](https://github.com/reviewboard/reviewboard) ☆`1,739`
 - Code review for Git, with inline comments [GerritCodeReview/gerrit](https://github.com/GerritCodeReview/gerrit) ☆`1,247`
 - Applies rules to Git pushes over HTTP and SSH [finos/git-proxy](https://github.com/finos/git-proxy) ☆`275`
@@ -1099,7 +1099,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 **Object Storage**
 
 - Distributed object storage with an S3 API [rustfs/rustfs](https://github.com/rustfs/rustfs) ☆`37,136`
-- Distributed storage with an S3 API and a file system [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) ☆`36,497`
+- Distributed storage with an S3 API and a file system [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) ☆`36,519`
 - Container registry with scanning and access control [goharbor/harbor](https://github.com/goharbor/harbor) ☆`30,154`
 - Distributed storage for objects, blocks, and files [ceph/ceph](https://github.com/ceph/ceph) ☆`17,312`
 - Distributed storage for many small files [happyfish100/fastdfs](https://github.com/happyfish100/fastdfs) ☆`9,261`
@@ -1549,7 +1549,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Aggregates logs and indexes labels for each stream [grafana/loki](https://github.com/grafana/loki) ☆`29,638`
 - Server monitoring with history and alerts [henrygd/beszel](https://github.com/henrygd/beszel) ☆`28,033`
 - Traces requests across services and shows the topology [apache/skywalking](https://github.com/apache/skywalking) ☆`25,041`
-- Records distributed traces across services [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) ☆`23,497`
+- Records distributed traces across services [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) ☆`23,499`
 - Logs, metrics, and traces [openobserve/openobserve](https://github.com/openobserve/openobserve) ☆`23,387`
 - Collects resource usage of running containers [google/cadvisor](https://github.com/google/cadvisor) ☆`19,582`
 - Collects metrics and writes them to a database [influxdata/telegraf](https://github.com/influxdata/telegraf) ☆`17,951`
@@ -1749,7 +1749,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Command-line Cooklang tools with a built-in recipe site [cooklang/cookcli](https://github.com/cooklang/cookcli) ☆`1,468`
 - Cocktail recipes, bottles, and ingredients at home [karlomikus/bar-assistant](https://github.com/karlomikus/bar-assistant) ☆`1,125`
 - Shared recipes, meal plans, and shopping lists [julianpoy/RecipeSage](https://github.com/julianpoy/RecipeSage) ☆`1,032`
-- Household recipe manager; the Go repository will be archived [reaper47/recipya](https://github.com/reaper47/recipya) ☆`416`
+- Household recipe manager [reaper47/recipya](https://github.com/reaper47/recipya) ☆`416`
 - Early app that imports recipes and builds a shopping list [MadeInPierre/cuicuit](https://github.com/MadeInPierre/cuicuit) ☆`180`
 - Parses recipe text, scales it, and converts units [jt196/vanilla-cookbook](https://github.com/jt196/vanilla-cookbook) ☆`159`
 - Recipes, meal plans, lists, and a built-in catalog [alexbates/Tamari](https://github.com/alexbates/Tamari) ☆`150`
@@ -1770,7 +1770,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - WireGuard VPN with a web UI to manage clients [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy) ☆`27,731`
 - Role-based access to private apps over WireGuard [fosrl/pangolin](https://github.com/fosrl/pangolin) ☆`24,202`
 - Identity-based WireGuard access to private resources [firezone/firezone](https://github.com/firezone/firezone) ☆`9,221`
-- Zero-trust network for your services [openziti/ziti](https://github.com/openziti/ziti) ☆`4,532`
+- Zero-trust network for your services [openziti/ziti](https://github.com/openziti/ziti) ☆`4,537`
 - Panel for WireGuard and AmneziaWG [Azumi67/WG_Panel](https://github.com/Azumi67/WG_Panel) ☆`106`
 
 <a id="remote-access--desktop"></a>
@@ -1975,7 +1975,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="web-servers--servers"></a>
 **Servers**
 
-- Web server that turns on TLS by default [caddyserver/caddy](https://github.com/caddyserver/caddy) ☆`80,161`
+- Web server that turns on TLS by default [caddyserver/caddy](https://github.com/caddyserver/caddy) ☆`80,194`
 - Web server, load balancer, reverse proxy, and cache [nginx/nginx](https://github.com/nginx/nginx) ☆`34,462`
 - Nginx-compatible web server and reverse proxy [alibaba/tengine](https://github.com/alibaba/tengine) ☆`13,457`
 - PHP application server built on Caddy [php/frankenphp](https://github.com/php/frankenphp) ☆`11,583`
@@ -1986,11 +1986,11 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="web-servers--reverse-proxies"></a>
 **Reverse Proxies**
 
-- HTTP reverse proxy and load balancer that configures itself [traefik/traefik](https://github.com/traefik/traefik) ☆`66,078`
+- HTTP reverse proxy and load balancer that configures itself [traefik/traefik](https://github.com/traefik/traefik) ☆`66,086`
 - Web UI for Nginx proxy hosts and certificates [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) ☆`35,005`
 - Nginx reverse proxy that follows Docker containers [nginx-proxy/nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) ☆`19,958`
 - Reverse proxy and forwarding tool [tobychui/zoraxy](https://github.com/tobychui/zoraxy) ☆`5,610`
-- Identity-aware reverse proxy without a VPN client [pomerium/pomerium](https://github.com/pomerium/pomerium) ☆`5,136`
+- Identity-aware reverse proxy without a VPN client [pomerium/pomerium](https://github.com/pomerium/pomerium) ☆`5,140`
 - Reverse proxy that discovers containers and wakes them [yusing/godoxy](https://github.com/yusing/godoxy) ☆`4,202`
 - Nginx reverse proxy with certificates, PHP, and fail2ban [linuxserver/docker-swag](https://github.com/linuxserver/docker-swag) ☆`3,771`
 - Reverse proxy with Telegram and SSH login [Jipok/Jauth](https://github.com/Jipok/Jauth) ☆`187`
@@ -2065,7 +2065,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Live metrics, logs, and traces from your machines [netdata/netdata](https://github.com/netdata/netdata) ☆`81,856`
 1. API client that runs in the browser [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) ☆`81,086`
 1. Workspace for notes, wikis, and projects [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) ☆`80,248`
-1. Web server that turns on TLS by default [caddyserver/caddy](https://github.com/caddyserver/caddy) ☆`80,161`
+1. Web server that turns on TLS by default [caddyserver/caddy](https://github.com/caddyserver/caddy) ☆`80,194`
 1. VS Code in the browser [coder/code-server](https://github.com/coder/code-server) ☆`80,063`
 1. Dashboards and alerts for metrics you already store [grafana/grafana](https://github.com/grafana/grafana) ☆`78,589`
 1. Explores data and builds charts [apache/superset](https://github.com/apache/superset) ☆`75,877`
@@ -2075,7 +2075,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Chat with your documents, for several users [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) ☆`69,080`
 1. Collects metrics on a schedule and alerts on rules [prometheus/prometheus](https://github.com/prometheus/prometheus) ☆`68,511`
 1. Platform for deploying apps on your own servers [coollabsio/coolify](https://github.com/coollabsio/coolify) ☆`68,157`
-1. HTTP reverse proxy and load balancer that configures itself [traefik/traefik](https://github.com/traefik/traefik) ☆`66,078`
+1. HTTP reverse proxy and load balancer that configures itself [traefik/traefik](https://github.com/traefik/traefik) ☆`66,086`
 1. Notes, captured quickly and kept on your server [usememos/memos](https://github.com/usememos/memos) ☆`65,015`
 1. Issue tracker for a software team [makeplane/plane](https://github.com/makeplane/plane) ☆`64,101`
 1. Design and prototype tool for product teams [penpot/penpot](https://github.com/penpot/penpot) ☆`63,387`
@@ -2083,7 +2083,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. CRM you build and version with your stack [twentyhq/twenty](https://github.com/twentyhq/twenty) ☆`62,119`
 1. Streams your media library to players and apps [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) ☆`60,374`
 1. Search engine for full-text, semantic, and hybrid queries [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) ☆`60,191`
-1. Git hosting on your own server [go-gitea/gitea](https://github.com/go-gitea/gitea) ☆`59,562`
+1. Git hosting on your own server [go-gitea/gitea](https://github.com/go-gitea/gitea) ☆`59,587`
 1. Backend for auth, databases, and storage [appwrite/appwrite](https://github.com/appwrite/appwrite) ☆`58,917`
 1. Notes app that syncs across your devices [laurent22/joplin](https://github.com/laurent22/joplin) ☆`57,546`
 1. Suite of business apps for CRM, warehouse, and HR [odoo/odoo](https://github.com/odoo/odoo) ☆`56,432`
@@ -2142,7 +2142,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. NVR with realtime local object detection for IP cameras [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ☆`38,466`
 1. Answers from your documents and the web, and runs agents [khoj-ai/khoj](https://github.com/khoj-ai/khoj) ☆`38,417`
 1. Identity and access management for applications [keycloak/keycloak](https://github.com/keycloak/keycloak) ☆`38,327`
-1. Fast, secure, efficient backup program [restic/restic](https://github.com/restic/restic) ☆`37,854`
+1. Fast, secure, efficient backup program [restic/restic](https://github.com/restic/restic) ☆`37,875`
 1. Dashboard for apps on a home server [IceWhaleTech/CasaOS](https://github.com/IceWhaleTech/CasaOS) ☆`37,844`
 1. Stores and syncs files, contacts, and calendars [nextcloud/server](https://github.com/nextcloud/server) ☆`37,786`
 1. Commerce platform you can extend [medusajs/medusa](https://github.com/medusajs/medusa) ☆`37,741`
