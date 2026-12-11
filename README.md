@@ -2168,6 +2168,11 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 
 
+## Related
+
+- [awesome-home-assistant](https://github.com/abordage/awesome-home-assistant) - Integrations, dashboards, and add-ons for Home Assistant
+- [awesome-mcp](https://github.com/abordage/awesome-mcp) - MCP servers, clients, and frameworks worth wiring up
+
 ## Contributing
 
 Please see [CONTRIBUTING](.github/CONTRIBUTING.md) for details.
