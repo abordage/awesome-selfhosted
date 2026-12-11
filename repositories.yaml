@@ -1360,12 +1360,32 @@ categories:
             description: "Integrated library system"
           - url: https://github.com/rero/rero-ils
             description: "Library system for acquisition, circulation, and cataloguing"
-      - name: Management
+      - name: Archive
         repos:
           - url: https://github.com/paperless-ngx/paperless-ngx
             description: "Turns scans into a searchable document archive"
           - url: https://github.com/papra-hq/papra
             description: "Archives documents with tags and full-text search"
+          - url: https://github.com/eikek/docspell
+            description: "Organizes documents and extracts their text"
+          - url: https://github.com/gman-au/bottle-rocket-server
+            description: "Stores document scans from the mobile app"
+          - url: https://github.com/jonashellmann/everydocs-core
+            description: "Organizes private PDFs in folders, with full-text search"
+          - url: https://github.com/mkucej/i-librarian-free
+            description: "Manages a PDF library, with OCR"
+          - url: https://github.com/papermerge/papermerge-core
+            description: "Organizes scanned documents with OCR and full-text search"
+          - url: https://github.com/simpledms/simpledms
+            description: "Sorts small-business documents with tags and workspaces"
+          - url: https://github.com/jhpyle/docassemble
+            description: "Guided interviews that produce documents"
+          - url: https://github.com/sismics/docs
+            description: "Document manager with full-text search"
+          - url: https://github.com/hashicorp-forge/hermes
+            description: "Manages document drafts, approval, and publication"
+      - name: PDF
+        repos:
           - url: https://github.com/24eme/signaturepdf
             description: "Signs PDFs with other people, and merges or compresses them"
           - url: https://github.com/alam00000/bentopdf
@@ -1374,30 +1394,12 @@ categories:
             description: "Signs PDF documents"
           - url: https://github.com/docusealco/docuseal
             description: "Collects signatures on PDF documents"
-          - url: https://github.com/eikek/docspell
-            description: "Organizes documents and extracts their text"
-          - url: https://github.com/gman-au/bottle-rocket-server
-            description: "Stores document scans from the mobile app"
           - url: https://github.com/gotenberg/gotenberg
             description: "Converts web pages and office files to PDF, then merges and signs"
-          - url: https://github.com/jonashellmann/everydocs-core
-            description: "Organizes private PDFs in folders, with full-text search"
-          - url: https://github.com/mkucej/i-librarian-free
-            description: "Manages a PDF library, with OCR"
           - url: https://github.com/opensignlabs/opensign
             description: "Signs PDFs, with templates and a completion certificate"
-          - url: https://github.com/papermerge/papermerge-core
-            description: "Organizes scanned documents with OCR and full-text search"
-          - url: https://github.com/simpledms/simpledms
-            description: "Sorts small-business documents with tags and workspaces"
           - url: https://github.com/Stirling-Tools/Stirling-PDF
             description: "Edits, signs, redacts, and converts PDFs"
-          - url: https://github.com/jhpyle/docassemble
-            description: "Guided interviews that produce documents"
-          - url: https://github.com/sismics/docs
-            description: "Document manager with full-text search"
-          - url: https://github.com/hashicorp-forge/hermes
-            description: "Manages document drafts, approval, and publication"
   - name: Feed Readers
     repos:
       - url: https://github.com/0x2E/fusion
