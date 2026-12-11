@@ -1270,6 +1270,12 @@ categories:
         description: "DNS server you extend by chaining plugins"
       - url: https://github.com/pymumu/smartdns
         description: "DNS server that picks the fastest result"
+      - url: https://github.com/lissy93/domain-locker
+        description: "Tracker for the domain names you own"
+      - url: https://github.com/KincaidYang/whois
+        description: "Whois lookup for domains, IP addresses, and ASNs"
+      - url: https://github.com/nwesterhausen/domain-monitor
+        description: "Watches WHOIS records for your domains"
   - name: Documents
     subcategories:
       - name: Digital Libraries
@@ -1391,14 +1397,6 @@ categories:
             description: "Document manager with full-text search"
           - url: https://github.com/hashicorp-forge/hermes
             description: "Manages document drafts, approval, and publication"
-  - name: Domains
-    repos:
-      - url: https://github.com/lissy93/domain-locker
-        description: "Tracker for the domain names you own"
-      - url: https://github.com/KincaidYang/whois
-        description: "Whois lookup for domains, IP addresses, and ASNs"
-      - url: https://github.com/nwesterhausen/domain-monitor
-        description: "Watches WHOIS records for your domains"
   - name: Feed Readers
     repos:
       - url: https://github.com/redlib-org/redlib
