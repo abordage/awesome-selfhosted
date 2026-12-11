@@ -43,6 +43,14 @@ categories:
             description: "Kubernetes operator for models on NVIDIA, AMD, and Apple Silicon"
           - url: https://github.com/mnfst/llm-gateway
             description: "Sends each request to the right model through one API"
+          - url: https://github.com/av/harbor
+            description: "CLI that starts a local stack of LLM tools"
+          - url: https://github.com/lutzroeder/netron
+            description: "Viewer for neural network model files"
+          - url: https://github.com/comet-ml/opik
+            description: "Traces and evaluates LLM applications"
+          - url: https://github.com/langfuse/langfuse
+            description: "Traces and evaluates LLM applications"
       - name: Image
         repos:
           - url: https://github.com/AUTOMATIC1111/stable-diffusion-webui
@@ -77,14 +85,6 @@ categories:
             description: "Workspace where a team builds agents by chatting"
           - url: https://github.com/langflow-ai/langflow
             description: "Visual builder for AI agents and workflows"
-          - url: https://github.com/av/harbor
-            description: "CLI that starts a local stack of LLM tools"
-          - url: https://github.com/lutzroeder/netron
-            description: "Viewer for neural network model files"
-          - url: https://github.com/comet-ml/opik
-            description: "Traces and evaluates LLM applications"
-          - url: https://github.com/langfuse/langfuse
-            description: "Traces and evaluates LLM applications"
           - url: https://github.com/pablocaeg/sloptotal
             description: "Scores text with 23 detectors and one combined verdict"
   - name: Analytics
@@ -326,8 +326,6 @@ categories:
         description: "Community Cal.com for personal scheduling, not production"
       - url: https://github.com/LibreBooking/librebooking
         description: "Schedules rooms and shared resources"
-      - url: https://github.com/lukevella/rallly
-        description: "Polls to find a time that works for a group"
       - url: https://github.com/Qloapps/QloApps
         description: "Hotel booking site and reservation manager"
       - url: https://github.com/seatsurfing/seatsurfing
@@ -338,8 +336,6 @@ categories:
         description: "Guests book a slot from a link to your calendar"
       - url: https://github.com/karanshukla/openresto
         description: "Table booking for restaurants"
-      - url: https://github.com/byceps/byceps
-        description: "LAN party site with tickets and seating"
   - name: Events
     repos:
       - url: https://github.com/HiEventsDev/hi.events
@@ -372,6 +368,8 @@ categories:
       - url: https://github.com/pretalx/pretalx
       - url: https://github.com/OpenSlides/OpenSlides
         description: "Manages an assembly agenda, motions, and elections"
+      - url: https://github.com/byceps/byceps
+        description: "LAN party site with tickets and seating"
   - name: Bookmarks
     repos:
       - url: https://github.com/AlexSciFier/neonlink
@@ -451,8 +449,6 @@ categories:
             description: "CMS for multilingual sites, blogs, and APIs"
           - url: https://github.com/pimcore/pimcore
             description: "Product data, assets, and web content"
-          - url: https://github.com/publify/publify
-            description: "Publishing site on Rails, built around a blog"
           - url: https://github.com/redaxo/core
             description: "Website CMS with custom content modules"
           - url: https://github.com/superdesk/superdesk
@@ -515,6 +511,8 @@ categories:
             description: "PHP blog with Markdown, plugins, and themes"
           - url: https://github.com/talen8/FlecBlog
             description: "Blog engine with posts and comments"
+          - url: https://github.com/publify/publify
+            description: "Publishing site on Rails, built around a blog"
       - name: Headless
         repos:
           - url: https://github.com/Cockpit-HQ/Cockpit
@@ -612,6 +610,8 @@ categories:
         description: "Point of sale for a shop"
       - url: https://github.com/mindstellar/shopclass
         description: "Classifieds and marketplace"
+      - url: https://github.com/Cybrarist/Discount-Bandit
+        description: "Price tracker for shops, with alerts"
   - name: Communication
     subcategories:
       - name: Email Suites
@@ -862,6 +862,7 @@ categories:
             description: "Social network you host yourself"
           - url: https://github.com/pixelfed/pixelfed
             description: "Federated network for sharing photos"
+          - url: https://github.com/redlib-org/redlib
       - name: Comments
         repos:
           - url: https://github.com/ArtalkJS/Artalk
@@ -1399,7 +1400,6 @@ categories:
             description: "Manages document drafts, approval, and publication"
   - name: Feed Readers
     repos:
-      - url: https://github.com/redlib-org/redlib
       - url: https://github.com/0x2E/fusion
         description: "RSS reader with search, a Fever API, and no AI"
       - url: https://github.com/Athou/commafeed
@@ -1886,8 +1886,6 @@ categories:
         description: "Checks style and grammar in more than 25 languages"
       - url: https://github.com/LibreTranslate/LibreTranslate
         description: "Translates text with Argos, not Google or Azure"
-      - url: https://github.com/svdC1/mirumoji
-        description: "Tools for learning Japanese through immersion"
   - name: Learning
     repos:
       - url: https://github.com/KL-Psychological-Methodology/ESMira
@@ -1916,6 +1914,8 @@ categories:
         description: "Learning site for teachers, administrators, and students"
       - url: https://github.com/Selleo/mentingo
         description: "Learning platform you host yourself"
+      - url: https://github.com/svdC1/mirumoji
+        description: "Tools for learning Japanese through immersion"
   - name: Manufacturing
     repos:
       - url: https://github.com/cncjs/cncjs
@@ -2333,8 +2333,6 @@ categories:
     subcategories:
       - name: Budget
         repos:
-          - url: https://github.com/Cybrarist/Discount-Bandit
-            description: "Price tracker for shops, with alerts"
           - url: https://github.com/actualbudget/actual
             description: "Tracks personal finances locally, and can sync devices"
           - url: https://github.com/afaneca/myfin
@@ -2615,6 +2613,8 @@ categories:
         description: "Questionnaires, exams, polls, and quizzes with analysis"
       - url: https://github.com/ClaperCo/Claper
         description: "Polls, quizzes, Q&A, and captions on a slide deck"
+      - url: https://github.com/lukevella/rallly
+        description: "Polls to find a time that works for a group"
   - name: Radio
     repos:
       - url: https://github.com/wavelog/wavelog
