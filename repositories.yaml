@@ -727,10 +727,6 @@ categories:
             description: "Matrix homeserver you run on your own server"
           - url: https://github.com/fluxerapp/fluxer
             description: "Free and instant messaging and VoIP chat app built for friends"
-          - url: https://github.com/globaleaks/globaleaks-whistleblowing-software
-            description: "Anonymous whistleblowing platform"
-          - url: https://github.com/hyphanet/fred
-            description: "Peer-to-peer network for private publishing"
           - url: https://github.com/jeremyckahn/chitchatter
             description: "Secure peer-to-peer chat that is serverless, decentralized"
           - url: https://github.com/matrix-construct/tuwunel
@@ -863,6 +859,8 @@ categories:
           - url: https://github.com/pixelfed/pixelfed
             description: "Federated network for sharing photos"
           - url: https://github.com/redlib-org/redlib
+          - url: https://github.com/hyphanet/fred
+            description: "Peer-to-peer network for private publishing"
       - name: Comments
         repos:
           - url: https://github.com/ArtalkJS/Artalk
@@ -1012,8 +1010,6 @@ categories:
       - url: https://github.com/tomershvueli/homepage
       - url: https://github.com/Turbootzz/Nimbus
         description: "Homelab dashboard with live health checks"
-      - url: https://github.com/garlic-signage/garlic-hub
-        description: "Manages signage screens, content, and playlists"
       - url: https://github.com/pawelmalak/flame
         description: "Start page for your services"
       - url: https://github.com/causefx/Organizr
@@ -2780,6 +2776,8 @@ categories:
             description: "Detects threats and responds on your hosts"
           - url: https://github.com/fabriziosalmi/wildbox
             description: "Threat feeds, AWS posture checks, and vulnerability tracking"
+          - url: https://github.com/globaleaks/globaleaks-whistleblowing-software
+            description: "Anonymous whistleblowing platform"
   - name: Tasks
     subcategories:
       - name: Personal
@@ -2954,6 +2952,8 @@ categories:
         description: "Converts text between formats in the browser"
       - url: https://github.com/luizbizzio/local-https
         description: "Issues and renews local HTTPS certificates"
+      - url: https://github.com/garlic-signage/garlic-hub
+        description: "Manages signage screens, content, and playlists"
   - name: Vehicles
     repos:
       - url: https://github.com/evcc-io/evcc
