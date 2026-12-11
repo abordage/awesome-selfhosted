@@ -2738,38 +2738,44 @@ categories:
           - url: https://github.com/theotherp/nzbhydra2
             description: "Metasearch for Usenet indexers and torrent trackers"
   - name: Security
-    repos:
-      - url: https://github.com/TecharoHQ/anubis
-        description: "Challenges HTTP clients to stop scraper bots"
-      - url: https://github.com/beelzebub-labs/beelzebub
-        description: "Deploys decoy services and records attacker actions"
-      - url: https://github.com/thinkst/opencanary
-        description: "Multi-protocol honeypot that alerts when someone connects"
-      - url: https://github.com/Cisco-Talos/clamav
-        description: "Antivirus engine for trojans, viruses, and other malware"
-      - url: https://github.com/crowdsecurity/crowdsec
-        description: "Detects attacks and shares blocklists"
-      - url: https://github.com/fail2ban/fail2ban
-      - url: https://github.com/mosparo/mosparo
-        description: "Checks form fields against rules and blocks spam"
-      - url: https://github.com/OISF/suricata
-        description: "Detects intrusions, blocks them, and monitors traffic"
-      - url: https://github.com/smallstep/certificates
-        description: "Issues TLS and SSH certificates, and serves ACME"
-      - url: https://github.com/wazuh/wazuh
-        description: "Detects threats and responds on your hosts"
-      - url: https://github.com/bunkerity/bunkerweb
-        description: "Web application firewall and reverse proxy on NGINX"
-      - url: https://github.com/chaitin/SafeLine
-        description: "Web application firewall for sites you host"
-      - url: https://github.com/Safe3/uusec-waf
-        description: "Web application firewall with semantic and runtime checks"
-      - url: https://github.com/owasp-modsecurity/ModSecurity
-        description: "Web application firewall engine"
-      - url: https://github.com/andreicscs/HoneyWire
-        description: "Tripwires and decoys that alert on contact"
-      - url: https://github.com/fabriziosalmi/wildbox
-        description: "Threat feeds, AWS posture checks, and vulnerability tracking"
+    subcategories:
+      - name: WAF
+        repos:
+          - url: https://github.com/bunkerity/bunkerweb
+            description: "Web application firewall and reverse proxy on NGINX"
+          - url: https://github.com/chaitin/SafeLine
+            description: "Web application firewall for sites you host"
+          - url: https://github.com/Safe3/uusec-waf
+            description: "Web application firewall with semantic and runtime checks"
+          - url: https://github.com/owasp-modsecurity/ModSecurity
+            description: "Web application firewall engine"
+      - name: Honeypots
+        repos:
+          - url: https://github.com/beelzebub-labs/beelzebub
+            description: "Deploys decoy services and records attacker actions"
+          - url: https://github.com/thinkst/opencanary
+            description: "Multi-protocol honeypot that alerts when someone connects"
+          - url: https://github.com/andreicscs/HoneyWire
+            description: "Tripwires and decoys that alert on contact"
+      - name: Detection
+        repos:
+          - url: https://github.com/TecharoHQ/anubis
+            description: "Challenges HTTP clients to stop scraper bots"
+          - url: https://github.com/Cisco-Talos/clamav
+            description: "Antivirus engine for trojans, viruses, and other malware"
+          - url: https://github.com/crowdsecurity/crowdsec
+            description: "Detects attacks and shares blocklists"
+          - url: https://github.com/fail2ban/fail2ban
+          - url: https://github.com/mosparo/mosparo
+            description: "Checks form fields against rules and blocks spam"
+          - url: https://github.com/OISF/suricata
+            description: "Detects intrusions, blocks them, and monitors traffic"
+          - url: https://github.com/smallstep/certificates
+            description: "Issues TLS and SSH certificates, and serves ACME"
+          - url: https://github.com/wazuh/wazuh
+            description: "Detects threats and responds on your hosts"
+          - url: https://github.com/fabriziosalmi/wildbox
+            description: "Threat feeds, AWS posture checks, and vulnerability tracking"
   - name: Tasks
     subcategories:
       - name: Personal
