@@ -1984,7 +1984,7 @@ categories:
         description: "Tracks flight, hotel, and rental prices"
   - name: Media
     subcategories:
-      - name: Music
+      - name: Streaming
         repos:
           - url: https://github.com/sergree/matchering
           - url: https://github.com/Yooooomi/your_spotify
@@ -1994,8 +1994,6 @@ categories:
             description: "Streams a large music collection to a browser or phone"
           - url: https://github.com/ampache/ampache
             description: "Web based audio/video streaming application and file manager"
-          - url: https://github.com/AzuraCast/AzuraCast
-            description: "Web radio station, with a web UI"
           - url: https://github.com/beetbox/beets
           - url: https://github.com/benkaiser/stretto
           - url: https://github.com/blackcandy-org/blackcandy
@@ -2004,8 +2002,6 @@ categories:
             description: "Music server built for collectors"
           - url: https://github.com/clangen/musikcube
             description: "Terminal music player and streaming server"
-          - url: https://github.com/dpipstudio/botwave
-            description: "Broadcasts audio over FM from a Raspberry Pi"
           - url: https://github.com/epoupon/lms
             description: "Streams a music collection, with Subsonic and MusicBrainz"
           - url: https://github.com/FoxxMD/multi-scrobbler
@@ -2016,8 +2012,6 @@ categories:
             description: "Serves audiobooks from folders on disk"
           - url: https://github.com/koel/koel
             description: "Streams a music library, with playlists, radio, and podcasts"
-          - url: https://github.com/LibreTime/libretime
-            description: "Runs an online or over-the-air radio station"
           - url: https://github.com/lms-community/slimserver
             description: "Server for Squeezebox and compatible players"
           - url: https://github.com/moode-player/moode
@@ -2042,6 +2036,14 @@ categories:
             description: "Desktop and web player for Navidrome, Jellyfin, and Subsonic"
           - url: https://github.com/ParsonLabs/parson
             description: "Music server for a folder of files"
+      - name: Radio
+        repos:
+          - url: https://github.com/AzuraCast/AzuraCast
+            description: "Web radio station, with a web UI"
+          - url: https://github.com/dpipstudio/botwave
+            description: "Broadcasts audio over FM from a Raspberry Pi"
+          - url: https://github.com/LibreTime/libretime
+            description: "Runs an online or over-the-air radio station"
       - name: Podcasts
         repos:
           - url: https://github.com/madeofpendletonwool/PinePods
