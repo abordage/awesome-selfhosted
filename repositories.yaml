@@ -28,59 +28,65 @@ categories:
       - url: https://github.com/ekylibre/ekylibre
         description: "Farm ERP for fields, stock, and sales"
   - name: AI
-    repos:
-      - url: https://github.com/agenta-ai/agenta
-        description: "Workspace where a team builds agents by chatting"
-      - url: https://github.com/av/harbor
-        description: "CLI that starts a local stack of LLM tools"
-      - url: https://github.com/defilantech/LLMKube
-        description: "Kubernetes operator for models on NVIDIA, AMD, and Apple Silicon"
-      - url: https://github.com/infiniflow/ragflow
-        description: "Retrieval-augmented generation over your documents"
-      - url: https://github.com/ItzCrazyKns/Vane
-        description: "Answers from the web on your hardware and cites sources"
-      - url: https://github.com/khoj-ai/khoj
-        description: "Answers from your documents and the web, and runs agents"
-      - url: https://github.com/langflow-ai/langflow
-        description: "Visual builder for AI agents and workflows"
-      - url: https://github.com/LearningCircuit/local-deep-research
-        description: "Researches across search engines and cites sources"
-      - url: https://github.com/LibreChat-AI/LibreChat
-        description: "Chat UI for many models, with agents and tools"
-      - url: https://github.com/Mintplex-Labs/anything-llm
-        description: "Chat with your documents, for several users"
-      - url: https://github.com/mudler/LocalAI
-        description: "OpenAI-compatible API for models on your hardware"
-      - url: https://github.com/ollama/ollama
-        description: "Runs open models on your machine or in the cloud"
-      - url: https://github.com/onyx-dot-app/onyx
-        description: "Indexes team apps so chat and agents can use them"
-      - url: https://github.com/pablocaeg/sloptotal
-        description: "Scores text with 23 detectors and one combined verdict"
-      - url: https://github.com/vllm-project/vllm
-        description: "High-throughput and memory-efficient inference and serving engine"
-      - url: https://github.com/lutzroeder/netron
-        description: "Viewer for neural network model files"
-      - url: https://github.com/leon-ai/leon
-        description: "Personal assistant that remembers what matters to you"
-      - url: https://github.com/comet-ml/opik
-        description: "Traces and evaluates LLM applications"
-      - url: https://github.com/langfuse/langfuse
-        description: "Traces and evaluates LLM applications"
-      - url: https://github.com/mnfst/llm-gateway
-        description: "Sends each request to the right model through one API"
-      - url: https://github.com/AUTOMATIC1111/stable-diffusion-webui
-        description: "Generates and edits Stable Diffusion images"
-      - url: https://github.com/Comfy-Org/ComfyUI
-        description: "Node editor for image and video generation"
-      - url: https://github.com/oobabooga/textgen
-        description: "Desktop app for local language models, with an API"
-      - url: https://github.com/SillyTavern/SillyTavern
-        description: "Local chat UI for language models, images, and speech"
-      - url: https://github.com/invoke-ai/InvokeAI
-        description: "Generates images and video, with a canvas and nodes"
-      - url: https://github.com/chatchat-space/Langchain-Chatchat
-        description: "Knowledge base and chat UI for local models"
+    subcategories:
+      - name: Inference
+        repos:
+          - url: https://github.com/ollama/ollama
+            description: "Runs open models on your machine or in the cloud"
+          - url: https://github.com/mudler/LocalAI
+            description: "OpenAI-compatible API for models on your hardware"
+          - url: https://github.com/vllm-project/vllm
+            description: "High-throughput and memory-efficient inference and serving engine"
+          - url: https://github.com/oobabooga/textgen
+            description: "Desktop app for local language models, with an API"
+          - url: https://github.com/defilantech/LLMKube
+            description: "Kubernetes operator for models on NVIDIA, AMD, and Apple Silicon"
+          - url: https://github.com/mnfst/llm-gateway
+            description: "Sends each request to the right model through one API"
+      - name: Image
+        repos:
+          - url: https://github.com/AUTOMATIC1111/stable-diffusion-webui
+            description: "Generates and edits Stable Diffusion images"
+          - url: https://github.com/Comfy-Org/ComfyUI
+            description: "Node editor for image and video generation"
+          - url: https://github.com/invoke-ai/InvokeAI
+            description: "Generates images and video, with a canvas and nodes"
+      - name: Chat
+        repos:
+          - url: https://github.com/LibreChat-AI/LibreChat
+            description: "Chat UI for many models, with agents and tools"
+          - url: https://github.com/Mintplex-Labs/anything-llm
+            description: "Chat with your documents, for several users"
+          - url: https://github.com/SillyTavern/SillyTavern
+            description: "Local chat UI for language models, images, and speech"
+          - url: https://github.com/chatchat-space/Langchain-Chatchat
+            description: "Knowledge base and chat UI for local models"
+          - url: https://github.com/leon-ai/leon
+            description: "Personal assistant that remembers what matters to you"
+          - url: https://github.com/khoj-ai/khoj
+            description: "Answers from your documents and the web, and runs agents"
+          - url: https://github.com/onyx-dot-app/onyx
+            description: "Indexes team apps so chat and agents can use them"
+          - url: https://github.com/infiniflow/ragflow
+            description: "Retrieval-augmented generation over your documents"
+          - url: https://github.com/ItzCrazyKns/Vane
+            description: "Answers from the web on your hardware and cites sources"
+          - url: https://github.com/LearningCircuit/local-deep-research
+            description: "Researches across search engines and cites sources"
+          - url: https://github.com/agenta-ai/agenta
+            description: "Workspace where a team builds agents by chatting"
+          - url: https://github.com/langflow-ai/langflow
+            description: "Visual builder for AI agents and workflows"
+          - url: https://github.com/av/harbor
+            description: "CLI that starts a local stack of LLM tools"
+          - url: https://github.com/lutzroeder/netron
+            description: "Viewer for neural network model files"
+          - url: https://github.com/comet-ml/opik
+            description: "Traces and evaluates LLM applications"
+          - url: https://github.com/langfuse/langfuse
+            description: "Traces and evaluates LLM applications"
+          - url: https://github.com/pablocaeg/sloptotal
+            description: "Scores text with 23 detectors and one combined verdict"
   - name: Analytics
     subcategories:
       - name: Web Analytics
