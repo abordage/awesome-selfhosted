@@ -364,6 +364,14 @@ categories:
         description: "Publishes a calendar, takes RSVPs, and sells tickets"
       - url: https://github.com/evroon/bracket
         description: "Single elimination, round-robin, and Swiss tournaments"
+      - url: https://github.com/CatoTH/antragsgruen
+        description: "Motions and amendments for meetings"
+      - url: https://github.com/indico/indico
+        description: "Event management for conferences and meetings"
+      - url: https://github.com/openSUSE/osem
+      - url: https://github.com/pretalx/pretalx
+      - url: https://github.com/OpenSlides/OpenSlides
+        description: "Manages an assembly agenda, motions, and elections"
   - name: Bookmarks
     repos:
       - url: https://github.com/AlexSciFier/neonlink
@@ -928,16 +936,6 @@ categories:
             description: "Docker images for the Snikket messaging service"
           - url: https://github.com/tigase/tigase-server
             description: "Modular XMPP server written in Java"
-  - name: Conferences
-    repos:
-      - url: https://github.com/CatoTH/antragsgruen
-        description: "Motions and amendments for meetings"
-      - url: https://github.com/indico/indico
-        description: "Event management for conferences and meetings"
-      - url: https://github.com/openSUSE/osem
-      - url: https://github.com/pretalx/pretalx
-      - url: https://github.com/OpenSlides/OpenSlides
-        description: "Manages an assembly agenda, motions, and elections"
   - name: Business
     subcategories:
       - name: ERP
