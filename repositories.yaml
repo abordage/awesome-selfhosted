@@ -242,12 +242,10 @@ categories:
             description: "Image that installs popular apps on a device"
           - url: https://github.com/bashrc2/libreserver
             description: "Server system for mail, chat, wikis, and social apps"
-  - name: Archiving
+  - name: Web Archiving
     repos:
       - url: https://github.com/ArchiveBox/ArchiveBox
         description: "Saves web pages and their assets"
-      - url: https://github.com/archivesspace/archivesspace
-        description: "Manages archives, manuscripts, and digital objects"
       - url: https://github.com/wabarc/wayback
         description: "Saves pages to web archives and plays them back"
       - url: https://github.com/webrecorder/browsertrix-crawler
@@ -371,41 +369,45 @@ categories:
       - url: https://github.com/byceps/byceps
         description: "LAN party site with tickets and seating"
   - name: Bookmarks
-    repos:
-      - url: https://github.com/AlexSciFier/neonlink
-        description: "Bookmark service with tags and search"
-      - url: https://github.com/beromir/Servas
-        description: "Bookmark manager with tags, groups, and several users"
-      - url: https://github.com/denho/faved
-        description: "Bookmark manager for large private collections"
-      - url: https://github.com/go-shiori/shiori
-        description: "Saves bookmarks from the command line or the web"
-      - url: https://github.com/jarun/Buku
-        description: "Command-line manager for a private bookmark file"
-      - url: https://github.com/jonschoning/espial
-        description: "Bookmark server for several user accounts"
-      - url: https://github.com/karakeep-app/karakeep
-        description: "Saves links, notes, images, and PDFs"
-      - url: https://github.com/Kovah/LinkAce
-        description: "Bookmark archive you can organize and share"
-      - url: https://github.com/linkwarden/linkwarden
-        description: "Shared bookmarks, with notes and saved copies"
-      - url: https://github.com/shaarli/Shaarli
-        description: "Personal bookmarking service"
-      - url: https://github.com/sissbruecker/linkding
-        description: "Bookmark manager with a small interface"
-      - url: https://github.com/arran4/gobookmarks
-        description: "Start page that renders bookmarks from a text file"
-      - url: https://github.com/omnivore-app/omnivore
-        description: "Read-later app for articles"
-      - url: https://github.com/wallabag/wallabag
-        description: "Saves web pages for later and extracts the content"
-      - url: https://github.com/ncarlier/readflow
-        description: "Saves articles to read later, including offline"
-      - url: https://github.com/goniszewski/grimoire
-        description: "Saves links locally and searches them later"
-      - url: https://github.com/bouncepaw/betula
-        description: "Federated bookmark manager"
+    subcategories:
+      - name: Bookmarks
+        repos:
+          - url: https://github.com/AlexSciFier/neonlink
+            description: "Bookmark service with tags and search"
+          - url: https://github.com/beromir/Servas
+            description: "Bookmark manager with tags, groups, and several users"
+          - url: https://github.com/denho/faved
+            description: "Bookmark manager for large private collections"
+          - url: https://github.com/go-shiori/shiori
+            description: "Saves bookmarks from the command line or the web"
+          - url: https://github.com/jarun/Buku
+            description: "Command-line manager for a private bookmark file"
+          - url: https://github.com/jonschoning/espial
+            description: "Bookmark server for several user accounts"
+          - url: https://github.com/karakeep-app/karakeep
+            description: "Saves links, notes, images, and PDFs"
+          - url: https://github.com/Kovah/LinkAce
+            description: "Bookmark archive you can organize and share"
+          - url: https://github.com/linkwarden/linkwarden
+            description: "Shared bookmarks, with notes and saved copies"
+          - url: https://github.com/shaarli/Shaarli
+            description: "Personal bookmarking service"
+          - url: https://github.com/sissbruecker/linkding
+            description: "Bookmark manager with a small interface"
+          - url: https://github.com/arran4/gobookmarks
+            description: "Start page that renders bookmarks from a text file"
+          - url: https://github.com/goniszewski/grimoire
+            description: "Saves links locally and searches them later"
+          - url: https://github.com/bouncepaw/betula
+            description: "Federated bookmark manager"
+      - name: Read Later
+        repos:
+          - url: https://github.com/omnivore-app/omnivore
+            description: "Read-later app for articles"
+          - url: https://github.com/wallabag/wallabag
+            description: "Saves web pages for later and extracts the content"
+          - url: https://github.com/ncarlier/readflow
+            description: "Saves articles to read later, including offline"
   - name: Calendar
     repos:
       - url: https://github.com/intri-in/manage-my-damn-life-nextjs
@@ -1283,6 +1285,8 @@ categories:
         repos:
           - url: https://github.com/ckan/ckan
             description: "Catalog and portal for open data"
+          - url: https://github.com/archivesspace/archivesspace
+            description: "Manages archives, manuscripts, and digital objects"
           - url: https://github.com/collectiveaccess/providence
             description: "Catalogs museum and archive collections and their media"
           - url: https://github.com/omeka/omeka-s
@@ -1782,21 +1786,25 @@ categories:
       - url: https://github.com/maverick1982/esp32-nut
         description: "NUT server for a UPS on ESP32"
   - name: Human Resources
-    repos:
-      - url: https://github.com/chiefonboarding/ChiefOnboarding
-        description: "Onboards a new hire in Slack or in the dashboard"
-      - url: https://github.com/Admidio/admidio
-        description: "Manages club members, groups, roles, and events"
-      - url: https://github.com/frappe/hrms
-        description: "Manages employees, leave, onboarding, and payroll"
-      - url: https://github.com/minthcm/minthcm
-        description: "HR system you host and connect to your own agents"
-      - url: https://github.com/galette/galette
-        description: "Membership management for an association"
-      - url: https://github.com/hitobito/hitobito
-        description: "Membership management for clubs and associations"
-      - url: https://github.com/lantingzhang1119/cohort-harbor
-        description: "Employee onboarding and policy checks"
+    subcategories:
+      - name: Staff
+        repos:
+          - url: https://github.com/chiefonboarding/ChiefOnboarding
+            description: "Onboards a new hire in Slack or in the dashboard"
+          - url: https://github.com/frappe/hrms
+            description: "Manages employees, leave, onboarding, and payroll"
+          - url: https://github.com/minthcm/minthcm
+            description: "HR system you host and connect to your own agents"
+          - url: https://github.com/lantingzhang1119/cohort-harbor
+            description: "Employee onboarding and policy checks"
+      - name: Membership
+        repos:
+          - url: https://github.com/Admidio/admidio
+            description: "Manages club members, groups, roles, and events"
+          - url: https://github.com/galette/galette
+            description: "Membership management for an association"
+          - url: https://github.com/hitobito/hitobito
+            description: "Membership management for clubs and associations"
   - name: Identity
     repos:
       - url: https://github.com/mozilla/fxa
@@ -1888,6 +1896,8 @@ categories:
         description: "Checks style and grammar in more than 25 languages"
       - url: https://github.com/LibreTranslate/LibreTranslate
         description: "Translates text with Argos, not Google or Azure"
+      - url: https://github.com/svdC1/mirumoji
+        description: "Tools for learning Japanese through immersion"
   - name: Learning
     repos:
       - url: https://github.com/KL-Psychological-Methodology/ESMira
@@ -1916,8 +1926,6 @@ categories:
         description: "Learning site for teachers, administrators, and students"
       - url: https://github.com/Selleo/mentingo
         description: "Learning platform you host yourself"
-      - url: https://github.com/svdC1/mirumoji
-        description: "Tools for learning Japanese through immersion"
   - name: Manufacturing
     subcategories:
       - name: 3D Printing
@@ -2623,7 +2631,7 @@ categories:
         description: "Polls, quizzes, Q&A, and captions on a slide deck"
       - url: https://github.com/lukevella/rallly
         description: "Polls to find a time that works for a group"
-  - name: Radio
+  - name: Amateur Radio
     repos:
       - url: https://github.com/wavelog/wavelog
         description: "Cloudlog fork that logs amateur radio contacts"
