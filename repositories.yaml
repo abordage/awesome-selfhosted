@@ -172,7 +172,7 @@ categories:
             description: "Deploys applications, databases, and servers"
           - url: https://github.com/portainer/portainer
             description: "Container UI for Docker, Swarm, Podman, and Kubernetes"
-          - url: https://github.com/sandstorm-io/sandstorm
+          - url: https://github.com/sandstorm-org/sandstorm
             description: "Runs a suite of web apps from hardened packages"
           - url: https://github.com/teleclimber/Dropserver
             description: "Platform for small personal web apps"
@@ -949,7 +949,7 @@ categories:
             description: "Invoices, stock, and people in one system"
           - url: https://github.com/odoo/odoo
             description: "Suite of business apps for CRM, warehouse, and HR"
-          - url: https://github.com/ever-co/ever-gauzy
+          - url: https://github.com/ever-co/gauzy
             description: "Business platform for ERP, CRM, and HR"
           - url: https://github.com/aureuserp/aureuserp
             description: "ERP on Laravel for accounting, stock, and HR"
@@ -1151,7 +1151,7 @@ categories:
             description: "Feature flags that control a rollout"
       - name: Localization
         repos:
-          - url: https://github.com/ever-co/ever-traduora
+          - url: https://github.com/ever-co/traduora
             description: "Translation manager for app strings"
           - url: https://github.com/Lessify/localess
             description: "Translation management tool and content management system"
@@ -2894,7 +2894,7 @@ categories:
       - url: https://github.com/yourselfhosted/slash
         description: "Shortens and organizes links"
       - url: https://github.com/azlux/Simple-URL-Shortener
-      - url: https://github.com/shlinkio/shlink
+      - url: https://github.com/getshlink/shlink
         description: "Shortens URLs on a domain you choose"
       - url: https://github.com/SinTan1729/chhoto-url
         description: "Small URL shortener with no extra features"
