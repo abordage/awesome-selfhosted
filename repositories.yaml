@@ -257,48 +257,54 @@ categories:
       - url: https://github.com/Own-Data-Privateer/hoardy-web
         description: "Captures pages in the background as you browse"
   - name: Automation
-    repos:
-      - url: https://github.com/activepieces/activepieces
-        description: "Workflow automation that connects your services"
-      - url: https://github.com/apache/airflow
-        description: "Schedules and monitors data pipelines"
-      - url: https://github.com/automatisch/automatisch
-        description: "Connects services such as Slack into workflows"
-      - url: https://github.com/cvhariharan/flowctl
-        description: "Lets people run approved workflows from one binary"
-      - url: https://github.com/dagucloud/dagu
-        description: "Workflow runner for scripts, SSH, and containers"
-      - url: https://github.com/dgtlmoon/changedetection.io
-        description: "Alerts when a web page changes"
-      - url: https://github.com/fccview/cronmaster
-        description: "Web UI for cron jobs, with live logs"
-      - url: https://github.com/flohoss/gocron
-        description: "Runs YAML jobs on a cron schedule, with a web UI"
-      - url: https://github.com/huginn/huginn
-        description: "Create agents that monitor and act on your behalf"
-      - url: https://github.com/jhuckaby/Cronicle
-        description: "Distributed task scheduler, version 1 ends in 2026"
-      - url: https://github.com/kestra-io/kestra
-        description: "Orchestrates workflows from events and schedules"
-      - url: https://github.com/kibitzr/kibitzr
-      - url: https://github.com/OliveTin/OliveTin
-        description: "Web buttons that run shell commands you defined"
-      - url: https://github.com/orangecoding/fredy
-        description: "Watches European housing sites and sends alerts"
-      - url: https://github.com/ovh/utask
-        description: "Runs operational tasks from YAML definitions"
-      - url: https://github.com/semaphoreui/semaphore
-        description: "Web UI for Ansible, Terraform, and PowerShell"
-      - url: https://github.com/StackStorm/st2
-        description: "Takes actions across your tools when events arrive"
-      - url: https://github.com/windmill-labs/windmill
-        description: "Code-first platform for workflows, apps and AI agents"
-      - url: https://github.com/openspug/spug
-        description: "Operations panel for hosts and deploys"
-      - url: https://github.com/hassancs91/PyRun
-        description: "Runs and schedules Python scripts"
-      - url: https://github.com/ptweezy/cronstable
-        description: "Job scheduler with history and retries"
+    subcategories:
+      - name: Workflows
+        repos:
+          - url: https://github.com/activepieces/activepieces
+            description: "Workflow automation that connects your services"
+          - url: https://github.com/apache/airflow
+            description: "Schedules and monitors data pipelines"
+          - url: https://github.com/automatisch/automatisch
+            description: "Connects services such as Slack into workflows"
+          - url: https://github.com/cvhariharan/flowctl
+            description: "Lets people run approved workflows from one binary"
+          - url: https://github.com/dagucloud/dagu
+            description: "Workflow runner for scripts, SSH, and containers"
+          - url: https://github.com/huginn/huginn
+            description: "Create agents that monitor and act on your behalf"
+          - url: https://github.com/kestra-io/kestra
+            description: "Orchestrates workflows from events and schedules"
+          - url: https://github.com/OliveTin/OliveTin
+            description: "Web buttons that run shell commands you defined"
+          - url: https://github.com/ovh/utask
+            description: "Runs operational tasks from YAML definitions"
+          - url: https://github.com/semaphoreui/semaphore
+            description: "Web UI for Ansible, Terraform, and PowerShell"
+          - url: https://github.com/StackStorm/st2
+            description: "Takes actions across your tools when events arrive"
+          - url: https://github.com/windmill-labs/windmill
+            description: "Code-first platform for workflows, apps and AI agents"
+          - url: https://github.com/openspug/spug
+            description: "Operations panel for hosts and deploys"
+      - name: Schedulers
+        repos:
+          - url: https://github.com/fccview/cronmaster
+            description: "Web UI for cron jobs, with live logs"
+          - url: https://github.com/flohoss/gocron
+            description: "Runs YAML jobs on a cron schedule, with a web UI"
+          - url: https://github.com/jhuckaby/Cronicle
+            description: "Distributed task scheduler, version 1 ends in 2026"
+          - url: https://github.com/hassancs91/PyRun
+            description: "Runs and schedules Python scripts"
+          - url: https://github.com/ptweezy/cronstable
+            description: "Job scheduler with history and retries"
+      - name: Watches
+        repos:
+          - url: https://github.com/dgtlmoon/changedetection.io
+            description: "Alerts when a web page changes"
+          - url: https://github.com/orangecoding/fredy
+            description: "Watches European housing sites and sends alerts"
+          - url: https://github.com/kibitzr/kibitzr
   - name: Backup
     repos:
       - url: https://github.com/duplicati/duplicati
@@ -1024,44 +1030,52 @@ categories:
           - url: https://github.com/sethcottle/littlelink
             description: "Link page with ready-made branded buttons"
   - name: Databases
-    repos:
-      - url: https://github.com/baserow/baserow
-        description: "Database you build in the browser, without code"
-      - url: https://github.com/bytebase/bytebase
-        description: "Reviews and controls changes to your databases"
-      - url: https://github.com/chartdb/chartdb
-        description: "Visualizes a database schema from one query"
-      - url: https://github.com/cin12211/orca-q
-        description: "Database editor for SQL engines and Redis"
-      - url: https://github.com/datannur/datannur
-        description: "Data catalog that runs from static files"
-      - url: https://github.com/dbeaver/cloudbeaver
-        description: "Web interface for managing SQL databases"
-      - url: https://github.com/drawdb-io/drawdb
-        description: "Database diagram editor and SQL generator"
-      - url: https://github.com/libredb/libredb-studio
-        description: "Database client for several engines, in the browser"
-      - url: https://github.com/mathesar-foundation/mathesar
-        description: "Spreadsheet interface for PostgreSQL data"
-      - url: https://github.com/securitybunker/databunker
-        description: "Stores and tokenizes personal records"
-      - url: https://github.com/simonw/datasette
-        description: "Publishes a dataset as a site and an API"
-      - url: https://github.com/stackrender/stackrender
-        description: "Draws a database schema and generates SQL"
-      - url: https://github.com/teableio/teable
-        description: "Team database of tables, views, and an API"
-      - url: https://github.com/tigerbeetle/tigerbeetle
-        description: "Database for financial transactions"
-      - url: https://github.com/vrana/adminer
-      - url: https://github.com/azimuttapp/azimutt
-        description: "Explores a database schema and its data"
-      - url: https://github.com/apitable/apitable
-        description: "Spreadsheet database for a team"
-      - url: https://github.com/outerbase/studio
-        description: "Database studio in the browser"
-      - url: https://github.com/databasifylabs/databasify
-        description: "Panel for running your own databases"
+    subcategories:
+      - name: Spreadsheets
+        repos:
+          - url: https://github.com/baserow/baserow
+            description: "Database you build in the browser, without code"
+          - url: https://github.com/mathesar-foundation/mathesar
+            description: "Spreadsheet interface for PostgreSQL data"
+          - url: https://github.com/teableio/teable
+            description: "Team database of tables, views, and an API"
+          - url: https://github.com/apitable/apitable
+            description: "Spreadsheet database for a team"
+      - name: Clients
+        repos:
+          - url: https://github.com/cin12211/orca-q
+            description: "Database editor for SQL engines and Redis"
+          - url: https://github.com/dbeaver/cloudbeaver
+            description: "Web interface for managing SQL databases"
+          - url: https://github.com/libredb/libredb-studio
+            description: "Database client for several engines, in the browser"
+          - url: https://github.com/vrana/adminer
+          - url: https://github.com/outerbase/studio
+            description: "Database studio in the browser"
+          - url: https://github.com/databasifylabs/databasify
+            description: "Panel for running your own databases"
+      - name: Diagrams
+        repos:
+          - url: https://github.com/chartdb/chartdb
+            description: "Visualizes a database schema from one query"
+          - url: https://github.com/drawdb-io/drawdb
+            description: "Database diagram editor and SQL generator"
+          - url: https://github.com/stackrender/stackrender
+            description: "Draws a database schema and generates SQL"
+          - url: https://github.com/azimuttapp/azimutt
+            description: "Explores a database schema and its data"
+      - name: Databases
+        repos:
+          - url: https://github.com/bytebase/bytebase
+            description: "Reviews and controls changes to your databases"
+          - url: https://github.com/datannur/datannur
+            description: "Data catalog that runs from static files"
+          - url: https://github.com/securitybunker/databunker
+            description: "Stores and tokenizes personal records"
+          - url: https://github.com/simonw/datasette
+            description: "Publishes a dataset as a site and an API"
+          - url: https://github.com/tigerbeetle/tigerbeetle
+            description: "Database for financial transactions"
   - name: Design
     repos:
       - url: https://github.com/lovasoa/whitebophir
@@ -1405,49 +1419,53 @@ categories:
           - url: https://github.com/Stirling-Tools/Stirling-PDF
             description: "Edits, signs, redacts, and converts PDFs"
   - name: Feed Readers
-    repos:
-      - url: https://github.com/0x2E/fusion
-        description: "RSS reader with search, a Fever API, and no AI"
-      - url: https://github.com/Athou/commafeed
-        description: "Personal RSS reader in the style of Google Reader"
-      - url: https://github.com/DIYgod/RSSHub
-        description: "Aggregates many sources and serves them as RSS"
-      - url: https://github.com/fossar/selfoss
-      - url: https://github.com/FreshRSS/FreshRSS
-        description: "RSS aggregator that scrapes sites with no feed"
-      - url: https://github.com/georgemandis/bubo-rss
-      - url: https://github.com/jaesivsm/JARR
-      - url: https://github.com/johnwarne/upvote-rss
-        description: "Generates RSS of popular posts from Reddit, Lemmy, and Hacker News"
-      - url: https://github.com/LeedRSS/Leed
-        description: "Minimal RSS and Atom reader"
-      - url: https://github.com/lemon24/reader
-        description: "Python library that retrieves, stores, and manages feeds"
-      - url: https://github.com/miniflux/v2
-      - url: https://github.com/nkanaev/yarr
-        description: "Web feed aggregator in one binary, with no dependencies"
-      - url: https://github.com/pietheinstrengholt/rssmonster
-        description: "Groups reports of one event and explains the ranking"
-      - url: https://github.com/RSS-Bridge/rss-bridge
-      - url: https://github.com/rss2email/rss2email
-        description: "Emails you each new story from your feeds"
-      - url: https://github.com/samuelclay/NewsBlur
-        description: "News reader that learns what you like and shares stories"
-      - url: https://github.com/slurdge/goeland
-        description: "Turns RSS and Atom feeds into an email digest"
-      - url: https://github.com/stringer-rss/stringer
-        description: "RSS reader with no sharing and no recommendations"
-      - url: https://github.com/TheBigRoomXXL/tinyfeed
-        description: "Builds a static HTML page from RSS feeds"
-      - url: https://github.com/Tiendil/feeds.fun
-      - url: https://github.com/tontof/kriss_feed
-        description: "PHP feed reader in one file, with no database"
-      - url: https://github.com/tt-rss/tt-rss
-        description: "Web reader for RSS and Atom feeds"
-      - url: https://github.com/shouya/rss-funnel
-        description: "Filters, merges, and rewrites feeds, or builds one from HTML"
-      - url: https://github.com/kue02/Krss
-        description: "RSS reader in one binary"
+    subcategories:
+      - name: Readers
+        repos:
+          - url: https://github.com/0x2E/fusion
+            description: "RSS reader with search, a Fever API, and no AI"
+          - url: https://github.com/Athou/commafeed
+            description: "Personal RSS reader in the style of Google Reader"
+          - url: https://github.com/fossar/selfoss
+          - url: https://github.com/FreshRSS/FreshRSS
+            description: "RSS aggregator that scrapes sites with no feed"
+          - url: https://github.com/georgemandis/bubo-rss
+          - url: https://github.com/jaesivsm/JARR
+          - url: https://github.com/LeedRSS/Leed
+            description: "Minimal RSS and Atom reader"
+          - url: https://github.com/lemon24/reader
+            description: "Python library that retrieves, stores, and manages feeds"
+          - url: https://github.com/miniflux/v2
+          - url: https://github.com/nkanaev/yarr
+            description: "Web feed aggregator in one binary, with no dependencies"
+          - url: https://github.com/pietheinstrengholt/rssmonster
+            description: "Groups reports of one event and explains the ranking"
+          - url: https://github.com/rss2email/rss2email
+            description: "Emails you each new story from your feeds"
+          - url: https://github.com/samuelclay/NewsBlur
+            description: "News reader that learns what you like and shares stories"
+          - url: https://github.com/slurdge/goeland
+            description: "Turns RSS and Atom feeds into an email digest"
+          - url: https://github.com/stringer-rss/stringer
+            description: "RSS reader with no sharing and no recommendations"
+          - url: https://github.com/TheBigRoomXXL/tinyfeed
+            description: "Builds a static HTML page from RSS feeds"
+          - url: https://github.com/Tiendil/feeds.fun
+          - url: https://github.com/tontof/kriss_feed
+            description: "PHP feed reader in one file, with no database"
+          - url: https://github.com/tt-rss/tt-rss
+            description: "Web reader for RSS and Atom feeds"
+          - url: https://github.com/kue02/Krss
+            description: "RSS reader in one binary"
+      - name: Generators
+        repos:
+          - url: https://github.com/DIYgod/RSSHub
+            description: "Aggregates many sources and serves them as RSS"
+          - url: https://github.com/johnwarne/upvote-rss
+            description: "Generates RSS of popular posts from Reddit, Lemmy, and Hacker News"
+          - url: https://github.com/RSS-Bridge/rss-bridge
+          - url: https://github.com/shouya/rss-funnel
+            description: "Filters, merges, and rewrites feeds, or builds one from HTML"
   - name: Files
     subcategories:
       - name: File Managers
@@ -1719,31 +1737,35 @@ categories:
       - url: https://github.com/eigen-is/eigen
         description: "Mail, files, docs, and calendar you host"
   - name: Health
-    repos:
-      - url: https://github.com/babybuddy/babybuddy
-        description: "Buddy to help caregivers track sleep, feedings, diaper changes"
-      - url: https://github.com/cfu288/mere-medical
-        description: "Collects medical records from patient portals"
-      - url: https://github.com/DIGI-UW/OpenELIS-Global-2
-        description: "Laboratory information system for clinics"
-      - url: https://github.com/dreeveapp/dreeve
-        description: "Dashboard for sports and fitness files"
-      - url: https://github.com/openemr/openemr
-        description: "Electronic health records, scheduling, and billing"
-      - url: https://github.com/SamR1/FitTrackee
-        description: "Log of runs, rides, and other outdoor activities"
-      - url: https://github.com/TraceApps/nutritrace
-        description: "Nutrition log that stays on your server"
-      - url: https://github.com/wger-project/wger
-        description: "Tracks workouts, diet, and body weight"
-      - url: https://github.com/jovandeginste/workout-tracker
-        description: "Workout log with maps and statistics"
-      - url: https://github.com/Cawlumm/lyftr
-        description: "Log for workouts and progress"
-      - url: https://github.com/ovumcy/ovumcy-web
-        description: "Menstrual cycle tracker"
-      - url: https://github.com/TraceApps/lifttrace
-        description: "Workout log for weightlifting"
+    subcategories:
+      - name: Clinical
+        repos:
+          - url: https://github.com/cfu288/mere-medical
+            description: "Collects medical records from patient portals"
+          - url: https://github.com/DIGI-UW/OpenELIS-Global-2
+            description: "Laboratory information system for clinics"
+          - url: https://github.com/openemr/openemr
+            description: "Electronic health records, scheduling, and billing"
+      - name: Wellness
+        repos:
+          - url: https://github.com/babybuddy/babybuddy
+            description: "Buddy to help caregivers track sleep, feedings, diaper changes"
+          - url: https://github.com/dreeveapp/dreeve
+            description: "Dashboard for sports and fitness files"
+          - url: https://github.com/SamR1/FitTrackee
+            description: "Log of runs, rides, and other outdoor activities"
+          - url: https://github.com/TraceApps/nutritrace
+            description: "Nutrition log that stays on your server"
+          - url: https://github.com/wger-project/wger
+            description: "Tracks workouts, diet, and body weight"
+          - url: https://github.com/jovandeginste/workout-tracker
+            description: "Workout log with maps and statistics"
+          - url: https://github.com/Cawlumm/lyftr
+            description: "Log for workouts and progress"
+          - url: https://github.com/ovumcy/ovumcy-web
+            description: "Menstrual cycle tracker"
+          - url: https://github.com/TraceApps/lifttrace
+            description: "Workout log for weightlifting"
   - name: Home Automation
     repos:
       - url: https://github.com/arendst/Tasmota
@@ -1829,37 +1851,43 @@ categories:
       - url: https://github.com/apereo/cas
         description: "Single sign-on over CAS, SAML, OAuth, and OpenID"
   - name: Inventory
-    repos:
-      - url: https://github.com/benjaminjonard/koillection
-        description: "Catalog for collections of any kind"
-      - url: https://github.com/CellarBoss/cellarboss
-        description: "Tracks wines, bottles, and where they are stored"
-      - url: https://github.com/Donkie/Spoolman
-        description: "Tracks 3D-printer filament spools and how much is left"
-      - url: https://github.com/Epic-Breakfast-Productions/OpenQuarterMaster
-        description: "Inventory manager for parts and stock"
-      - url: https://github.com/grocy/grocy
-        description: "Groceries and household stock for a home"
-      - url: https://github.com/inventree/InvenTree
-        description: "Tracks parts and stock, with a web UI and an API"
-      - url: https://github.com/Kyonew/DVinyl
-        description: "Catalogs records, books, films, games, and other things"
-      - url: https://github.com/Part-DB/Part-DB-server
-        description: "Inventory for electronic parts"
-      - url: https://github.com/sysadminsmedia/homebox
-        description: "Home inventory and organization"
-      - url: https://github.com/sassanix/Warracker
-        description: "Tracks warranties and their expiry dates"
-      - url: https://github.com/GreaterWMS/GreaterWMS
-        description: "Warehouse management for stock and orders"
-      - url: https://github.com/DumbWareio/DumbAssets
-        description: "Tracks assets, their parts, warranties, and upkeep"
-      - url: https://github.com/lmmendes/attic
-        description: "Catalogs what a household owns, and where it sits"
-      - url: https://github.com/dadaloop82/EverShelf
-        description: "Pantry tracker with expiry dates"
-      - url: https://github.com/Inventoros/Inventoros
-        description: "Warehouse inventory"
+    subcategories:
+      - name: Home
+        repos:
+          - url: https://github.com/grocy/grocy
+            description: "Groceries and household stock for a home"
+          - url: https://github.com/sysadminsmedia/homebox
+            description: "Home inventory and organization"
+          - url: https://github.com/sassanix/Warracker
+            description: "Tracks warranties and their expiry dates"
+          - url: https://github.com/DumbWareio/DumbAssets
+            description: "Tracks assets, their parts, warranties, and upkeep"
+          - url: https://github.com/lmmendes/attic
+            description: "Catalogs what a household owns, and where it sits"
+          - url: https://github.com/dadaloop82/EverShelf
+            description: "Pantry tracker with expiry dates"
+      - name: Parts
+        repos:
+          - url: https://github.com/Donkie/Spoolman
+            description: "Tracks 3D-printer filament spools and how much is left"
+          - url: https://github.com/Epic-Breakfast-Productions/OpenQuarterMaster
+            description: "Inventory manager for parts and stock"
+          - url: https://github.com/inventree/InvenTree
+            description: "Tracks parts and stock, with a web UI and an API"
+          - url: https://github.com/Part-DB/Part-DB-server
+            description: "Inventory for electronic parts"
+          - url: https://github.com/GreaterWMS/GreaterWMS
+            description: "Warehouse management for stock and orders"
+          - url: https://github.com/Inventoros/Inventoros
+            description: "Warehouse inventory"
+      - name: Collections
+        repos:
+          - url: https://github.com/benjaminjonard/koillection
+            description: "Catalog for collections of any kind"
+          - url: https://github.com/CellarBoss/cellarboss
+            description: "Tracks wines, bottles, and where they are stored"
+          - url: https://github.com/Kyonew/DVinyl
+            description: "Catalogs records, books, films, games, and other things"
   - name: Knowledge
     repos:
       - url: https://github.com/elabftw/elabftw
@@ -1951,28 +1979,32 @@ categories:
           - url: https://github.com/Kymr10n/orkyo-community
             description: "Production schedule for a manufacturing team"
   - name: Maps
-    repos:
-      - url: https://github.com/GIScience/openrouteservice
-        description: "Routes, reachability areas, and travel-time matrices"
-      - url: https://github.com/graphhopper/graphhopper
-        description: "Routing engine for distance and directions"
-      - url: https://github.com/knrdl/bicimon
-      - url: https://github.com/maptiler/tileserver-gl
-        description: "Vector and raster maps with GL styles"
-      - url: https://github.com/nextgis/nextgisweb
-        description: "Web GIS for maps and geospatial data"
-      - url: https://github.com/noandrea/geo2tz
-        description: "Returns the time zone for a latitude and longitude"
-      - url: https://github.com/openstreetmap/openstreetmap-website
-        description: "Website and API for editing OpenStreetMap"
-      - url: https://github.com/opentripplanner/OpenTripPlanner
-        description: "Plans transit trips plus walking and cycling"
-      - url: https://github.com/osm-search/Nominatim
-        description: "Searches OpenStreetMap by name and by address"
-      - url: https://github.com/Project-OSRM/osrm-backend
-        description: "Finds the fastest route on OpenStreetMap data"
-      - url: https://github.com/open-geocode-rs/open-geocode
-        description: "Geocoder you run yourself"
+    subcategories:
+      - name: Routing
+        repos:
+          - url: https://github.com/GIScience/openrouteservice
+            description: "Routes, reachability areas, and travel-time matrices"
+          - url: https://github.com/graphhopper/graphhopper
+            description: "Routing engine for distance and directions"
+          - url: https://github.com/opentripplanner/OpenTripPlanner
+            description: "Plans transit trips plus walking and cycling"
+          - url: https://github.com/Project-OSRM/osrm-backend
+            description: "Finds the fastest route on OpenStreetMap data"
+      - name: Maps
+        repos:
+          - url: https://github.com/knrdl/bicimon
+          - url: https://github.com/maptiler/tileserver-gl
+            description: "Vector and raster maps with GL styles"
+          - url: https://github.com/nextgis/nextgisweb
+            description: "Web GIS for maps and geospatial data"
+          - url: https://github.com/noandrea/geo2tz
+            description: "Returns the time zone for a latitude and longitude"
+          - url: https://github.com/openstreetmap/openstreetmap-website
+            description: "Website and API for editing OpenStreetMap"
+          - url: https://github.com/osm-search/Nominatim
+            description: "Searches OpenStreetMap by name and by address"
+          - url: https://github.com/open-geocode-rs/open-geocode
+            description: "Geocoder you run yourself"
   - name: Travel
     repos:
       - url: https://github.com/Freika/dawarich
@@ -2442,33 +2474,39 @@ categories:
           - url: https://github.com/mybucks-online/app
             description: "Browser crypto wallet from a passphrase and PIN"
   - name: Network
-    repos:
-      - url: https://github.com/lancachenet/monolithic
-        description: "Caches game downloads on the LAN"
-      - url: https://github.com/alexjustesen/speedtest-tracker
-        description: "Schedules speed tests and alerts when the line slows"
-      - url: https://github.com/deepspace2/plugnpin
-        description: "Adds Docker containers to Pi-hole and a reverse proxy"
-      - url: https://github.com/Gibus21250/Wakupator
-        description: "Automatically starts machines based on incoming traffic"
-      - url: https://github.com/gnmyt/myspeed
-        description: "Records speed tests on a schedule and charts them"
-      - url: https://github.com/jason5ng32/MyIP
-        description: "Shows your IP address and network details"
-      - url: https://github.com/librespeed/speedtest
-        description: "Measures download, upload, ping, and jitter in the browser"
-      - url: https://github.com/netalertx/NetAlertX
-        description: "Discovers network devices and alerts on changes"
-      - url: https://github.com/openspeedtest/Speed-Test
-        description: "HTML5 speed test you host yourself"
-      - url: https://github.com/seriousm4x/UpSnap
-        description: "Wakes and shuts down LAN machines from a web page"
-      - url: https://github.com/aceberg/WatchYourLAN
-        description: "Scans the LAN and lists devices"
-      - url: https://github.com/xoriin/NetMap
-        description: "Map of devices on your network"
-      - url: https://github.com/291-Group/LAN-Sheriff
-        description: "Shows which servers your LAN talks to"
+    subcategories:
+      - name: Speed
+        repos:
+          - url: https://github.com/alexjustesen/speedtest-tracker
+            description: "Schedules speed tests and alerts when the line slows"
+          - url: https://github.com/gnmyt/myspeed
+            description: "Records speed tests on a schedule and charts them"
+          - url: https://github.com/librespeed/speedtest
+            description: "Measures download, upload, ping, and jitter in the browser"
+          - url: https://github.com/openspeedtest/Speed-Test
+            description: "HTML5 speed test you host yourself"
+      - name: Discovery
+        repos:
+          - url: https://github.com/netalertx/NetAlertX
+            description: "Discovers network devices and alerts on changes"
+          - url: https://github.com/aceberg/WatchYourLAN
+            description: "Scans the LAN and lists devices"
+          - url: https://github.com/xoriin/NetMap
+            description: "Map of devices on your network"
+          - url: https://github.com/291-Group/LAN-Sheriff
+            description: "Shows which servers your LAN talks to"
+      - name: Tools
+        repos:
+          - url: https://github.com/lancachenet/monolithic
+            description: "Caches game downloads on the LAN"
+          - url: https://github.com/deepspace2/plugnpin
+            description: "Adds Docker containers to Pi-hole and a reverse proxy"
+          - url: https://github.com/Gibus21250/Wakupator
+            description: "Automatically starts machines based on incoming traffic"
+          - url: https://github.com/jason5ng32/MyIP
+            description: "Shows your IP address and network details"
+          - url: https://github.com/seriousm4x/UpSnap
+            description: "Wakes and shuts down LAN machines from a web page"
   - name: Notes
     repos:
       - url: https://github.com/albertasaftei/plumio
@@ -2921,55 +2959,61 @@ categories:
       - url: https://github.com/flyfish-dev/shortlink
         description: "Short links and QR codes whose target you can change"
   - name: Utilities
-    repos:
-      - url: https://github.com/emanuelef/daily-stars-explorer
-        description: "Charts stars, commits, and issues for a repository"
-      - url: https://github.com/usertour/usertour
-        description: "In-app tours, checklists, and surveys"
-      - url: https://github.com/karimz1/imgcompress
-        description: "Compresses images, converts formats, and removes backgrounds"
-      - url: https://github.com/majodev/google-webfonts-helper
-        description: "Packs a Google font and its CSS for your server"
-      - url: https://github.com/Sathvik-Rao/ClipCascade
-        description: "Syncs the clipboard across your devices"
-      - url: https://github.com/richardr1126/openreader
-        description: "Reads documents aloud, with highlighting"
-      - url: https://github.com/kennethsible/mkvpriority
-        description: "Sets default audio and subtitle tracks in MKV files"
-      - url: https://github.com/thumbor/thumbor
-        description: "Crops and resizes photos on request"
-      - url: https://github.com/iib0011/omni-tools
-        description: "Everyday tools that process files in the browser"
-      - url: https://github.com/transmute-app/transmute
-        description: "Converts and compresses images, video, audio, and documents"
-      - url: https://github.com/snapotter-hq/SnapOtter
-        description: "Compresses, converts, and transcribes PDFs and media files"
-      - url: https://github.com/OpenPrinting/cups
-        description: "Printing system for Linux and other Unix-like systems"
-      - url: https://github.com/cshum/imagor
-        description: "Image processing server that speaks the Thumbor URL"
-      - url: https://github.com/imgproxy/imgproxy
-        description: "Resizes and converts images on request"
-      - url: https://github.com/asciinema/asciinema-server
-        description: "Hosts terminal recordings and live streams"
-      - url: https://github.com/C4illin/ConvertX
-        description: "Converts files across more than a thousand formats"
-      - url: https://github.com/CorentinTh/it-tools
-        description: "Tools for developers and IT work, in the browser"
-      - url: https://github.com/flyimg/flyimg
-        description: "Resizes, crops, and compresses images on request"
-      - url: https://github.com/gchq/CyberChef
-        description: "Encodes, decodes, and analyzes data in the browser"
-      - url: https://github.com/jasonraimondi/url-to-png
-        description: "Renders a web page to a PNG over HTTP"
-      - url: https://github.com/muety/anchr
-        description: "Bookmarks, short links, and image uploads"
-      - url: https://github.com/recurser/string-is
-        description: "Converts text between formats in the browser"
-      - url: https://github.com/luizbizzio/local-https
-        description: "Issues and renews local HTTPS certificates"
-      - url: https://github.com/garlic-signage/garlic-hub
-        description: "Manages signage screens, content, and playlists"
+    subcategories:
+      - name: Images
+        repos:
+          - url: https://github.com/karimz1/imgcompress
+            description: "Compresses images, converts formats, and removes backgrounds"
+          - url: https://github.com/thumbor/thumbor
+            description: "Crops and resizes photos on request"
+          - url: https://github.com/cshum/imagor
+            description: "Image processing server that speaks the Thumbor URL"
+          - url: https://github.com/imgproxy/imgproxy
+            description: "Resizes and converts images on request"
+          - url: https://github.com/flyimg/flyimg
+            description: "Resizes, crops, and compresses images on request"
+      - name: Converters
+        repos:
+          - url: https://github.com/transmute-app/transmute
+            description: "Converts and compresses images, video, audio, and documents"
+          - url: https://github.com/snapotter-hq/SnapOtter
+            description: "Compresses, converts, and transcribes PDFs and media files"
+          - url: https://github.com/C4illin/ConvertX
+            description: "Converts files across more than a thousand formats"
+          - url: https://github.com/recurser/string-is
+            description: "Converts text between formats in the browser"
+      - name: Tools
+        repos:
+          - url: https://github.com/emanuelef/daily-stars-explorer
+            description: "Charts stars, commits, and issues for a repository"
+          - url: https://github.com/usertour/usertour
+            description: "In-app tours, checklists, and surveys"
+          - url: https://github.com/majodev/google-webfonts-helper
+            description: "Packs a Google font and its CSS for your server"
+          - url: https://github.com/Sathvik-Rao/ClipCascade
+            description: "Syncs the clipboard across your devices"
+          - url: https://github.com/richardr1126/openreader
+            description: "Reads documents aloud, with highlighting"
+          - url: https://github.com/kennethsible/mkvpriority
+            description: "Sets default audio and subtitle tracks in MKV files"
+          - url: https://github.com/iib0011/omni-tools
+            description: "Everyday tools that process files in the browser"
+          - url: https://github.com/OpenPrinting/cups
+            description: "Printing system for Linux and other Unix-like systems"
+          - url: https://github.com/asciinema/asciinema-server
+            description: "Hosts terminal recordings and live streams"
+          - url: https://github.com/CorentinTh/it-tools
+            description: "Tools for developers and IT work, in the browser"
+          - url: https://github.com/gchq/CyberChef
+            description: "Encodes, decodes, and analyzes data in the browser"
+          - url: https://github.com/jasonraimondi/url-to-png
+            description: "Renders a web page to a PNG over HTTP"
+          - url: https://github.com/muety/anchr
+            description: "Bookmarks, short links, and image uploads"
+          - url: https://github.com/luizbizzio/local-https
+            description: "Issues and renews local HTTPS certificates"
+          - url: https://github.com/garlic-signage/garlic-hub
+            description: "Manages signage screens, content, and playlists"
   - name: Vehicles
     repos:
       - url: https://github.com/evcc-io/evcc
