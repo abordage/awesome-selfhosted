@@ -1919,25 +1919,29 @@ categories:
       - url: https://github.com/svdC1/mirumoji
         description: "Tools for learning Japanese through immersion"
   - name: Manufacturing
-    repos:
-      - url: https://github.com/cncjs/cncjs
-        description: "Web-based interface for CNC milling controller running Grbl, Marlin"
-      - url: https://github.com/fluidd-core/fluidd
-        description: "Klipper web interface that can manage several printers"
-      - url: https://github.com/LinuxCNC/linuxcnc
-        description: "Controls mills, lathes, and other machine tools"
-      - url: https://github.com/mainsail-crew/mainsail
-        description: "Lightweight web interface for a Klipper printer"
-      - url: https://github.com/manyfold3d/manyfold
-        description: "Manages a collection of 3D models for printing"
-      - url: https://github.com/OctoPrint/OctoPrint
-        description: "Web interface for controlling a consumer 3D printer"
-      - url: https://github.com/Kymr10n/orkyo-community
-        description: "Production schedule for a manufacturing team"
-      - url: https://github.com/Klipper3d/klipper
-        description: "3D-printer firmware that plans motion on a host computer"
-      - url: https://github.com/t0nyz0/BambuBoard
-        description: "Status board for Bambu 3D printers"
+    subcategories:
+      - name: 3D Printing
+        repos:
+          - url: https://github.com/Klipper3d/klipper
+            description: "3D-printer firmware that plans motion on a host computer"
+          - url: https://github.com/OctoPrint/OctoPrint
+            description: "Web interface for controlling a consumer 3D printer"
+          - url: https://github.com/mainsail-crew/mainsail
+            description: "Lightweight web interface for a Klipper printer"
+          - url: https://github.com/fluidd-core/fluidd
+            description: "Klipper web interface that can manage several printers"
+          - url: https://github.com/manyfold3d/manyfold
+            description: "Manages a collection of 3D models for printing"
+          - url: https://github.com/t0nyz0/BambuBoard
+            description: "Status board for Bambu 3D printers"
+      - name: CNC & Shop
+        repos:
+          - url: https://github.com/LinuxCNC/linuxcnc
+            description: "Controls mills, lathes, and other machine tools"
+          - url: https://github.com/cncjs/cncjs
+            description: "Web-based interface for CNC milling controller running Grbl, Marlin"
+          - url: https://github.com/Kymr10n/orkyo-community
+            description: "Production schedule for a manufacturing team"
   - name: Maps
     repos:
       - url: https://github.com/GIScience/openrouteservice
