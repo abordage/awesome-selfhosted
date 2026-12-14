@@ -536,6 +536,8 @@ categories:
             description: "Website CMS written in Go"
           - url: https://github.com/dnnsoftware/Dnn.Platform
             description: "Website CMS on .NET"
+          - url: https://github.com/primocms/primo
+            description: "Website CMS with a visual editor for page edits"
       - name: Blogs
         repos:
           - url: https://github.com/antville/antville
@@ -569,6 +571,10 @@ categories:
             description: "Blog with Markdown, an admin, and comments"
           - url: https://github.com/blogifierdotnet/Blogifier
             description: "Blog publisher written in ASP.NET"
+          - url: https://github.com/88250/solo
+            description: "Personal blog in Java, with Markdown posts"
+          - url: https://github.com/btw-so/btw
+            description: "Personal blog and website you host yourself"
       - name: Wikis
         repos:
           - url: https://github.com/django-wiki/django-wiki
@@ -676,6 +682,8 @@ categories:
             description: "Blog engine in PHP, with no database"
           - url: https://github.com/lektor/lektor
             description: "Static file CMS with an editing interface"
+          - url: https://github.com/flowershow/flowershow
+            description: "Publishes Markdown files as a website"
   - name: Commerce
     repos:
       - url: https://github.com/aimeos/aimeos
