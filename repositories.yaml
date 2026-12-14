@@ -521,6 +521,48 @@ categories:
             description: "Blog engine with posts and comments"
           - url: https://github.com/publify/publify
             description: "Publishing site on Rails, built around a blog"
+      - name: Wikis
+        repos:
+          - url: https://github.com/django-wiki/django-wiki
+            description: "Wiki application for Django sites"
+          - url: https://github.com/docmost/docmost
+            description: "Wiki and documentation for a team"
+          - url: https://github.com/documize/community
+            description: "Knowledge base for internal and customer docs"
+          - url: https://github.com/dokuwiki/dokuwiki
+            description: "Wiki engine"
+          - url: https://github.com/jgm/gitit
+            description: "Wiki that stores pages in Git, Darcs, or Mercurial"
+          - url: https://github.com/leomoon-studios/wiki-go
+            description: "Flat-file wiki in a single Go binary"
+          - url: https://github.com/melmothx/amusewiki
+            description: "Publishes sites from Amuse markup stored in Git"
+          - url: https://github.com/perber/leafwiki
+            description: "Wiki in one Go binary, with Markdown on disk"
+          - url: https://github.com/redimp/otterwiki
+            description: "Wiki in Markdown, with history kept in Git"
+          - url: https://github.com/Requarks/wiki
+            description: "Wiki for a small project or many editors"
+          - url: https://github.com/ryanlelek/Raneto
+            description: "Markdown knowledge base stored as files"
+          - url: https://github.com/TiddlyWiki/TiddlyWiki5
+            description: "Wiki that runs as a single HTML file"
+          - url: https://github.com/vincent-peugnet/wcms
+            description: "Mix of a wiki, notes, and a small website"
+          - url: https://github.com/WackoWiki/wackowiki
+            description: "Light multilingual wiki with page rights"
+          - url: https://github.com/xwiki/xwiki-platform
+            description: "Wiki platform you build applications on"
+          - url: https://github.com/Zavy86/WikiDocs
+            description: "Markdown wiki with no database"
+          - url: https://github.com/zim-desktop-wiki/zim-desktop-wiki
+            description: "Desktop wiki stored as plain text files"
+          - url: https://github.com/wikimedia/mediawiki
+            description: "Wiki engine for collaborative sites"
+          - url: https://github.com/phachon/mm-wiki
+            description: "Team wiki with users and pages"
+          - url: https://github.com/zcag/tela
+            description: "Team wiki in Markdown that agents can read and write"
       - name: Headless
         repos:
           - url: https://github.com/Cockpit-HQ/Cockpit
@@ -3118,48 +3160,6 @@ categories:
             description: "Panel for Xray proxy inbounds"
           - url: https://github.com/halitsever/girici-web-proxy
             description: "Web proxy, a Node.js alternative to php-proxy"
-  - name: Wikis
-    repos:
-      - url: https://github.com/django-wiki/django-wiki
-        description: "Wiki application for Django sites"
-      - url: https://github.com/docmost/docmost
-        description: "Wiki and documentation for a team"
-      - url: https://github.com/documize/community
-        description: "Knowledge base for internal and customer docs"
-      - url: https://github.com/dokuwiki/dokuwiki
-        description: "Wiki engine"
-      - url: https://github.com/jgm/gitit
-        description: "Wiki that stores pages in Git, Darcs, or Mercurial"
-      - url: https://github.com/leomoon-studios/wiki-go
-        description: "Flat-file wiki in a single Go binary"
-      - url: https://github.com/melmothx/amusewiki
-        description: "Publishes sites from Amuse markup stored in Git"
-      - url: https://github.com/perber/leafwiki
-        description: "Wiki in one Go binary, with Markdown on disk"
-      - url: https://github.com/redimp/otterwiki
-        description: "Wiki in Markdown, with history kept in Git"
-      - url: https://github.com/Requarks/wiki
-        description: "Wiki for a small project or many editors"
-      - url: https://github.com/ryanlelek/Raneto
-        description: "Markdown knowledge base stored as files"
-      - url: https://github.com/TiddlyWiki/TiddlyWiki5
-        description: "Wiki that runs as a single HTML file"
-      - url: https://github.com/vincent-peugnet/wcms
-        description: "Mix of a wiki, notes, and a small website"
-      - url: https://github.com/WackoWiki/wackowiki
-        description: "Light multilingual wiki with page rights"
-      - url: https://github.com/xwiki/xwiki-platform
-        description: "Wiki platform you build applications on"
-      - url: https://github.com/Zavy86/WikiDocs
-        description: "Markdown wiki with no database"
-      - url: https://github.com/zim-desktop-wiki/zim-desktop-wiki
-        description: "Desktop wiki stored as plain text files"
-      - url: https://github.com/wikimedia/mediawiki
-        description: "Wiki engine for collaborative sites"
-      - url: https://github.com/phachon/mm-wiki
-        description: "Team wiki with users and pages"
-      - url: https://github.com/zcag/tela
-        description: "Team wiki in Markdown that agents can read and write"
   - name: Wishlists
     repos:
       - url: https://github.com/aunefyren/poenskelisten
