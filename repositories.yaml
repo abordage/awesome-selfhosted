@@ -494,6 +494,48 @@ categories:
             description: "TypeScript CMS based on Astro"
           - url: https://github.com/buildingopen/openpage
             description: "Website builder you host yourself"
+          - url: https://github.com/webstudio-is/webstudio
+            description: "Visual builder for websites you publish"
+          - url: https://github.com/CoreBunch/Instatic
+            description: "Visual CMS that publishes static website pages"
+          - url: https://github.com/siteserver/cms
+            description: "Website CMS written in .NET"
+          - url: https://github.com/refinery/refinerycms
+            description: "Website CMS on Ruby on Rails"
+          - url: https://github.com/doramart/DoraCMS
+            description: "Website CMS on Node.js"
+          - url: https://github.com/microweber/microweber
+            description: "Website builder with drag-and-drop pages"
+          - url: https://github.com/pyrocms/pyrocms
+            description: "Website CMS on Laravel"
+          - url: https://github.com/silexlabs/Silex
+            description: "Visual builder for static websites"
+          - url: https://github.com/SeriaWei/ZKEACMS
+            description: "Visual website CMS on .NET"
+          - url: https://github.com/comfy/comfortable-mexican-sofa
+            description: "Website CMS engine for Rails"
+          - url: https://github.com/frappe/builder
+            description: "Visual website builder"
+          - url: https://github.com/SpinaCMS/Spina
+            description: "Website CMS on Ruby on Rails"
+          - url: https://github.com/PiranhaCMS/piranha.core
+            description: "Website CMS on .NET, with a content API"
+          - url: https://github.com/radiant/radiant
+            description: "Website CMS for a small team"
+          - url: https://github.com/typicms/typicms
+            description: "Multilingual website CMS on Laravel"
+          - url: https://github.com/ming-soft/MCMS
+            description: "Website CMS on Java"
+          - url: https://github.com/BeaconCMS/beacon
+            description: "Website CMS on Phoenix LiveView"
+          - url: https://github.com/owen2345/camaleon-cms
+            description: "Website CMS on Ruby on Rails"
+          - url: https://github.com/feincms/feincms
+            description: "Website CMS on Django"
+          - url: https://github.com/Zen-Labs-Corp/hatamoto
+            description: "Website CMS written in Go"
+          - url: https://github.com/dnnsoftware/Dnn.Platform
+            description: "Website CMS on .NET"
       - name: Blogs
         repos:
           - url: https://github.com/antville/antville
@@ -521,6 +563,12 @@ categories:
             description: "Blog engine with posts and comments"
           - url: https://github.com/publify/publify
             description: "Publishing site on Rails, built around a blog"
+          - url: https://github.com/liangliangyy/DjangoBlog
+            description: "Blog system written in Django"
+          - url: https://github.com/Mereithhh/vanblog
+            description: "Blog with Markdown, an admin, and comments"
+          - url: https://github.com/blogifierdotnet/Blogifier
+            description: "Blog publisher written in ASP.NET"
       - name: Wikis
         repos:
           - url: https://github.com/django-wiki/django-wiki
@@ -563,6 +611,16 @@ categories:
             description: "Team wiki with users and pages"
           - url: https://github.com/zcag/tela
             description: "Team wiki in Markdown that agents can read and write"
+          - url: https://github.com/gollum/gollum
+            description: "Wiki that stores pages in Git"
+          - url: https://github.com/chaitin/PandaWiki
+            description: "Wiki and documentation site with search"
+          - url: https://github.com/Matterwiki/Matterwiki
+            description: "Wiki for a team"
+          - url: https://github.com/growilabs/growi
+            description: "Team wiki written in Markdown"
+          - url: https://github.com/crowi/crowi
+            description: "Markdown wiki for a team"
       - name: Headless
         repos:
           - url: https://github.com/Cockpit-HQ/Cockpit
@@ -581,6 +639,8 @@ categories:
             description: "Serverless CMS and application framework"
           - url: https://github.com/LaWebcapsule/d9
             description: "Maintained fork of Directus 9"
+          - url: https://github.com/uasoft-indonesia/badaso
+            description: "Headless CMS and API on Laravel"
       - name: Git-based
         repos:
           - url: https://github.com/decaporg/decap-cms
@@ -614,6 +674,8 @@ categories:
             description: "Flat-file CMS for sites, with no database"
           - url: https://github.com/flatpressblog/flatpress
             description: "Blog engine in PHP, with no database"
+          - url: https://github.com/lektor/lektor
+            description: "Static file CMS with an editing interface"
   - name: Commerce
     repos:
       - url: https://github.com/aimeos/aimeos
