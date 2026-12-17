@@ -4,7 +4,7 @@
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-selfhosted?label=last%20update)](README.md)
 ![Repositories](https://img.shields.io/badge/repositories-1,415-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-selfhosted?color=blue)](https://github.com/abordage/awesome-selfhosted/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-13,700,816-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-13,705,003-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-selfhosted)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -217,59 +217,59 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="ai--inference"></a>
 **Inference**
 
-- Runs open models on your machine or in the cloud [ollama/ollama](https://github.com/ollama/ollama) ☆`190,220`
-- High-throughput and memory-efficient inference and serving engine [vllm-project/vllm](https://github.com/vllm-project/vllm) ☆`98,929`
-- OpenAI-compatible API for models on your hardware [mudler/LocalAI](https://github.com/mudler/LocalAI) ☆`50,890`
-- Desktop app for local language models, with an API [oobabooga/textgen](https://github.com/oobabooga/textgen) ☆`47,763`
-- Traces and evaluates LLM applications [langfuse/langfuse](https://github.com/langfuse/langfuse) ☆`38,675`
-- Viewer for neural network model files [lutzroeder/netron](https://github.com/lutzroeder/netron) ☆`33,799`
-- Traces and evaluates LLM applications [comet-ml/opik](https://github.com/comet-ml/opik) ☆`23,639`
-- Sends each request to the right model through one API [mnfst/llm-gateway](https://github.com/mnfst/llm-gateway) ☆`7,706`
-- CLI that starts a local stack of LLM tools [av/harbor](https://github.com/av/harbor) ☆`3,300`
-- Kubernetes operator for models on NVIDIA, AMD, and Apple Silicon [defilantech/LLMKube](https://github.com/defilantech/LLMKube) ☆`282`
+- Runs open models on your machine or in the cloud [ollama/ollama](https://github.com/ollama/ollama) ☆`190,348`
+- High-throughput and memory-efficient inference and serving engine [vllm-project/vllm](https://github.com/vllm-project/vllm) ☆`99,007`
+- OpenAI-compatible API for models on your hardware [mudler/LocalAI](https://github.com/mudler/LocalAI) ☆`50,910`
+- Desktop app for local language models, with an API [oobabooga/textgen](https://github.com/oobabooga/textgen) ☆`47,766`
+- Traces and evaluates LLM applications [langfuse/langfuse](https://github.com/langfuse/langfuse) ☆`38,734`
+- Viewer for neural network model files [lutzroeder/netron](https://github.com/lutzroeder/netron) ☆`33,798`
+- Traces and evaluates LLM applications [comet-ml/opik](https://github.com/comet-ml/opik) ☆`23,649`
+- Sends each request to the right model through one API [mnfst/llm-gateway](https://github.com/mnfst/llm-gateway) ☆`7,710`
+- CLI that starts a local stack of LLM tools [av/harbor](https://github.com/av/harbor) ☆`3,305`
+- Kubernetes operator for models on NVIDIA, AMD, and Apple Silicon [defilantech/LLMKube](https://github.com/defilantech/LLMKube) ☆`281`
 
 <a id="ai--image"></a>
 **Image**
 
-- Generates and edits Stable Diffusion images [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ☆`165,436`
-- Node editor for image and video generation [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) ☆`151,395`
-- Generates images and video, with a canvas and nodes [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) ☆`29,353`
+- Generates and edits Stable Diffusion images [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ☆`165,431`
+- Node editor for image and video generation [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) ☆`151,553`
+- Generates images and video, with a canvas and nodes [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) ☆`29,362`
 
 <a id="ai--chat"></a>
 **Chat**
 
-- Visual builder for AI agents and workflows [langflow-ai/langflow](https://github.com/langflow-ai/langflow) ☆`157,313`
-- Retrieval-augmented generation over your documents [infiniflow/ragflow](https://github.com/infiniflow/ragflow) ☆`95,587`
-- Chat with your documents, for several users [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) ☆`69,292`
-- Chat UI for many models, with agents and tools [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`48,244`
-- Knowledge base and chat UI for local models [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) ☆`38,721`
-- Answers from the web on your hardware and cites sources [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) ☆`38,547`
-- Answers from your documents and the web, and runs agents [khoj-ai/khoj](https://github.com/khoj-ai/khoj) ☆`38,451`
-- Local chat UI for language models, images, and speech [SillyTavern/SillyTavern](https://github.com/SillyTavern/SillyTavern) ☆`36,781`
-- Indexes team apps so chat and agents can use them [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) ☆`33,818`
-- Personal assistant that remembers what matters to you [leon-ai/leon](https://github.com/leon-ai/leon) ☆`17,788`
-- Researches across search engines and cites sources [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) ☆`9,803`
-- Workspace where a team builds agents by chatting [Agenta-AI/agenta](https://github.com/Agenta-AI/agenta) ☆`4,994`
-- Scores text with 23 detectors and one combined verdict [pablocaeg/sloptotal](https://github.com/pablocaeg/sloptotal) ☆`248`
+- Visual builder for AI agents and workflows [langflow-ai/langflow](https://github.com/langflow-ai/langflow) ☆`157,343`
+- Retrieval-augmented generation over your documents [infiniflow/ragflow](https://github.com/infiniflow/ragflow) ☆`95,634`
+- Chat with your documents, for several users [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) ☆`69,326`
+- Chat UI for many models, with agents and tools [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`48,275`
+- Knowledge base and chat UI for local models [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) ☆`38,719`
+- Answers from the web on your hardware and cites sources [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) ☆`38,559`
+- Answers from your documents and the web, and runs agents [khoj-ai/khoj](https://github.com/khoj-ai/khoj) ☆`38,462`
+- Local chat UI for language models, images, and speech [SillyTavern/SillyTavern](https://github.com/SillyTavern/SillyTavern) ☆`36,812`
+- Indexes team apps so chat and agents can use them [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) ☆`33,836`
+- Personal assistant that remembers what matters to you [leon-ai/leon](https://github.com/leon-ai/leon) ☆`17,787`
+- Researches across search engines and cites sources [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) ☆`9,806`
+- Workspace where a team builds agents by chatting [Agenta-AI/agenta](https://github.com/Agenta-AI/agenta) ☆`4,996`
+- Scores text with 23 detectors and one combined verdict [pablocaeg/sloptotal](https://github.com/pablocaeg/sloptotal) ☆`255`
 ## Analytics
 
 
 <a id="analytics--web-analytics"></a>
 **Web Analytics**
 
-- Web analytics without cookies [umami-software/umami](https://github.com/umami-software/umami) ☆`40,838`
-- Web analytics without cookies [plausible/analytics](https://github.com/plausible/analytics) ☆`30,114`
-- Web analytics you host yourself [matomo-org/matomo](https://github.com/matomo-org/matomo) ☆`22,100`
+- Web analytics without cookies [umami-software/umami](https://github.com/umami-software/umami) ☆`40,862`
+- Web analytics without cookies [plausible/analytics](https://github.com/plausible/analytics) ☆`30,127`
+- Web analytics you host yourself [matomo-org/matomo](https://github.com/matomo-org/matomo) ☆`22,101`
 - Web log analyzer with a live report [allinurl/goaccess](https://github.com/allinurl/goaccess) ☆`21,216`
-- Cookie-free web analytics with session replay and funnels [rybbit-io/rybbit](https://github.com/rybbit-io/rybbit) ☆`13,484`
-- Web analytics that does not identify individual visitors [arp242/goatcounter](https://github.com/arp242/goatcounter) ☆`6,260`
+- Cookie-free web analytics with session replay and funnels [rybbit-io/rybbit](https://github.com/rybbit-io/rybbit) ☆`13,498`
+- Web analytics that does not identify individual visitors [arp242/goatcounter](https://github.com/arp242/goatcounter) ☆`6,263`
 - Cookie-free web analytics that works without JavaScript [milesmcc/shynet](https://github.com/milesmcc/shynet) ☆`3,155`
-- Web analytics, uptime monitoring, and server status [msgbyte/tianji](https://github.com/msgbyte/tianji) ☆`3,133`
-- Tracks events, heatmaps, and session recordings [Open-Web-Analytics/Open-Web-Analytics](https://github.com/Open-Web-Analytics/Open-Web-Analytics) ☆`2,708`
-- Web analytics without cookies [Litlyx/litlyx](https://github.com/Litlyx/litlyx) ☆`1,744`
-- Opt-in analytics where visitors can read their own data [offen/offen](https://github.com/offen/offen) ☆`985`
-- Web analytics in one binary, with no database to run [explodingcamera/liwan](https://github.com/explodingcamera/liwan) ☆`238`
-- Cookieless analytics of traffic, conversions, AI referrals, and exports [HitKeep/hitkeep](https://github.com/HitKeep/hitkeep) ☆`116`
+- Web analytics, uptime monitoring, and server status [msgbyte/tianji](https://github.com/msgbyte/tianji) ☆`3,134`
+- Tracks events, heatmaps, and session recordings [Open-Web-Analytics/Open-Web-Analytics](https://github.com/Open-Web-Analytics/Open-Web-Analytics) ☆`2,710`
+- Web analytics without cookies [Litlyx/litlyx](https://github.com/Litlyx/litlyx) ☆`1,743`
+- Opt-in analytics where visitors can read their own data [offen/offen](https://github.com/offen/offen) ☆`986`
+- Web analytics in one binary, with no database to run [explodingcamera/liwan](https://github.com/explodingcamera/liwan) ☆`240`
+- Cookieless analytics of traffic, conversions, AI referrals, and exports [HitKeep/hitkeep](https://github.com/HitKeep/hitkeep) ☆`117`
 - Web analytics that does not use cookies [prismelabs/analytics](https://github.com/prismelabs/analytics) ☆`136`
 - Docker Compose setup for Swetrix analytics [Swetrix/selfhosting](https://github.com/Swetrix/selfhosting) ☆`77`
 - Receives GA4 and Matomo tracking and writes tables [d8a-tech/d8a](https://github.com/d8a-tech/d8a) ☆`65`
@@ -278,22 +278,22 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="analytics--product-analytics"></a>
 **Product Analytics**
 
-- Collects analytics, errors, and session replays [PostHog/posthog](https://github.com/PostHog/posthog) ☆`41,591`
-- Product analytics for events and funnels [Openpanel-dev/openpanel](https://github.com/Openpanel-dev/openpanel) ☆`7,385`
+- Collects analytics, errors, and session replays [PostHog/posthog](https://github.com/PostHog/posthog) ☆`41,601`
+- Product analytics for events and funnels [Openpanel-dev/openpanel](https://github.com/Openpanel-dev/openpanel) ☆`7,390`
 - Product analytics and customer engagement [Countly/countly-server](https://github.com/Countly/countly-server) ☆`5,925`
-- Analytics for mobile, desktop, and web apps [aptabase/aptabase](https://github.com/aptabase/aptabase) ☆`1,900`
+- Analytics for mobile, desktop, and web apps [aptabase/aptabase](https://github.com/aptabase/aptabase) ☆`1,901`
 - Tracks signups, webhooks, and cron jobs, then notifies you [operational-co/operational.co](https://github.com/operational-co/operational.co) ☆`479`
 
 <a id="analytics--reports"></a>
 **Reports**
 
-- Explores data and builds charts [apache/superset](https://github.com/apache/superset) ☆`75,960`
-- Ask questions about company data and chart the answers [metabase/metabase](https://github.com/metabase/metabase) ☆`50,966`
-- Queries, charts, and shares data from many sources [getredash/redash](https://github.com/getredash/redash) ☆`28,924`
-- Analytics database for queries on fresh data [apache/druid](https://github.com/apache/druid) ☆`14,105`
+- Explores data and builds charts [apache/superset](https://github.com/apache/superset) ☆`75,985`
+- Ask questions about company data and chart the answers [metabase/metabase](https://github.com/metabase/metabase) ☆`50,978`
+- Queries, charts, and shares data from many sources [getredash/redash](https://github.com/getredash/redash) ☆`28,922`
+- Analytics database for queries on fresh data [apache/druid](https://github.com/apache/druid) ☆`14,104`
 - Report designer with charts and print layouts [jeecgboot/jimureport](https://github.com/jeecgboot/jimureport) ☆`8,658`
-- Reports and charts from SQL queries [evidence-dev/evidence](https://github.com/evidence-dev/evidence) ☆`7,196`
-- Charts and dashboards from SQL queries [ankane/blazer](https://github.com/ankane/blazer) ☆`4,809`
+- Reports and charts from SQL queries [evidence-dev/evidence](https://github.com/evidence-dev/evidence) ☆`7,198`
+- Charts and dashboards from SQL queries [ankane/blazer](https://github.com/ankane/blazer) ☆`4,811`
 - Charts connected directly to your databases [chartbrew/chartbrew](https://github.com/chartbrew/chartbrew) ☆`4,101`
 - SQL dashboards and reports on DuckDB [taleshape-com/shaper](https://github.com/taleshape-com/shaper) ☆`1,288`
 - Analytics and dashboards for non-technical users [jortilles/EDA](https://github.com/jortilles/EDA) ☆`217`
@@ -303,40 +303,40 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="app-platforms--panels"></a>
 **Panels**
 
-- Platform for deploying apps on your own servers [coollabsio/coolify](https://github.com/coollabsio/coolify) ☆`68,357`
-- Deploys applications, databases, and servers [Dokploy/dokploy](https://github.com/Dokploy/dokploy) ☆`39,095`
-- Container UI for Docker, Swarm, Podman, and Kubernetes [portainer/portainer](https://github.com/portainer/portainer) ☆`38,999`
-- Dashboard for apps on a home server [IceWhaleTech/CasaOS](https://github.com/IceWhaleTech/CasaOS) ☆`37,873`
-- PaaS that builds and manages apps with Docker [dokku/dokku](https://github.com/dokku/dokku) ☆`32,269`
-- Manager for Docker Compose stacks [louislam/dockge](https://github.com/louislam/dockge) ☆`25,027`
-- Deploys apps and databases with Docker and nginx [caprover/caprover](https://github.com/caprover/caprover) ☆`15,214`
+- Platform for deploying apps on your own servers [coollabsio/coolify](https://github.com/coollabsio/coolify) ☆`68,399`
+- Deploys applications, databases, and servers [Dokploy/dokploy](https://github.com/Dokploy/dokploy) ☆`39,105`
+- Container UI for Docker, Swarm, Podman, and Kubernetes [portainer/portainer](https://github.com/portainer/portainer) ☆`39,007`
+- Dashboard for apps on a home server [IceWhaleTech/CasaOS](https://github.com/IceWhaleTech/CasaOS) ☆`37,874`
+- PaaS that builds and manages apps with Docker [dokku/dokku](https://github.com/dokku/dokku) ☆`32,274`
+- Manager for Docker Compose stacks [louislam/dockge](https://github.com/louislam/dockge) ☆`25,029`
+- Deploys apps and databases with Docker and nginx [caprover/caprover](https://github.com/caprover/caprover) ☆`15,213`
 - Installs apps on a home server [runtipi/runtipi](https://github.com/runtipi/runtipi) ☆`9,764`
-- Runs a suite of web apps from hardened packages [sandstorm-org/sandstorm](https://github.com/sandstorm-org/sandstorm) ☆`7,096`
-- Panel for apps on Kubernetes [kubero-dev/kubero](https://github.com/kubero-dev/kubero) ☆`4,494`
+- Runs a suite of web apps from hardened packages [sandstorm-org/sandstorm](https://github.com/sandstorm-org/sandstorm) ☆`7,099`
+- Panel for apps on Kubernetes [kubero-dev/kubero](https://github.com/kubero-dev/kubero) ☆`4,495`
 - Web panel that installs open source apps [Websoft9/websoft9](https://github.com/Websoft9/websoft9) ☆`2,133`
 - Web panel for the host, containers, and backups [goktugcy/everyos](https://github.com/goktugcy/everyos) ☆`198`
 - Deploys apps from Git to your server [hackclub/orchard](https://github.com/hackclub/orchard) ☆`192`
-- Platform for small personal web apps [teleclimber/Dropserver](https://github.com/teleclimber/Dropserver) ☆`94`
+- Platform for small personal web apps [teleclimber/Dropserver](https://github.com/teleclimber/Dropserver) ☆`95`
 - Installer for a home server, mail, and public sites [homeserverhq/hshq](https://github.com/homeserverhq/hshq) ☆`73`
 
 <a id="app-platforms--provisioning"></a>
 **Provisioning**
 
-- One-command installs for Proxmox containers and VMs [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) ☆`30,331`
-- Menu that sets up apps in Docker [GhostWriters/DockSTARTer](https://github.com/GhostWriters/DockSTARTer) ☆`2,576`
+- One-command installs for Proxmox containers and VMs [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) ☆`30,347`
+- Menu that sets up apps in Docker [GhostWriters/DockSTARTer](https://github.com/GhostWriters/DockSTARTer) ☆`2,575`
 - Ansible roles for Debian and Ubuntu hosts [debops/debops](https://github.com/debops/debops) ☆`1,431`
 - Ansible playbook that installs services [mother-of-all-self-hosting/mash-playbook](https://github.com/mother-of-all-self-hosting/mash-playbook) ☆`1,188`
-- Modular server management based on NixOS modules [ibizaman/selfhostblocks](https://github.com/ibizaman/selfhostblocks) ☆`527`
+- Modular server management based on NixOS modules [ibizaman/selfhostblocks](https://github.com/ibizaman/selfhostblocks) ☆`528`
 - Ansible setup for services on your own server [nodiscc/xsrv](https://github.com/nodiscc/xsrv) ☆`415`
 
 <a id="app-platforms--backends"></a>
 **Backends**
 
-- Postgres database with auth, storage, and APIs [supabase/supabase](https://github.com/supabase/supabase) ☆`116,023`
-- Backend for auth, databases, and storage [appwrite/appwrite](https://github.com/appwrite/appwrite) ☆`58,952`
-- Backend you add to a Node.js app, or run alone [parse-community/parse-server](https://github.com/parse-community/parse-server) ☆`21,400`
-- Postgres backend with a GraphQL API [nhost/nhost](https://github.com/nhost/nhost) ☆`9,408`
-- Backend for auth and data, as one executable [trailbaseio/trailbase](https://github.com/trailbaseio/trailbase) ☆`5,805`
+- Postgres database with auth, storage, and APIs [supabase/supabase](https://github.com/supabase/supabase) ☆`116,067`
+- Backend for auth, databases, and storage [appwrite/appwrite](https://github.com/appwrite/appwrite) ☆`58,988`
+- Backend you add to a Node.js app, or run alone [parse-community/parse-server](https://github.com/parse-community/parse-server) ☆`21,398`
+- Postgres backend with a GraphQL API [nhost/nhost](https://github.com/nhost/nhost) ☆`9,409`
+- Backend for auth and data, as one executable [trailbaseio/trailbase](https://github.com/trailbaseio/trailbase) ☆`5,808`
 - Generic JSON document store with sharing and synchronisation [Kinto/kinto](https://github.com/Kinto/kinto) ☆`4,425`
 - Postgres backend with auth, files, and an LLM gateway [butterbase-ai/butterbase](https://github.com/butterbase-ai/butterbase) ☆`2,765`
 - Multitenant backend for storing and querying objects [Erudika/para](https://github.com/Erudika/para) ☆`576`
@@ -353,7 +353,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Server system for mail, chat, wikis, and social apps [bashrc2/libreserver](https://github.com/bashrc2/libreserver) ☆`56`
 ## Web Archiving
 
-- Saves web pages and their assets [ArchiveBox/ArchiveBox](https://github.com/ArchiveBox/ArchiveBox) ☆`29,227`
+- Saves web pages and their assets [ArchiveBox/ArchiveBox](https://github.com/ArchiveBox/ArchiveBox) ☆`29,226`
 - Saves pages to web archives and plays them back [wabarc/wayback](https://github.com/wabarc/wayback) ☆`2,265`
 - Crawls sites into browser archives [webrecorder/browsertrix-crawler](https://github.com/webrecorder/browsertrix-crawler) ☆`1,216`
 - Saves pages as HTML files on Cloudflare Workers [Ray-D-Song/web-archive](https://github.com/Ray-D-Song/web-archive) ☆`932`
@@ -365,24 +365,24 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="automation--workflows"></a>
 **Workflows**
 
-- Schedules and monitors data pipelines [apache/airflow](https://github.com/apache/airflow) ☆`47,949`
-- Create agents that monitor and act on your behalf [huginn/huginn](https://github.com/huginn/huginn) ☆`50,784`
-- Orchestrates workflows from events and schedules [kestra-io/kestra](https://github.com/kestra-io/kestra) ☆`30,537`
-- Workflow automation that connects your services [activepieces/activepieces](https://github.com/activepieces/activepieces) ☆`26,129`
-- Code-first platform for workflows, apps and AI agents [windmill-labs/windmill](https://github.com/windmill-labs/windmill) ☆`19,124`
-- Web UI for Ansible, Terraform, and PowerShell [semaphoreui/semaphore](https://github.com/semaphoreui/semaphore) ☆`14,564`
-- Connects services such as Slack into workflows [automatisch/automatisch](https://github.com/automatisch/automatisch) ☆`14,045`
-- Operations panel for hosts and deploys [openspug/spug](https://github.com/openspug/spug) ☆`11,134`
+- Schedules and monitors data pipelines [apache/airflow](https://github.com/apache/airflow) ☆`47,958`
+- Create agents that monitor and act on your behalf [huginn/huginn](https://github.com/huginn/huginn) ☆`50,789`
+- Orchestrates workflows from events and schedules [kestra-io/kestra](https://github.com/kestra-io/kestra) ☆`30,541`
+- Workflow automation that connects your services [activepieces/activepieces](https://github.com/activepieces/activepieces) ☆`26,153`
+- Code-first platform for workflows, apps and AI agents [windmill-labs/windmill](https://github.com/windmill-labs/windmill) ☆`19,130`
+- Web UI for Ansible, Terraform, and PowerShell [semaphoreui/semaphore](https://github.com/semaphoreui/semaphore) ☆`14,570`
+- Connects services such as Slack into workflows [automatisch/automatisch](https://github.com/automatisch/automatisch) ☆`14,046`
+- Operations panel for hosts and deploys [openspug/spug](https://github.com/openspug/spug) ☆`11,136`
 - Takes actions across your tools when events arrive [StackStorm/st2](https://github.com/StackStorm/st2) ☆`6,577`
-- Workflow runner for scripts, SSH, and containers [dagucloud/dagu](https://github.com/dagucloud/dagu) ☆`4,830`
-- Web buttons that run shell commands you defined [OliveTin/OliveTin](https://github.com/OliveTin/OliveTin) ☆`3,920`
+- Workflow runner for scripts, SSH, and containers [dagucloud/dagu](https://github.com/dagucloud/dagu) ☆`4,839`
+- Web buttons that run shell commands you defined [OliveTin/OliveTin](https://github.com/OliveTin/OliveTin) ☆`3,923`
 - Runs operational tasks from YAML definitions [ovh/utask](https://github.com/ovh/utask) ☆`1,415`
 - Lets people run approved workflows from one binary [cvhariharan/flowctl](https://github.com/cvhariharan/flowctl) ☆`357`
 
 <a id="automation--schedulers"></a>
 **Schedulers**
 
-- Distributed task scheduler, version 1 ends in 2026 [jhuckaby/Cronicle](https://github.com/jhuckaby/Cronicle) ☆`5,886`
+- Distributed task scheduler, version 1 ends in 2026 [jhuckaby/Cronicle](https://github.com/jhuckaby/Cronicle) ☆`5,884`
 - Web UI for cron jobs, with live logs [fccview/cronmaster](https://github.com/fccview/cronmaster) ☆`1,420`
 - Runs YAML jobs on a cron schedule, with a web UI [flohoss/gocron](https://github.com/flohoss/gocron) ☆`631`
 - Runs and schedules Python scripts [hassancs91/PyRun](https://github.com/hassancs91/PyRun) ☆`177`
@@ -391,37 +391,37 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="automation--watches"></a>
 **Watches**
 
-- Alerts when a web page changes [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) ☆`36,450`
-- Watches European housing sites and sends alerts [orangecoding/fredy](https://github.com/orangecoding/fredy) ☆`1,714`
+- Alerts when a web page changes [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) ☆`36,479`
+- Watches European housing sites and sends alerts [orangecoding/fredy](https://github.com/orangecoding/fredy) ☆`1,715`
 - Personal Web Assistant [kibitzr/kibitzr](https://github.com/kibitzr/kibitzr) ☆`720`
 ## Backup
 
-- Fast, secure, efficient backup program [restic/restic](https://github.com/restic/restic) ☆`37,881`
-- Stores encrypted incremental backups on remote storage [duplicati/duplicati](https://github.com/duplicati/duplicati) ☆`15,347`
-- Backup tool with encryption and incremental copies [kopia/kopia](https://github.com/kopia/kopia) ☆`15,092`
-- Deduplicating backup program, and Borg 2 is still in beta [borgbackup/borg](https://github.com/borgbackup/borg) ☆`14,008`
-- Web UI that schedules restic backups and restores files [garethgeorge/backrest](https://github.com/garethgeorge/backrest) ☆`8,164`
-- Backs up Git repositories from GitHub, GitLab, and others [jonhadfield/soba](https://github.com/jonhadfield/soba) ☆`180`
-- Backs up an iCloud Photos library to a folder [rhoopr/kei](https://github.com/rhoopr/kei) ☆`166`
+- Fast, secure, efficient backup program [restic/restic](https://github.com/restic/restic) ☆`37,914`
+- Stores encrypted incremental backups on remote storage [duplicati/duplicati](https://github.com/duplicati/duplicati) ☆`15,351`
+- Backup tool with encryption and incremental copies [kopia/kopia](https://github.com/kopia/kopia) ☆`15,104`
+- Deduplicating backup program, and Borg 2 is still in beta [borgbackup/borg](https://github.com/borgbackup/borg) ☆`14,015`
+- Web UI that schedules restic backups and restores files [garethgeorge/backrest](https://github.com/garethgeorge/backrest) ☆`8,185`
+- Backs up Git repositories from GitHub, GitLab, and others [jonhadfield/soba](https://github.com/jonhadfield/soba) ☆`181`
+- Backs up an iCloud Photos library to a folder [rhoopr/kei](https://github.com/rhoopr/kei) ☆`167`
 - Backs up Docker volumes and host paths [Darkdragon14/VolumeVault](https://github.com/Darkdragon14/VolumeVault) ☆`109`
 ## Booking
 
-- Community Cal.com for personal scheduling, not production [calcom/cal.diy](https://github.com/calcom/cal.diy) ☆`50,891`
-- Hotel booking site and reservation manager [Qloapps/QloApps](https://github.com/Qloapps/QloApps) ☆`14,643`
-- Appointment scheduling on your own server [alextselegidis/easyappointments](https://github.com/alextselegidis/easyappointments) ☆`4,547`
+- Community Cal.com for personal scheduling, not production [calcom/cal.diy](https://github.com/calcom/cal.diy) ☆`50,916`
+- Hotel booking site and reservation manager [Qloapps/QloApps](https://github.com/Qloapps/QloApps) ☆`14,648`
+- Appointment scheduling on your own server [alextselegidis/easyappointments](https://github.com/alextselegidis/easyappointments) ☆`4,548`
 - Schedules rooms and shared resources [LibreBooking/librebooking](https://github.com/LibreBooking/librebooking) ☆`866`
-- Guests book a slot from a link to your calendar [olivierlambert/calrs](https://github.com/olivierlambert/calrs) ☆`398`
+- Guests book a slot from a link to your calendar [olivierlambert/calrs](https://github.com/olivierlambert/calrs) ☆`399`
 - Desk and room booking for an office [seatsurfing/seatsurfing](https://github.com/seatsurfing/seatsurfing) ☆`323`
 - Manages and reserves resources [JeromeDevome/GRR](https://github.com/JeromeDevome/GRR) ☆`117`
 - Table booking for restaurants [karanshukla/openresto](https://github.com/karanshukla/openresto) ☆`108`
 ## Events
 
-- Event pages and ticket sales [HiEventsDev/Hi.Events](https://github.com/HiEventsDev/Hi.Events) ☆`4,232`
+- Event pages and ticket sales [HiEventsDev/Hi.Events](https://github.com/HiEventsDev/Hi.Events) ☆`4,231`
 - Ticket shop for conferences and concerts [pretix/pretix](https://github.com/pretix/pretix) ☆`2,599`
-- Event management for conferences and meetings [indico/indico](https://github.com/indico/indico) ☆`2,141`
+- Event management for conferences and meetings [indico/indico](https://github.com/indico/indico) ☆`2,142`
 - Single elimination, round-robin, and Swiss tournaments [evroon/bracket](https://github.com/evroon/bracket) ☆`1,761`
 - Reserves tickets and tracks who attends an event [alfio-event/alf.io](https://github.com/alfio-event/alf.io) ☆`1,638`
-- Conference planning tool: CfP, scheduling, speaker management [pretalx/pretalx](https://github.com/pretalx/pretalx) ☆`965`
+- Conference planning tool: CfP, scheduling, speaker management [pretalx/pretalx](https://github.com/pretalx/pretalx) ☆`966`
 - Manages an assembly agenda, motions, and elections [OpenSlides/OpenSlides](https://github.com/OpenSlides/OpenSlides) ☆`673`
 - Federated event pages with Fediverse RSVPs [lowercasename/gathio](https://github.com/lowercasename/gathio) ☆`471`
 - Federated RSVP pages with no account and an iCal feed [polaroi8d/cactoide](https://github.com/polaroi8d/cactoide) ☆`397`
@@ -438,17 +438,17 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="bookmarks--bookmarks"></a>
 **Bookmarks**
 
-- Saves links, notes, images, and PDFs [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) ☆`31,277`
-- Shared bookmarks, with notes and saved copies [linkwarden/linkwarden](https://github.com/linkwarden/linkwarden) ☆`20,706`
-- Saves bookmarks from the command line or the web [go-shiori/shiori](https://github.com/go-shiori/shiori) ☆`11,893`
-- Bookmark manager with a small interface [sissbruecker/linkding](https://github.com/sissbruecker/linkding) ☆`11,526`
-- Command-line manager for a private bookmark file [jarun/buku](https://github.com/jarun/buku) ☆`7,266`
-- Personal bookmarking service [shaarli/Shaarli](https://github.com/shaarli/Shaarli) ☆`3,925`
-- Bookmark archive you can organize and share [Kovah/LinkAce](https://github.com/Kovah/LinkAce) ☆`3,358`
-- Saves links locally and searches them later [goniszewski/grimoire](https://github.com/goniszewski/grimoire) ☆`2,908`
+- Saves links, notes, images, and PDFs [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) ☆`31,287`
+- Shared bookmarks, with notes and saved copies [linkwarden/linkwarden](https://github.com/linkwarden/linkwarden) ☆`20,714`
+- Saves bookmarks from the command line or the web [go-shiori/shiori](https://github.com/go-shiori/shiori) ☆`11,895`
+- Bookmark manager with a small interface [sissbruecker/linkding](https://github.com/sissbruecker/linkding) ☆`11,530`
+- Command-line manager for a private bookmark file [jarun/buku](https://github.com/jarun/buku) ☆`7,267`
+- Personal bookmarking service [shaarli/Shaarli](https://github.com/shaarli/Shaarli) ☆`3,924`
+- Bookmark archive you can organize and share [Kovah/LinkAce](https://github.com/Kovah/LinkAce) ☆`3,357`
+- Saves links locally and searches them later [goniszewski/grimoire](https://github.com/goniszewski/grimoire) ☆`2,909`
 - Bookmark manager for large private collections [denho/faved](https://github.com/denho/faved) ☆`1,386`
 - Bookmark server for several user accounts [jonschoning/espial](https://github.com/jonschoning/espial) ☆`934`
-- Bookmark manager with tags, groups, and several users [beromir/Servas](https://github.com/beromir/Servas) ☆`844`
+- Bookmark manager with tags, groups, and several users [beromir/Servas](https://github.com/beromir/Servas) ☆`843`
 - Bookmark service with tags and search [AlexSciFier/neonlink](https://github.com/AlexSciFier/neonlink) ☆`426`
 - Federated bookmark manager [bouncepaw/betula](https://github.com/bouncepaw/betula) ☆`142`
 - Start page that renders bookmarks from a text file [arran4/gobookmarks](https://github.com/arran4/gobookmarks) ☆`22`
@@ -457,16 +457,16 @@ Free software you run on your own server instead of a hosted service. This aweso
 **Read Later**
 
 - Read-later app for articles [omnivore-app/omnivore](https://github.com/omnivore-app/omnivore) ☆`16,461`
-- Saves web pages for later and extracts the content [wallabag/wallabag](https://github.com/wallabag/wallabag) ☆`13,100`
+- Saves web pages for later and extracts the content [wallabag/wallabag](https://github.com/wallabag/wallabag) ☆`13,099`
 - Saves articles to read later, including offline [ncarlier/readflow](https://github.com/ncarlier/readflow) ☆`476`
 ## Calendar
 
-- Shares calendars and contacts over CalDAV and CardDAV [Kozea/Radicale](https://github.com/Kozea/Radicale) ☆`5,309`
-- CalDAV and CardDAV server for calendars and contacts [sabre-io/Baikal](https://github.com/sabre-io/Baikal) ☆`3,400`
+- Shares calendars and contacts over CalDAV and CardDAV [Kozea/Radicale](https://github.com/Kozea/Radicale) ☆`5,311`
+- CalDAV and CardDAV server for calendars and contacts [sabre-io/Baikal](https://github.com/sabre-io/Baikal) ☆`3,399`
 - PHP framework for WebDAV, CalDAV, and CardDAV servers [sabre-io/dav](https://github.com/sabre-io/dav) ☆`1,731`
-- Copies events between calendars [ridafkih/keeper.sh](https://github.com/ridafkih/keeper.sh) ☆`1,506`
-- CalDAV and CardDAV server with an admin UI [tchapi/davis](https://github.com/tchapi/davis) ☆`776`
-- Web UI for CalDAV tasks and calendars [intri-in/manage-my-damn-life-nextjs](https://github.com/intri-in/manage-my-damn-life-nextjs) ☆`658`
+- Copies events between calendars [ridafkih/keeper.sh](https://github.com/ridafkih/keeper.sh) ☆`1,507`
+- CalDAV and CardDAV server with an admin UI [tchapi/davis](https://github.com/tchapi/davis) ☆`777`
+- Web UI for CalDAV tasks and calendars [intri-in/manage-my-damn-life-nextjs](https://github.com/intri-in/manage-my-damn-life-nextjs) ☆`661`
 - CalDAV and CardDAV server that stores data in Git [jelmer/xandikos](https://github.com/jelmer/xandikos) ☆`613`
 - Calendar and tasks with CalDAV [sysoppl/Calendar-CE](https://github.com/sysoppl/Calendar-CE) ☆`105`
 ## CMS
@@ -475,14 +475,14 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="cms--sites"></a>
 **Sites**
 
-- Site builder for blogs, docs, and shops [halo-dev/halo](https://github.com/halo-dev/halo) ☆`40,701`
-- Content management system for websites and blogs [WordPress/WordPress](https://github.com/WordPress/WordPress) ☆`21,584`
-- Content management system on Django [wagtail/wagtail](https://github.com/wagtail/wagtail) ☆`20,754`
-- TypeScript CMS based on Astro [emdash-cms/emdash](https://github.com/emdash-cms/emdash) ☆`14,824`
+- Site builder for blogs, docs, and shops [halo-dev/halo](https://github.com/halo-dev/halo) ☆`40,713`
+- Content management system for websites and blogs [WordPress/WordPress](https://github.com/WordPress/WordPress) ☆`21,587`
+- Content management system on Django [wagtail/wagtail](https://github.com/wagtail/wagtail) ☆`20,782`
+- TypeScript CMS based on Astro [emdash-cms/emdash](https://github.com/emdash-cms/emdash) ☆`14,833`
 - Enterprise CMS on Django [django-cms/django-cms](https://github.com/django-cms/django-cms) ☆`10,681`
-- Visual builder for websites you publish [webstudio-is/webstudio](https://github.com/webstudio-is/webstudio) ☆`9,241`
-- Visual CMS that publishes static website pages [CoreBunch/Instatic](https://github.com/CoreBunch/Instatic) ☆`9,201`
-- Modular CMS on ASP.NET Core [OrchardCMS/OrchardCore](https://github.com/OrchardCMS/OrchardCore) ☆`8,241`
+- Visual builder for websites you publish [webstudio-is/webstudio](https://github.com/webstudio-is/webstudio) ☆`9,245`
+- Visual CMS that publishes static website pages [CoreBunch/Instatic](https://github.com/CoreBunch/Instatic) ☆`9,207`
+- Modular CMS on ASP.NET Core [OrchardCMS/OrchardCore](https://github.com/OrchardCMS/OrchardCore) ☆`8,242`
 - CMS that builds websites and online applications [joomla/joomla-cms](https://github.com/joomla/joomla-cms) ☆`5,180`
 - .NET content management system for websites [umbraco/Umbraco-CMS](https://github.com/umbraco/Umbraco-CMS) ☆`5,315`
 - CMS framework for Django [stephenmcd/mezzanine](https://github.com/stephenmcd/mezzanine) ☆`4,810`
@@ -490,20 +490,20 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Content management system for websites [drupal/drupal](https://github.com/drupal/drupal) ☆`4,302`
 - Product data, assets, and web content [pimcore/pimcore](https://github.com/pimcore/pimcore) ☆`3,899`
 - Website CMS on Ruby on Rails [refinery/refinerycms](https://github.com/refinery/refinerycms) ☆`3,902`
-- Website builder with drag-and-drop pages [microweber/microweber](https://github.com/microweber/microweber) ☆`3,445`
+- Website builder with drag-and-drop pages [microweber/microweber](https://github.com/microweber/microweber) ☆`3,448`
 - Website CMS on Laravel [pyrocms/pyrocms](https://github.com/pyrocms/pyrocms) ☆`3,171`
 - Visual builder for static websites [silexlabs/Silex](https://github.com/silexlabs/Silex) ☆`3,061`
 - Java portal and content platform [liferay/liferay-portal](https://github.com/liferay/liferay-portal) ☆`2,270`
 - Visual website CMS on .NET [SeriaWei/ZKEACMS](https://github.com/SeriaWei/ZKEACMS) ☆`2,841`
-- Visual website builder [frappe/builder](https://github.com/frappe/builder) ☆`2,533`
+- Visual website builder [frappe/builder](https://github.com/frappe/builder) ☆`2,534`
 - Website CMS with a visual editor for page edits [primocms/primo](https://github.com/primocms/primo) ☆`2,388`
 - Website CMS on Ruby on Rails [SpinaCMS/Spina](https://github.com/SpinaCMS/Spina) ☆`2,253`
 - Website CMS on .NET, with a content API [PiranhaCMS/piranha.core](https://github.com/PiranhaCMS/piranha.core) ☆`2,197`
+- Website CMS written in Go [Zen-Labs-Corp/hatamoto](https://github.com/Zen-Labs-Corp/hatamoto) ☆`1,825`
 - Website CMS for a small team [radiant/radiant](https://github.com/radiant/radiant) ☆`1,680`
 - Website CMS on Java [ming-soft/MCMS](https://github.com/ming-soft/MCMS) ☆`1,592`
 - Multilingual website CMS on Laravel [typicms/typicms](https://github.com/typicms/typicms) ☆`1,619`
-- Website CMS written in Go [Zen-Labs-Corp/hatamoto](https://github.com/Zen-Labs-Corp/hatamoto) ☆`1,558`
-- CMS on the Laravel framework [wintercms/winter](https://github.com/wintercms/winter) ☆`1,524`
+- CMS on the Laravel framework [wintercms/winter](https://github.com/wintercms/winter) ☆`1,525`
 - CMS for multilingual sites, blogs, and APIs [modxcms/revolution](https://github.com/modxcms/revolution) ☆`1,415`
 - Content management system on Symfony [sulu/sulu](https://github.com/sulu/sulu) ☆`1,361`
 - CMS for websites, blogs, and shops [givanz/Vvveb](https://github.com/givanz/Vvveb) ☆`1,336`
@@ -512,12 +512,12 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Website CMS on Phoenix LiveView [BeaconCMS/beacon](https://github.com/BeaconCMS/beacon) ☆`1,267`
 - Website CMS on Ruby on Rails [owen2345/camaleon-cms](https://github.com/owen2345/camaleon-cms) ☆`1,236`
 - CMS built with Symfony components [forkcms/forkcms](https://github.com/forkcms/forkcms) ☆`1,172`
-- Website CMS on Django [feincms/feincms](https://github.com/feincms/feincms) ☆`1,162`
+- Website CMS on Django [feincms/feincms](https://github.com/feincms/feincms) ☆`1,163`
 - CMS with an API for custom sites [processwire/processwire](https://github.com/processwire/processwire) ☆`1,164`
 - CMS for blogs, galleries, and intranets [backdrop/backdrop](https://github.com/backdrop/backdrop) ☆`1,054`
 - Web content management system [concretecms/concretecms](https://github.com/concretecms/concretecms) ☆`854`
 - Content management system [textpattern/textpattern](https://github.com/textpattern/textpattern) ☆`884`
-- Newsroom system for writing and publishing stories [superdesk/superdesk](https://github.com/superdesk/superdesk) ☆`760`
+- Newsroom system for writing and publishing stories [superdesk/superdesk](https://github.com/superdesk/superdesk) ☆`761`
 - Website CMS that can also run headless [bolt/core](https://github.com/bolt/core) ☆`591`
 - CMS for websites and web applications [contao/contao](https://github.com/contao/contao) ☆`453`
 - Website CMS with custom content modules [redaxo/core](https://github.com/redaxo/core) ☆`358`
@@ -528,17 +528,17 @@ Free software you run on your own server instead of a hosted service. This aweso
 **Blogs**
 
 - Publishing platform for memberships and subscriptions [TryGhost/Ghost](https://github.com/TryGhost/Ghost) ☆`56,051`
-- PHP blog with Markdown, plugins, and themes [typecho/typecho](https://github.com/typecho/typecho) ☆`12,470`
-- Blog system written in Django [liangliangyy/DjangoBlog](https://github.com/liangliangyy/DjangoBlog) ☆`7,424`
-- Publishing site for writers, in Markdown [writefreely/writefreely](https://github.com/writefreely/writefreely) ☆`5,310`
-- Blog with Markdown, an admin, and comments [Mereithhh/vanblog](https://github.com/Mereithhh/vanblog) ☆`3,583`
+- PHP blog with Markdown, plugins, and themes [typecho/typecho](https://github.com/typecho/typecho) ☆`12,468`
+- Blog system written in Django [liangliangyy/DjangoBlog](https://github.com/liangliangyy/DjangoBlog) ☆`7,423`
+- Publishing site for writers, in Markdown [writefreely/writefreely](https://github.com/writefreely/writefreely) ☆`5,312`
+- Blog with Markdown, an admin, and comments [Mereithhh/vanblog](https://github.com/Mereithhh/vanblog) ☆`3,581`
 - Publishing site on Rails, built around a blog [publify/publify](https://github.com/publify/publify) ☆`1,850`
-- Personal microblog you can share and discuss [lin-snow/Ech0](https://github.com/lin-snow/Ech0) ☆`2,153`
+- Personal microblog you can share and discuss [lin-snow/Ech0](https://github.com/lin-snow/Ech0) ☆`2,151`
 - Personal blog and website you host yourself [btw-so/btw](https://github.com/btw-so/btw) ☆`1,261`
 - Social publishing platform [idno/idno](https://github.com/idno/idno) ☆`1,129`
 - Private blog shared with chosen people, with RSS [havenweb/haven](https://github.com/havenweb/haven) ☆`824`
 - Hosts a blog or a tumbleblog on your web server [xenocrat/chyrp-lite](https://github.com/xenocrat/chyrp-lite) ☆`501`
-- Naked blogging platform [mataroablog/mataroa](https://github.com/mataroablog/mataroa) ☆`374`
+- Naked blogging platform [mataroablog/mataroa](https://github.com/mataroablog/mataroa) ☆`375`
 - Microblog like Twitter or Bluesky, written in Markdown [rikhuijzer/bloglite](https://github.com/rikhuijzer/bloglite) ☆`343`
 - PHP blog with an expandable framework [s9y/Serendipity](https://github.com/s9y/Serendipity) ☆`228`
 - Blog engine with posts and comments [talen8/FlecBlog](https://github.com/talen8/FlecBlog) ☆`124`
@@ -550,9 +550,9 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Wiki for a small project or many editors [requarks/wiki](https://github.com/requarks/wiki) ☆`29,509`
 - Wiki and documentation for a team [docmost/docmost](https://github.com/docmost/docmost) ☆`22,672`
 - Wiki that stores pages in Git [gollum/gollum](https://github.com/gollum/gollum) ☆`14,366`
-- Wiki and documentation site with search [chaitin/PandaWiki](https://github.com/chaitin/PandaWiki) ☆`10,678`
+- Wiki and documentation site with search [chaitin/PandaWiki](https://github.com/chaitin/PandaWiki) ☆`10,676`
 - Wiki that runs as a single HTML file [TiddlyWiki/TiddlyWiki5](https://github.com/TiddlyWiki/TiddlyWiki5) ☆`8,724`
-- Wiki engine for collaborative sites [wikimedia/mediawiki](https://github.com/wikimedia/mediawiki) ☆`5,262`
+- Wiki engine for collaborative sites [wikimedia/mediawiki](https://github.com/wikimedia/mediawiki) ☆`5,261`
 - Wiki engine [dokuwiki/dokuwiki](https://github.com/dokuwiki/dokuwiki) ☆`4,763`
 - Markdown knowledge base stored as files [ryanlelek/Raneto](https://github.com/ryanlelek/Raneto) ☆`2,904`
 - Knowledge base for internal and customer docs [documize/community](https://github.com/documize/community) ☆`2,420`
@@ -566,15 +566,15 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Flat-file wiki in a single Go binary [leomoon-studios/wiki-go](https://github.com/leomoon-studios/wiki-go) ☆`638`
 - Markdown wiki with no database [Zavy86/WikiDocs](https://github.com/Zavy86/WikiDocs) ☆`537`
 - Publishes sites from Amuse markup stored in Git [melmothx/amusewiki](https://github.com/melmothx/amusewiki) ☆`222`
-- Team wiki in Markdown that agents can read and write [zcag/tela](https://github.com/zcag/tela) ☆`118`
+- Team wiki in Markdown that agents can read and write [zcag/tela](https://github.com/zcag/tela) ☆`120`
 - Mix of a wiki, notes, and a small website [vincent-peugnet/wcms](https://github.com/vincent-peugnet/wcms) ☆`59`
 - Light multilingual wiki with page rights [WackoWiki/wackowiki](https://github.com/WackoWiki/wackowiki) ☆`55`
 
 <a id="cms--headless"></a>
 **Headless**
 
-- Headless CMS with an API for your content [strapi/strapi](https://github.com/strapi/strapi) ☆`73,631`
-- Next.js CMS that installs inside your app [payloadcms/payload](https://github.com/payloadcms/payload) ☆`46,286`
+- Headless CMS with an API for your content [strapi/strapi](https://github.com/strapi/strapi) ☆`73,628`
+- Next.js CMS that installs inside your app [payloadcms/payload](https://github.com/payloadcms/payload) ☆`46,299`
 - Headless CMS for Node.js, with a GraphQL API [keystonejs/keystone](https://github.com/keystonejs/keystone) ☆`10,014`
 - Serverless CMS and application framework [webiny/webiny-js](https://github.com/webiny/webiny-js) ☆`8,056`
 - Headless CMS with an API for your own UI [Squidex/squidex](https://github.com/Squidex/squidex) ☆`2,516`
@@ -586,45 +586,45 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="cms--git-based"></a>
 **Git-based**
 
-- Git-based CMS for static sites [decaporg/decap-cms](https://github.com/decaporg/decap-cms) ☆`19,516`
+- Git-based CMS for static sites [decaporg/decap-cms](https://github.com/decaporg/decap-cms) ☆`19,514`
 - Git-based CMS with visual editing [tinacms/tinacms](https://github.com/tinacms/tinacms) ☆`13,905`
-- Editor for content stored in Git [hunvreus/pagescms](https://github.com/hunvreus/pagescms) ☆`4,386`
-- Git-based CMS for static sites [sveltia/sveltia-cms](https://github.com/sveltia/sveltia-cms) ☆`3,178`
-- Git-based CMS with a TypeScript API [Thinkmill/keystatic](https://github.com/Thinkmill/keystatic) ☆`2,561`
+- Editor for content stored in Git [hunvreus/pagescms](https://github.com/hunvreus/pagescms) ☆`4,388`
+- Git-based CMS for static sites [sveltia/sveltia-cms](https://github.com/sveltia/sveltia-cms) ☆`3,185`
+- Git-based CMS with a TypeScript API [Thinkmill/keystatic](https://github.com/Thinkmill/keystatic) ☆`2,563`
 
 <a id="cms--flat-file"></a>
 **Flat-file**
 
 - Flat-file CMS [getgrav/grav](https://github.com/getgrav/grav) ☆`15,744`
-- Static file CMS with an editing interface [lektor/lektor](https://github.com/lektor/lektor) ☆`3,955`
+- Static file CMS with an editing interface [lektor/lektor](https://github.com/lektor/lektor) ☆`3,956`
 - Flat-file CMS in PHP, stored as JSON [bludit/bludit](https://github.com/bludit/bludit) ☆`1,482`
 - Databaseless PHP blog and flat-file CMS [danpros/htmly](https://github.com/danpros/htmly) ☆`1,370`
 - Publishes Markdown files as a website [flowershow/flowershow](https://github.com/flowershow/flowershow) ☆`1,123`
 - Flat-file CMS and template engine [marcantondahmen/automad](https://github.com/marcantondahmen/automad) ☆`973`
 - Flat-file CMS in a handful of PHP files [WonderCMS/wondercms](https://github.com/WonderCMS/wondercms) ☆`750`
-- Flat-file CMS for websites and ebooks [typemill/typemill](https://github.com/typemill/typemill) ☆`628`
+- Flat-file CMS for websites and ebooks [typemill/typemill](https://github.com/typemill/typemill) ☆`630`
 - Flat-file CMS for sites, with no database [pluxml/PluXml](https://github.com/pluxml/PluXml) ☆`234`
 - Blog engine in PHP, with no database [flatpressblog/flatpress](https://github.com/flatpressblog/flatpress) ☆`219`
 - CMS for sites written in Markdown and Twig [Pushword/Pushword](https://github.com/Pushword/Pushword) ☆`30`
 ## Commerce
 
-- Commerce platform you can extend [medusajs/medusa](https://github.com/medusajs/medusa) ☆`37,732`
-- E-commerce and marketplace platform on Laravel [bagisto/bagisto](https://github.com/bagisto/bagisto) ☆`28,551`
-- Headless commerce API that speaks GraphQL [saleor/saleor](https://github.com/saleor/saleor) ☆`23,669`
+- Commerce platform you can extend [medusajs/medusa](https://github.com/medusajs/medusa) ☆`37,740`
+- E-commerce and marketplace platform on Laravel [bagisto/bagisto](https://github.com/bagisto/bagisto) ☆`28,559`
+- Headless commerce API that speaks GraphQL [saleor/saleor](https://github.com/saleor/saleor) ☆`23,672`
 - Headless commerce platform with a REST API [spree/spree](https://github.com/spree/spree) ☆`15,900`
-- E-commerce platform for an online store [magento/magento2](https://github.com/magento/magento2) ☆`12,251`
-- Online store on WordPress [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce) ☆`10,640`
-- TypeScript store with GraphQL and React [evershopcommerce/evershop](https://github.com/evershopcommerce/evershop) ☆`10,596`
-- Online store for merchants and customers [PrestaShop/PrestaShop](https://github.com/PrestaShop/PrestaShop) ☆`9,285`
-- Online store [opencart/opencart](https://github.com/opencart/opencart) ☆`8,249`
+- E-commerce platform for an online store [magento/magento2](https://github.com/magento/magento2) ☆`12,250`
+- Online store on WordPress [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce) ☆`10,642`
+- TypeScript store with GraphQL and React [evershopcommerce/evershop](https://github.com/evershopcommerce/evershop) ☆`10,599`
+- Online store for merchants and customers [PrestaShop/PrestaShop](https://github.com/PrestaShop/PrestaShop) ☆`9,284`
+- Online store [opencart/opencart](https://github.com/opencart/opencart) ☆`8,250`
 - E-commerce framework on Symfony [Sylius/Sylius](https://github.com/Sylius/Sylius) ☆`8,583`
-- Headless commerce platform built with TypeScript, NestJS, React [vendurehq/vendure](https://github.com/vendurehq/vendure) ☆`8,649`
-- E-commerce framework on Rails [solidusio/solidus](https://github.com/solidusio/solidus) ☆`5,353`
-- Online shop and marketplace on Laravel [aimeos/aimeos](https://github.com/aimeos/aimeos) ☆`5,482`
-- Web point of sale for a shop counter [opensourcepos/opensourcepos](https://github.com/opensourcepos/opensourcepos) ☆`4,555`
-- Online store for merchants [shopware/shopware](https://github.com/shopware/shopware) ☆`3,487`
+- Headless commerce platform built with TypeScript, NestJS, React [vendurehq/vendure](https://github.com/vendurehq/vendure) ☆`8,655`
+- E-commerce framework on Rails [solidusio/solidus](https://github.com/solidusio/solidus) ☆`5,352`
+- Online shop and marketplace on Laravel [aimeos/aimeos](https://github.com/aimeos/aimeos) ☆`5,481`
+- Web point of sale for a shop counter [opensourcepos/opensourcepos](https://github.com/opensourcepos/opensourcepos) ☆`4,557`
+- Online store for merchants [shopware/shopware](https://github.com/shopware/shopware) ☆`3,490`
 - Ad server for publishers [revive-adserver/revive-adserver](https://github.com/revive-adserver/revive-adserver) ☆`1,526`
-- Point of sale for a shop [Blair2004/NexoPOS](https://github.com/Blair2004/NexoPOS) ☆`1,315`
+- Point of sale for a shop [Blair2004/NexoPOS](https://github.com/Blair2004/NexoPOS) ☆`1,317`
 - E-commerce framework [thelia/thelia](https://github.com/thelia/thelia) ☆`884`
 - Price tracker for shops, with alerts [Cybrarist/Discount-Bandit](https://github.com/Cybrarist/Discount-Bandit) ☆`773`
 - Online store on Laravel [gp247-official/s-cart](https://github.com/gp247-official/s-cart) ☆`738`
@@ -637,22 +637,22 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="communication--email-suites"></a>
 **Email Suites**
 
-- Mail server in Docker, configured by files [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ☆`19,807`
-- Mail delivery for websites, on your servers [postalserver/postal](https://github.com/postalserver/postal) ☆`17,042`
-- Mail and collaboration server [stalwartlabs/stalwart](https://github.com/stalwartlabs/stalwart) ☆`16,956`
+- Mail server in Docker, configured by files [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) ☆`19,803`
+- Mail delivery for websites, on your servers [postalserver/postal](https://github.com/postalserver/postal) ☆`17,040`
+- Mail and collaboration server [stalwartlabs/stalwart](https://github.com/stalwartlabs/stalwart) ☆`16,972`
 - Mail server with newsletters [Billionmail/BillionMail](https://github.com/Billionmail/BillionMail) ☆`16,550`
-- Mail server and webmail for one domain [mail-in-a-box/mailinabox](https://github.com/mail-in-a-box/mailinabox) ☆`15,490`
-- Mail server packaged for Docker [mailcow/mailcow-dockerized](https://github.com/mailcow/mailcow-dockerized) ☆`13,935`
-- Mail server as a set of Docker images [Mailu/Mailu](https://github.com/Mailu/Mailu) ☆`7,662`
-- Email aliases that hide your real address [simple-login/app](https://github.com/simple-login/app) ☆`7,199`
+- Mail server and webmail for one domain [mail-in-a-box/mailinabox](https://github.com/mail-in-a-box/mailinabox) ☆`15,491`
+- Mail server packaged for Docker [mailcow/mailcow-dockerized](https://github.com/mailcow/mailcow-dockerized) ☆`13,937`
+- Mail server as a set of Docker images [Mailu/Mailu](https://github.com/Mailu/Mailu) ☆`7,664`
+- Email aliases that hide your real address [simple-login/app](https://github.com/simple-login/app) ☆`7,204`
 - All-in-one mail server with SMTP and IMAP [foxcpp/maddy](https://github.com/foxcpp/maddy) ☆`6,149`
 - Low-maintenance mail server for your own domains [mjl-/mox](https://github.com/mjl-/mox) ☆`6,004`
-- Anonymous email forwarding [anonaddy/anonaddy](https://github.com/anonaddy/anonaddy) ☆`4,981`
-- Mail hosting platform with an admin panel [modoboa/modoboa](https://github.com/modoboa/modoboa) ☆`3,547`
+- Anonymous email forwarding [anonaddy/anonaddy](https://github.com/anonaddy/anonaddy) ☆`4,984`
+- Mail hosting platform with an admin panel [modoboa/modoboa](https://github.com/modoboa/modoboa) ☆`3,548`
 - Personal mail server in a single file [Jinnrry/PMail](https://github.com/Jinnrry/PMail) ☆`2,496`
-- Scalable IMAP and POP3 mail server [zone-eu/wildduck](https://github.com/zone-eu/wildduck) ☆`2,115`
-- Mail server for Linux and BSD [iredmail/iRedMail](https://github.com/iredmail/iRedMail) ☆`1,864`
-- Dovecot mail server [dovecot/core](https://github.com/dovecot/core) ☆`1,309`
+- Scalable IMAP and POP3 mail server [zone-eu/wildduck](https://github.com/zone-eu/wildduck) ☆`2,114`
+- Mail server for Linux and BSD [iredmail/iRedMail](https://github.com/iredmail/iRedMail) ☆`1,865`
+- Dovecot mail server [dovecot/core](https://github.com/dovecot/core) ☆`1,310`
 - Lets any mail client talk to Exchange and Office 365 [mguessan/davmail](https://github.com/mguessan/davmail) ☆`786`
 - Mail server and secure gateway [deeztek/Hermes-Secure-Email-Gateway](https://github.com/deeztek/Hermes-Secure-Email-Gateway) ☆`146`
 - Mail server with SMTP, IMAP, and webmail [chenyuwebwawa/OpenMail](https://github.com/chenyuwebwawa/OpenMail) ☆`117`
@@ -660,18 +660,18 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="communication--mail-archives"></a>
 **Mail Archives**
 
-- Archives and searches mail from several providers [LogicLabs-OU/OpenArchiver](https://github.com/LogicLabs-OU/OpenArchiver) ☆`2,524`
-- Archives, searches, and exports email [s1t5/mail-archiver](https://github.com/s1t5/mail-archiver) ☆`2,350`
-- Archives mail and makes it searchable [rustmailer/bichon](https://github.com/rustmailer/bichon) ☆`2,152`
+- Archives and searches mail from several providers [LogicLabs-OU/OpenArchiver](https://github.com/LogicLabs-OU/OpenArchiver) ☆`2,525`
+- Archives, searches, and exports email [s1t5/mail-archiver](https://github.com/s1t5/mail-archiver) ☆`2,352`
+- Archives mail and makes it searchable [rustmailer/bichon](https://github.com/rustmailer/bichon) ☆`2,155`
 - Email archiving application [jsuto/piler](https://github.com/jsuto/piler) ☆`373`
 
 <a id="communication--irc-servers"></a>
 **IRC Servers**
 
-- IRC server in Go, with accounts and history [ergochat/ergo](https://github.com/ergochat/ergo) ☆`3,385`
+- IRC server in Go, with accounts and history [ergochat/ergo](https://github.com/ergochat/ergo) ☆`3,386`
 - Internet Relay Chat (IRCv3) server for UNIX-like and Windows [inspircd/inspircd](https://github.com/inspircd/inspircd) ☆`1,365`
 - IRC server for small or private networks [ngircd/ngircd](https://github.com/ngircd/ngircd) ☆`587`
-- IRC server for chat networks [unrealircd/unrealircd](https://github.com/unrealircd/unrealircd) ☆`536`
+- IRC server for chat networks [unrealircd/unrealircd](https://github.com/unrealircd/unrealircd) ☆`537`
 - Scalable IRCv3 server, used with services [solanum-ircd/solanum](https://github.com/solanum-ircd/solanum) ☆`269`
 - IRC server for POSIX systems [ircd-hybrid/ircd-hybrid](https://github.com/ircd-hybrid/ircd-hybrid) ☆`203`
 - IRC network that stays up without netsplits [robustirc/robustirc](https://github.com/robustirc/robustirc) ☆`194`
@@ -679,92 +679,92 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="communication--irc-clients"></a>
 **IRC Clients**
 
-- Web IRC client designed for your own server [thelounge/thelounge](https://github.com/thelounge/thelounge) ☆`6,383`
-- Modular chat client, with IRC as one plugin [weechat/weechat](https://github.com/weechat/weechat) ☆`3,426`
-- IRC bouncer that keeps your connection [znc/znc](https://github.com/znc/znc) ☆`2,134`
-- IRC bouncer and client [amiantos/lurker](https://github.com/amiantos/lurker) ☆`129`
+- Web IRC client designed for your own server [thelounge/thelounge](https://github.com/thelounge/thelounge) ☆`6,385`
+- Modular chat client, with IRC as one plugin [weechat/weechat](https://github.com/weechat/weechat) ☆`3,427`
+- IRC bouncer that keeps your connection [znc/znc](https://github.com/znc/znc) ☆`2,136`
+- IRC bouncer and client [amiantos/lurker](https://github.com/amiantos/lurker) ☆`130`
 
 <a id="communication--mail-transfer"></a>
 **Mail Transfer**
 
-- SMTP server in Node.js, built from plugins [haraka/Haraka](https://github.com/haraka/Haraka) ☆`5,660`
+- SMTP server in Node.js, built from plugins [haraka/Haraka](https://github.com/haraka/Haraka) ☆`5,658`
 - Server for the SMTP mail protocol [OpenSMTPD/OpenSMTPD](https://github.com/OpenSMTPD/OpenSMTPD) ☆`592`
 - Small mail transfer agent for home and office [corecode/dma](https://github.com/corecode/dma) ☆`268`
 
 <a id="communication--mailing-lists"></a>
 **Mailing Lists**
 
-- Newsletter and mailing list manager in one binary [knadh/listmonk](https://github.com/knadh/listmonk) ☆`24,721`
-- Automates marketing campaigns for a business [mautic/mautic](https://github.com/mautic/mautic) ☆`11,230`
-- Sends email, SMS, and other customer messages [dittofeed/dittofeed](https://github.com/dittofeed/dittofeed) ☆`3,116`
+- Newsletter and mailing list manager in one binary [knadh/listmonk](https://github.com/knadh/listmonk) ☆`24,728`
+- Automates marketing campaigns for a business [mautic/mautic](https://github.com/mautic/mautic) ☆`11,235`
+- Sends email, SMS, and other customer messages [dittofeed/dittofeed](https://github.com/dittofeed/dittofeed) ☆`3,117`
 - Sends newsletters and collects sign-ups [pentacent/keila](https://github.com/pentacent/keila) ☆`2,280`
-- Manager for email campaigns and newsletters [phpList/phplist3](https://github.com/phpList/phplist3) ☆`886`
+- Manager for email campaigns and newsletters [phpList/phplist3](https://github.com/phpList/phplist3) ☆`884`
 - Mailing list manager with moderation and archives [sympa-community/sympa](https://github.com/sympa-community/sympa) ☆`320`
 - Newsletters for your own list [dcodesdev/LetterSpace](https://github.com/dcodesdev/LetterSpace) ☆`103`
 
 <a id="communication--chat"></a>
 **Chat**
 
-- Team chat with voice calls and federation [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) ☆`46,592`
-- Team chat for an organization [mattermost/mattermost](https://github.com/mattermost/mattermost) ☆`39,857`
-- Team chat organized by topics [zulip/zulip](https://github.com/zulip/zulip) ☆`26,456`
-- Messaging network with no user identifiers [simplex-chat/simplex-chat](https://github.com/simplex-chat/simplex-chat) ☆`19,908`
-- WhatsApp API gateway you host yourself [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ☆`17,878`
-- Matrix client for web and desktop [element-hq/element-web](https://github.com/element-hq/element-web) ☆`13,708`
-- Instant messaging server with a JSON API [tinode/chat](https://github.com/tinode/chat) ☆`13,602`
-- Free and instant messaging and VoIP chat app built for friends [fluxerapp/fluxer](https://github.com/fluxerapp/fluxer) ☆`11,710`
-- Matrix homeserver you run on your own server [element-hq/synapse](https://github.com/element-hq/synapse) ☆`4,884`
+- Team chat with voice calls and federation [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) ☆`46,618`
+- Team chat for an organization [mattermost/mattermost](https://github.com/mattermost/mattermost) ☆`39,868`
+- Team chat organized by topics [zulip/zulip](https://github.com/zulip/zulip) ☆`26,462`
+- Messaging network with no user identifiers [simplex-chat/simplex-chat](https://github.com/simplex-chat/simplex-chat) ☆`19,913`
+- WhatsApp API gateway you host yourself [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ☆`17,900`
+- Matrix client for web and desktop [element-hq/element-web](https://github.com/element-hq/element-web) ☆`13,709`
+- Instant messaging server with a JSON API [tinode/chat](https://github.com/tinode/chat) ☆`13,604`
+- Free and instant messaging and VoIP chat app built for friends [fluxerapp/fluxer](https://github.com/fluxerapp/fluxer) ☆`11,723`
+- Matrix homeserver you run on your own server [element-hq/synapse](https://github.com/element-hq/synapse) ☆`4,886`
 - XMPP chat client for the browser [conversejs/converse.js](https://github.com/conversejs/converse.js) ☆`3,312`
-- Matrix homeserver in Rust, successor to conduwuit [matrix-construct/tuwunel](https://github.com/matrix-construct/tuwunel) ☆`2,896`
-- Library for the serverless Tox messenger [TokTok/c-toxcore](https://github.com/TokTok/c-toxcore) ☆`2,720`
+- Matrix homeserver in Rust, successor to conduwuit [matrix-construct/tuwunel](https://github.com/matrix-construct/tuwunel) ☆`2,899`
+- Library for the serverless Tox messenger [TokTok/c-toxcore](https://github.com/TokTok/c-toxcore) ☆`2,721`
 - Docker files that deploy a full Stoat instance [stoatchat/self-hosted](https://github.com/stoatchat/self-hosted) ☆`2,715`
-- Secure peer-to-peer chat that is serverless, decentralized [jeremyckahn/chitchatter](https://github.com/jeremyckahn/chitchatter) ☆`2,356`
-- Federated messenger with encrypted topics [balzack/databag](https://github.com/balzack/databag) ☆`1,517`
+- Secure peer-to-peer chat that is serverless, decentralized [jeremyckahn/chitchatter](https://github.com/jeremyckahn/chitchatter) ☆`2,357`
+- Federated messenger with encrypted topics [balzack/databag](https://github.com/balzack/databag) ☆`1,516`
 - Chat server as an alternative to XMPP [SAMA-Communications/sama-server](https://github.com/SAMA-Communications/sama-server) ☆`161`
 - Chat server with voice and video [TheZwiss/backspace](https://github.com/TheZwiss/backspace) ☆`140`
 
 <a id="communication--notifications"></a>
 **Notifications**
 
-- Sends product and agent messages to many channels [novuhq/novu](https://github.com/novuhq/novu) ☆`40,517`
-- Sends push notifications over HTTP PUT or POST [binwiederhier/ntfy](https://github.com/binwiederhier/ntfy) ☆`36,134`
-- Sends notifications to many services [caronc/apprise](https://github.com/caronc/apprise) ☆`18,082`
-- Server for sending and receiving messages in real-time per WebSocket [gotify/server](https://github.com/gotify/server) ☆`16,544`
-- Push notification server written in Go [appleboy/gorush](https://github.com/appleboy/gorush) ☆`8,805`
+- Sends product and agent messages to many channels [novuhq/novu](https://github.com/novuhq/novu) ☆`40,523`
+- Sends push notifications over HTTP PUT or POST [binwiederhier/ntfy](https://github.com/binwiederhier/ntfy) ☆`36,149`
+- Sends notifications to many services [caronc/apprise](https://github.com/caronc/apprise) ☆`18,096`
+- Server for sending and receiving messages in real-time per WebSocket [gotify/server](https://github.com/gotify/server) ☆`16,559`
+- Push notification server written in Go [appleboy/gorush](https://github.com/appleboy/gorush) ☆`8,808`
 - Relays push notifications to you over Matrix [pushbits/server](https://github.com/pushbits/server) ☆`371`
-- Notification gateway for email, SMS, and push [devkitshq/notifkit](https://github.com/devkitshq/notifkit) ☆`211`
+- Notification gateway for email, SMS, and push [devkitshq/notifkit](https://github.com/devkitshq/notifkit) ☆`213`
 
 <a id="communication--live-chat"></a>
 **Live Chat**
 
-- Chatbot builder you design in the browser [baptisteArno/typebot.io](https://github.com/baptisteArno/typebot.io) ☆`10,751`
+- Chatbot builder you design in the browser [baptisteArno/typebot.io](https://github.com/baptisteArno/typebot.io) ☆`10,752`
 - Live chat server with a web client [taoshihan1991/goflylivechat](https://github.com/taoshihan1991/goflylivechat) ☆`2,607`
-- Live chat widget for a website [LiveHelperChat/livehelperchat](https://github.com/LiveHelperChat/livehelperchat) ☆`2,262`
+- Live chat widget for a website [LiveHelperChat/livehelperchat](https://github.com/LiveHelperChat/livehelperchat) ☆`2,261`
 - Live chat and chatbots for a website [Tiledesk/tiledesk](https://github.com/Tiledesk/tiledesk) ☆`333`
 
 <a id="communication--sip"></a>
 **SIP**
 
-- Telecom stack for voice calls over IP [signalwire/freeswitch](https://github.com/signalwire/freeswitch) ☆`5,372`
-- Phone system and telephony toolkit [asterisk/asterisk](https://github.com/asterisk/asterisk) ☆`3,761`
+- Telecom stack for voice calls over IP [signalwire/freeswitch](https://github.com/signalwire/freeswitch) ☆`5,374`
+- Phone system and telephony toolkit [asterisk/asterisk](https://github.com/asterisk/asterisk) ☆`3,763`
 - SIP server for voice over IP [kamailio/kamailio](https://github.com/kamailio/kamailio) ☆`3,028`
 - Captures SIP and VoIP traffic for review [sipcapture/homer](https://github.com/sipcapture/homer) ☆`2,038`
-- SIP proxy, location server, and registrar [fonoster/routr](https://github.com/fonoster/routr) ☆`1,748`
+- SIP proxy, location server, and registrar [fonoster/routr](https://github.com/fonoster/routr) ☆`1,747`
 - SIP server for voice over IP [OpenSIPS/opensips](https://github.com/OpenSIPS/opensips) ☆`1,560`
 - Web UI for a multi-tenant phone system [fusionpbx/fusionpbx](https://github.com/fusionpbx/fusionpbx) ☆`1,109`
-- Phone system in Rust, controlled over HTTP [restsend/rustpbx](https://github.com/restsend/rustpbx) ☆`877`
+- Phone system in Rust, controlled over HTTP [restsend/rustpbx](https://github.com/restsend/rustpbx) ☆`878`
 - SIP proxy and push gateway for VoIP [BelledonneCommunications/flexisip](https://github.com/BelledonneCommunications/flexisip) ☆`195`
 
 <a id="communication--forums"></a>
 **Forums**
 
-- Community forum with real-time discussion [discourse/discourse](https://github.com/discourse/discourse) ☆`48,198`
+- Community forum with real-time discussion [discourse/discourse](https://github.com/discourse/discourse) ☆`48,202`
 - Forum software for a website community [flarum/flarum](https://github.com/flarum/flarum) ☆`16,453`
 - Forum on Node.js with real-time discussions [NodeBB/NodeBB](https://github.com/NodeBB/NodeBB) ☆`15,265`
-- Forum application [rafalp/Misago](https://github.com/rafalp/Misago) ☆`2,779`
-- Forum in Python, built with Flask [flaskbb/flaskbb](https://github.com/flaskbb/flaskbb) ☆`2,662`
+- Forum application [rafalp/Misago](https://github.com/rafalp/Misago) ☆`2,780`
+- Forum in Python, built with Flask [flaskbb/flaskbb](https://github.com/flaskbb/flaskbb) ☆`2,663`
 - Groups discuss a proposal and vote on it [loomio/loomio](https://github.com/loomio/loomio) ☆`2,637`
-- Bulletin board for a web community [phpbb/phpbb](https://github.com/phpbb/phpbb) ☆`2,115`
+- Bulletin board for a web community [phpbb/phpbb](https://github.com/phpbb/phpbb) ☆`2,114`
 - Forum with chat and comments [debiki/talkyard](https://github.com/debiki/talkyard) ☆`1,815`
 - Forum software written in PHP [mybb/mybb](https://github.com/mybb/mybb) ☆`1,251`
 - Forum software for a web community [SimpleMachines/SMF](https://github.com/SimpleMachines/SMF) ☆`764`
@@ -773,53 +773,53 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="communication--networks"></a>
 **Networks**
 
-- Federated microblog for text, photos, and video [mastodon/mastodon](https://github.com/mastodon/mastodon) ☆`50,669`
-- Schedules social posts and shows analytics [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) ☆`43,865`
-- Federated forum for links and discussions [LemmyNet/lemmy](https://github.com/LemmyNet/lemmy) ☆`14,717`
-- Distributed social network built for privacy [diaspora/diaspora](https://github.com/diaspora/diaspora) ☆`13,647`
-- Federated social network [misskey-dev/misskey](https://github.com/misskey-dev/misskey) ☆`11,431`
-- Federated network for sharing photos [pixelfed/pixelfed](https://github.com/pixelfed/pixelfed) ☆`7,163`
+- Federated microblog for text, photos, and video [mastodon/mastodon](https://github.com/mastodon/mastodon) ☆`50,679`
+- Schedules social posts and shows analytics [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) ☆`43,953`
+- Federated forum for links and discussions [LemmyNet/lemmy](https://github.com/LemmyNet/lemmy) ☆`14,715`
+- Distributed social network built for privacy [diaspora/diaspora](https://github.com/diaspora/diaspora) ☆`13,648`
+- Federated social network [misskey-dev/misskey](https://github.com/misskey-dev/misskey) ☆`11,433`
+- Federated network for sharing photos [pixelfed/pixelfed](https://github.com/pixelfed/pixelfed) ☆`7,164`
 - Social network for a company or community [humhub/humhub](https://github.com/humhub/humhub) ☆`6,799`
-- Private front-end for Reddit [redlib-org/redlib](https://github.com/redlib-org/redlib) ☆`4,086`
+- Private front-end for Reddit [redlib-org/redlib](https://github.com/redlib-org/redlib) ☆`4,085`
 - Blogging and chat on top of XMPP [movim/movim](https://github.com/movim/movim) ☆`2,084`
 - Framework for building social websites [Elgg/Elgg](https://github.com/Elgg/Elgg) ☆`1,682`
 - Social network that reaches the fediverse [friendica/friendica](https://github.com/friendica/friendica) ☆`1,702`
 - Social network you host yourself [opensource-socialnetwork/opensource-socialnetwork](https://github.com/opensource-socialnetwork/opensource-socialnetwork) ☆`1,261`
 - Peer-to-peer network for private publishing [hyphanet/fred](https://github.com/hyphanet/fred) ☆`1,233`
 - Social features for a WordPress site [buddypress/buddypress](https://github.com/buddypress/buddypress) ☆`258`
-- ActivityPub bridge for a static site [importantimport/hatsu](https://github.com/importantimport/hatsu) ☆`260`
+- ActivityPub bridge for a static site [importantimport/hatsu](https://github.com/importantimport/hatsu) ☆`257`
 - Social platform for a local community [carlnewton/habitat](https://github.com/carlnewton/habitat) ☆`163`
 
 <a id="communication--comments"></a>
 **Comments**
 
-- Embeds comments in a blog or article [umputun/remark42](https://github.com/umputun/remark42) ☆`5,661`
+- Embeds comments in a blog or article [umputun/remark42](https://github.com/umputun/remark42) ☆`5,662`
 - Comment server meant to replace Disqus [isso-comments/isso](https://github.com/isso-comments/isso) ☆`5,314`
 - Comment system with its own backend [walinejs/waline](https://github.com/walinejs/waline) ☆`3,169`
 - Comment system you embed in a site [twikoojs/twikoo](https://github.com/twikoojs/twikoo) ☆`2,320`
-- Comment system for a blog or website [ArtalkJS/Artalk](https://github.com/ArtalkJS/Artalk) ☆`2,384`
+- Comment system for a blog or website [ArtalkJS/Artalk](https://github.com/ArtalkJS/Artalk) ☆`2,385`
 - Comment platform with moderation tools [coralproject/talk](https://github.com/coralproject/talk) ☆`2,012`
 - Comment system built to skip tracking [devrsi0n/chirpy](https://github.com/devrsi0n/chirpy) ☆`601`
 
 <a id="communication--questions"></a>
 **Questions**
 
-- Question-and-answer site for a team or community [apache/answer](https://github.com/apache/answer) ☆`15,733`
+- Question-and-answer site for a team or community [apache/answer](https://github.com/apache/answer) ☆`15,731`
 - Team question site inspired by Stack Overflow [Erudika/scoold](https://github.com/Erudika/scoold) ☆`919`
 - Question site that hosts many communities [codidact/qpixel](https://github.com/codidact/qpixel) ☆`444`
 
 <a id="communication--video-calls"></a>
 **Video Calls**
 
-- Video meetings in the browser [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) ☆`30,432`
-- WebRTC server for voice, video, and AI [livekit/livekit](https://github.com/livekit/livekit) ☆`22,699`
-- Virtual classroom for live teaching [bigbluebutton/bigbluebutton](https://github.com/bigbluebutton/bigbluebutton) ☆`9,304`
-- General-purpose WebRTC server [meetecho/janus-gateway](https://github.com/meetecho/janus-gateway) ☆`9,219`
-- Low-latency voice chat [mumble-voip/mumble](https://github.com/mumble-voip/mumble) ☆`8,474`
-- Peer-to-peer video calls in the browser [miroslavpejic85/mirotalk](https://github.com/miroslavpejic85/mirotalk) ☆`4,887`
+- Video meetings in the browser [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) ☆`30,440`
+- WebRTC server for voice, video, and AI [livekit/livekit](https://github.com/livekit/livekit) ☆`22,712`
+- Virtual classroom for live teaching [bigbluebutton/bigbluebutton](https://github.com/bigbluebutton/bigbluebutton) ☆`9,305`
+- General-purpose WebRTC server [meetecho/janus-gateway](https://github.com/meetecho/janus-gateway) ☆`9,218`
+- Low-latency voice chat [mumble-voip/mumble](https://github.com/mumble-voip/mumble) ☆`8,477`
+- Peer-to-peer video calls in the browser [miroslavpejic85/mirotalk](https://github.com/miroslavpejic85/mirotalk) ☆`4,890`
 - WebRTC video router for meetings [jitsi/jitsi-videobridge](https://github.com/jitsi/jitsi-videobridge) ☆`3,116`
 - Video meetings routed by a media server [miroslavpejic85/mirotalksfu](https://github.com/miroslavpejic85/mirotalksfu) ☆`3,182`
-- Videoconference server that is easy to run [jech/galene](https://github.com/jech/galene) ☆`1,469`
+- Videoconference server that is easy to run [jech/galene](https://github.com/jech/galene) ☆`1,470`
 - Video meetings with a shared whiteboard [apache/openmeetings](https://github.com/apache/openmeetings) ☆`694`
 - Video conferencing on LiveKit [mynaparrot/plugNmeet-server](https://github.com/mynaparrot/plugNmeet-server) ☆`588`
 - One-to-one video calls in the browser [miroslavpejic85/mirotalkc2c](https://github.com/miroslavpejic85/mirotalkc2c) ☆`523`
@@ -827,17 +827,17 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="communication--webmail"></a>
 **Webmail**
 
-- Browser mail client for IMAP accounts [roundcube/roundcubemail](https://github.com/roundcube/roundcubemail) ☆`7,339`
+- Browser mail client for IMAP accounts [roundcube/roundcubemail](https://github.com/roundcube/roundcubemail) ☆`7,342`
 - All your email, from all your accounts, in one place [cypht-org/cypht](https://github.com/cypht-org/cypht) ☆`1,847`
 - Webmail client forked from RainLoop [the-djmaze/snappymail](https://github.com/the-djmaze/snappymail) ☆`1,788`
-- Webmail client for Stalwart over JMAP [bulwarkmail/webmail](https://github.com/bulwarkmail/webmail) ☆`1,702`
+- Webmail client for Stalwart over JMAP [bulwarkmail/webmail](https://github.com/bulwarkmail/webmail) ☆`1,720`
 - Webmail with calendar and contacts [kurrier-org/kurrier](https://github.com/kurrier-org/kurrier) ☆`1,083`
 
 <a id="communication--xmpp-servers"></a>
 **XMPP Servers**
 
-- XMPP server for instant messaging [processone/ejabberd](https://github.com/processone/ejabberd) ☆`6,766`
-- Real-time collaboration server over XMPP [igniterealtime/Openfire](https://github.com/igniterealtime/Openfire) ☆`3,074`
+- XMPP server for instant messaging [processone/ejabberd](https://github.com/processone/ejabberd) ☆`6,765`
+- Real-time collaboration server over XMPP [igniterealtime/Openfire](https://github.com/igniterealtime/Openfire) ☆`3,073`
 - XMPP server for instant messaging [esl/MongooseIM](https://github.com/esl/MongooseIM) ☆`1,763`
 - Docker images for the Snikket messaging service [snikket-im/snikket-server](https://github.com/snikket-im/snikket-server) ☆`484`
 - Modular XMPP server written in Java [tigase/tigase-server](https://github.com/tigase/tigase-server) ☆`357`
@@ -849,25 +849,25 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - Suite of business apps for CRM, warehouse, and HR [odoo/odoo](https://github.com/odoo/odoo) ☆`56,520`
 - Invoices, stock, and people in one system [frappe/erpnext](https://github.com/frappe/erpnext) ☆`42,199`
-- ERP on Laravel for accounting, stock, and HR [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) ☆`12,446`
+- ERP on Laravel for accounting, stock, and HR [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) ☆`12,459`
 - Business platform for ERP, CRM, and HR [ever-co/gauzy](https://github.com/ever-co/gauzy) ☆`8,954`
-- ERP and CRM for invoices, orders, and stock [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) ☆`7,978`
+- ERP and CRM for invoices, orders, and stock [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) ☆`7,983`
 - ERP in Java for orders, products, and accounting [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) ☆`1,184`
 - Double-entry accounting and ERP for a small business [ledgersmb/LedgerSMB](https://github.com/ledgersmb/LedgerSMB) ☆`585`
 
 <a id="business--crm"></a>
 **CRM**
 
-- CRM you build and version with your stack [twentyhq/twenty](https://github.com/twentyhq/twenty) ☆`62,311`
-- Personal CRM for people and the things you own [monicahq/monica](https://github.com/monicahq/monica) ☆`26,069`
-- CRM on Laravel for a full customer lifecycle [krayin/laravel-crm](https://github.com/krayin/laravel-crm) ☆`24,356`
-- ERP and CRM for invoices, quotes, and accounting [idurar/idurar-erp-crm](https://github.com/idurar/idurar-erp-crm) ☆`9,000`
-- Enterprise CRM that you host yourself [SuiteCRM/SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) ☆`5,918`
-- CRM for leads, contacts, and sales [espocrm/espocrm](https://github.com/espocrm/espocrm) ☆`3,729`
-- Low-code platform for CRM and workflows [cortezaproject/corteza](https://github.com/cortezaproject/corteza) ☆`2,202`
-- CRM that AI agents can read and update [relaticle/relaticle](https://github.com/relaticle/relaticle) ☆`1,972`
+- CRM you build and version with your stack [twentyhq/twenty](https://github.com/twentyhq/twenty) ☆`62,341`
+- Personal CRM for people and the things you own [monicahq/monica](https://github.com/monicahq/monica) ☆`26,084`
+- CRM on Laravel for a full customer lifecycle [krayin/laravel-crm](https://github.com/krayin/laravel-crm) ☆`24,365`
+- ERP and CRM for invoices, quotes, and accounting [idurar/idurar-erp-crm](https://github.com/idurar/idurar-erp-crm) ☆`9,006`
+- Enterprise CRM that you host yourself [SuiteCRM/SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) ☆`5,922`
+- CRM for leads, contacts, and sales [espocrm/espocrm](https://github.com/espocrm/espocrm) ☆`3,734`
+- Low-code platform for CRM and workflows [cortezaproject/corteza](https://github.com/cortezaproject/corteza) ☆`2,203`
+- CRM that AI agents can read and update [relaticle/relaticle](https://github.com/relaticle/relaticle) ☆`1,974`
 - OroCRM edition without the shop modules [oroinc/crm-application](https://github.com/oroinc/crm-application) ☆`1,014`
-- CRM with tasks, email, and analytics [DjangoCRM/django-crm](https://github.com/DjangoCRM/django-crm) ☆`662`
+- CRM with tasks, email, and analytics [DjangoCRM/django-crm](https://github.com/DjangoCRM/django-crm) ☆`663`
 - Groupware and CRM for an organization [Intermesh/groupoffice](https://github.com/Intermesh/groupoffice) ☆`290`
 - CRM with custom modules and fields [iceburgcrm/iceburgcrm](https://github.com/iceburgcrm/iceburgcrm) ☆`228`
 ## Dashboards
@@ -876,13 +876,13 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="dashboards--homelab"></a>
 **Homelab**
 
-- Dashboard that gathers your feeds in one place [glanceapp/glance](https://github.com/glanceapp/glance) ☆`38,676`
-- Dashboard of apps, configured in YAML [gethomepage/homepage](https://github.com/gethomepage/homepage) ☆`34,089`
-- Homepage dashboard for a homelab [lissy93/dashy](https://github.com/lissy93/dashy) ☆`27,221`
+- Dashboard that gathers your feeds in one place [glanceapp/glance](https://github.com/glanceapp/glance) ☆`38,692`
+- Dashboard of apps, configured in YAML [gethomepage/homepage](https://github.com/gethomepage/homepage) ☆`34,100`
+- Homepage dashboard for a homelab [lissy93/dashy](https://github.com/lissy93/dashy) ☆`27,227`
 - Static homepage for your server [homer-dashboard/homer](https://github.com/homer-dashboard/homer) ☆`11,790`
 - Dashboard and launcher for your web apps [linuxserver/Heimdall](https://github.com/linuxserver/Heimdall) ☆`9,443`
 - Start page for your services [pawelmalak/flame](https://github.com/pawelmalak/flame) ☆`6,701`
-- Dashboard of your apps, arranged by drag and drop [homarr-labs/homarr](https://github.com/homarr-labs/homarr) ☆`5,561`
+- Dashboard of your apps, arranged by drag and drop [homarr-labs/homarr](https://github.com/homarr-labs/homarr) ☆`5,568`
 - Homepage you arrange for your services [hywax/mafl](https://github.com/hywax/mafl) ☆`761`
 - Homepage for services, not tied to Docker [notclickable-jordan/starbase-80](https://github.com/notclickable-jordan/starbase-80) ☆`567`
 - Start page and bookmark dashboard [soulteary/flare](https://github.com/soulteary/flare) ☆`178`
@@ -894,8 +894,8 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="dashboards--link-pages"></a>
 **Link Pages**
 
-- Page of links, like a self-run Linktree [LinkStackOrg/LinkStack](https://github.com/LinkStackOrg/LinkStack) ☆`3,990`
-- Link page with ready-made branded buttons [sethcottle/littlelink](https://github.com/sethcottle/littlelink) ☆`3,165`
+- Page of links, like a self-run Linktree [LinkStackOrg/LinkStack](https://github.com/LinkStackOrg/LinkStack) ☆`3,991`
+- Link page with ready-made branded buttons [sethcottle/littlelink](https://github.com/sethcottle/littlelink) ☆`3,166`
 - Start page that lists links and small custom pages [kodehat/portkey](https://github.com/kodehat/portkey) ☆`187`
 ## Databases
 
@@ -903,18 +903,18 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="databases--spreadsheets"></a>
 **Spreadsheets**
 
-- Team database of tables, views, and an API [teableio/teable](https://github.com/teableio/teable) ☆`22,103`
-- Spreadsheet database for a team [apitable/apitable](https://github.com/apitable/apitable) ☆`15,692`
-- Database you build in the browser, without code [baserow/baserow](https://github.com/baserow/baserow) ☆`6,560`
-- Spreadsheet interface for PostgreSQL data [mathesar-foundation/mathesar](https://github.com/mathesar-foundation/mathesar) ☆`5,204`
+- Team database of tables, views, and an API [teableio/teable](https://github.com/teableio/teable) ☆`22,107`
+- Spreadsheet database for a team [apitable/apitable](https://github.com/apitable/apitable) ☆`15,693`
+- Database you build in the browser, without code [baserow/baserow](https://github.com/baserow/baserow) ☆`6,561`
+- Spreadsheet interface for PostgreSQL data [mathesar-foundation/mathesar](https://github.com/mathesar-foundation/mathesar) ☆`5,205`
 
 <a id="databases--clients"></a>
 **Clients**
 
-- Database management in a single PHP file [vrana/adminer](https://github.com/vrana/adminer) ☆`7,989`
+- Database management in a single PHP file [vrana/adminer](https://github.com/vrana/adminer) ☆`7,991`
 - Database studio in the browser [outerbase/studio](https://github.com/outerbase/studio) ☆`6,019`
-- Web interface for managing SQL databases [dbeaver/cloudbeaver](https://github.com/dbeaver/cloudbeaver) ☆`5,269`
-- Database client for several engines, in the browser [libredb/libredb-studio](https://github.com/libredb/libredb-studio) ☆`1,416`
+- Web interface for managing SQL databases [dbeaver/cloudbeaver](https://github.com/dbeaver/cloudbeaver) ☆`5,271`
+- Database client for several engines, in the browser [libredb/libredb-studio](https://github.com/libredb/libredb-studio) ☆`1,418`
 - Database editor for SQL engines and Redis [cin12211/orca-q](https://github.com/cin12211/orca-q) ☆`241`
 - Panel for running your own databases [databasifylabs/databasify](https://github.com/databasifylabs/databasify) ☆`152`
 
@@ -929,14 +929,14 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="databases--databases"></a>
 **Databases**
 
-- Database for financial transactions [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) ☆`17,624`
+- Database for financial transactions [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) ☆`17,628`
 - Reviews and controls changes to your databases [bytebase/bytebase](https://github.com/bytebase/bytebase) ☆`14,793`
-- Publishes a dataset as a site and an API [simonw/datasette](https://github.com/simonw/datasette) ☆`11,820`
+- Publishes a dataset as a site and an API [simonw/datasette](https://github.com/simonw/datasette) ☆`11,823`
 - Stores and tokenizes personal records [securitybunker/databunker](https://github.com/securitybunker/databunker) ☆`1,501`
 ## Design
 
-- Virtual whiteboard for sketching hand-drawn like diagrams [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) ☆`137,514`
-- Design and prototype tool for product teams [penpot/penpot](https://github.com/penpot/penpot) ☆`63,526`
+- Virtual whiteboard for sketching hand-drawn like diagrams [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) ☆`137,571`
+- Design and prototype tool for product teams [penpot/penpot](https://github.com/penpot/penpot) ☆`63,563`
 - Diagram and whiteboard editor in the browser [jgraph/drawio](https://github.com/jgraph/drawio) ☆`9,909`
 - Shared whiteboard in the browser [lovasoa/whitebophir](https://github.com/lovasoa/whitebophir) ☆`2,703`
 ## Development
@@ -945,20 +945,20 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="development--api"></a>
 **API**
 
-- API client that runs in the browser [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) ☆`81,108`
-- API gateway for LLM providers [QuantumNous/new-api](https://github.com/QuantumNous/new-api) ☆`53,540`
-- API gateway for HTTP, LLM, and MCP traffic [Kong/kong](https://github.com/Kong/kong) ☆`44,494`
-- LLM API gateway and quota manager [songquanpeng/one-api](https://github.com/songquanpeng/one-api) ☆`37,567`
-- GraphQL API in front of your databases [hasura/graphql-engine](https://github.com/hasura/graphql-engine) ☆`32,122`
-- API gateway with dynamic routing and plugins [apache/apisix](https://github.com/apache/apisix) ☆`17,435`
-- Realtime messaging server for application clients [centrifugal/centrifugo](https://github.com/centrifugal/centrifugo) ☆`11,102`
-- API gateway for REST, GraphQL, gRPC, and MCP [TykTechnologies/tyk](https://github.com/TykTechnologies/tyk) ☆`10,912`
+- API client that runs in the browser [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) ☆`81,118`
+- API gateway for LLM providers [QuantumNous/new-api](https://github.com/QuantumNous/new-api) ☆`53,615`
+- API gateway for HTTP, LLM, and MCP traffic [Kong/kong](https://github.com/Kong/kong) ☆`44,500`
+- LLM API gateway and quota manager [songquanpeng/one-api](https://github.com/songquanpeng/one-api) ☆`37,575`
+- GraphQL API in front of your databases [hasura/graphql-engine](https://github.com/hasura/graphql-engine) ☆`32,121`
+- API gateway with dynamic routing and plugins [apache/apisix](https://github.com/apache/apisix) ☆`17,437`
+- Realtime messaging server for application clients [centrifugal/centrifugo](https://github.com/centrifugal/centrifugo) ☆`11,103`
+- API gateway for REST, GraphQL, gRPC, and MCP [TykTechnologies/tyk](https://github.com/TykTechnologies/tyk) ☆`10,911`
 - Framework for assembling an API gateway [luraproject/lura](https://github.com/luraproject/lura) ☆`6,810`
-- Sends webhooks and retries failed deliveries [svix/svix-webhooks](https://github.com/svix/svix-webhooks) ☆`3,536`
+- Sends webhooks and retries failed deliveries [svix/svix-webhooks](https://github.com/svix/svix-webhooks) ☆`3,537`
 - Realtime server for WebSockets and SSE [anycable/anycable](https://github.com/anycable/anycable) ☆`2,396`
-- API gateway with a developer portal [apioo/fusio](https://github.com/apioo/fusio) ☆`2,133`
+- API gateway with a developer portal [apioo/fusio](https://github.com/apioo/fusio) ☆`2,134`
 - API layer in front of your databases [dreamfactorysoftware/dreamfactory](https://github.com/dreamfactorysoftware/dreamfactory) ☆`1,792`
-- Gateway in front of several LLM providers [ENTERPILOT/GoModel](https://github.com/ENTERPILOT/GoModel) ☆`1,472`
+- Gateway in front of several LLM providers [ENTERPILOT/GoModel](https://github.com/ENTERPILOT/GoModel) ☆`1,473`
 - Turns many data sources into one GraphQL API [exogee-technology/graphweaver](https://github.com/exogee-technology/graphweaver) ☆`556`
 - Hosts webhooks, APIs, and scheduled scripts [rapidforge-io/rapidforge](https://github.com/rapidforge-io/rapidforge) ☆`44`
 - API gateway with plugins, configured in YAML [capricont/aastro](https://github.com/capricont/aastro) ☆`27`
@@ -966,29 +966,29 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="development--ci"></a>
 **CI**
 
-- Automation server for build and delivery pipelines [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) ☆`26,850`
-- CI engine for pipelines from your repositories [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker) ☆`8,382`
+- Automation server for build and delivery pipelines [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) ☆`26,854`
+- CI engine for pipelines from your repositories [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker) ☆`8,390`
 - Automation system that runs CI pipelines [concourse/concourse](https://github.com/concourse/concourse) ☆`7,948`
-- CI and deploy in one binary [huangchengsir/pipewright](https://github.com/huangchengsir/pipewright) ☆`183`
+- CI and deploy in one binary [huangchengsir/pipewright](https://github.com/huangchengsir/pipewright) ☆`184`
 
 <a id="development--editors"></a>
 **Editors**
 
-- VS Code in the browser [coder/code-server](https://github.com/coder/code-server) ☆`80,089`
-- Cloud development environments and coding agents [coder/coder](https://github.com/coder/coder) ☆`17,661`
+- VS Code in the browser [coder/code-server](https://github.com/coder/code-server) ☆`80,096`
+- Cloud development environments and coding agents [coder/coder](https://github.com/coder/coder) ☆`17,670`
 - Environment for notebooks, terminals, and files [jupyterlab/jupyterlab](https://github.com/jupyterlab/jupyterlab) ☆`15,455`
 - Multi-user server for Jupyter notebooks [jupyterhub/jupyterhub](https://github.com/jupyterhub/jupyterhub) ☆`8,370`
 - Cloud development environments on Kubernetes [eclipse-che/che](https://github.com/eclipse-che/che) ☆`7,173`
 - Interactive Elixir notebooks in the browser [livebook-dev/livebook](https://github.com/livebook-dev/livebook) ☆`6,017`
-- IDE for the R language, with editor and console [rstudio/rstudio](https://github.com/rstudio/rstudio) ☆`5,114`
+- IDE for the R language, with editor and console [rstudio/rstudio](https://github.com/rstudio/rstudio) ☆`5,115`
 - Code playground in the browser, with no server [live-codes/livecodes](https://github.com/live-codes/livecodes) ☆`1,541`
-- Browser IDE, a maintained fork of Codiad [Atheos/Atheos](https://github.com/Atheos/Atheos) ☆`679`
+- Browser IDE, a maintained fork of Codiad [Atheos/Atheos](https://github.com/Atheos/Atheos) ☆`680`
 
 <a id="development--feature-flags"></a>
 **Feature Flags**
 
-- Feature flags that control a rollout [Unleash/unleash](https://github.com/Unleash/unleash) ☆`14,388`
-- Feature flags and remote configuration [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) ☆`10,601`
+- Feature flags that control a rollout [Unleash/unleash](https://github.com/Unleash/unleash) ☆`14,396`
+- Feature flags and remote configuration [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) ☆`10,597`
 - Feature flags stored in your Git repository [flipt-io/flipt](https://github.com/flipt-io/flipt) ☆`4,963`
 - Feature flags in your code, through a relay proxy [thomaspoignant/go-feature-flag](https://github.com/thomaspoignant/go-feature-flag) ☆`2,168`
 - Rolls a feature out and rolls it back [featbit/featbit](https://github.com/featbit/featbit) ☆`2,010`
@@ -997,35 +997,35 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="development--localization"></a>
 **Localization**
 
-- Localization platform you host and control [WeblateOrg/weblate](https://github.com/WeblateOrg/weblate) ☆`6,209`
+- Localization platform you host and control [WeblateOrg/weblate](https://github.com/WeblateOrg/weblate) ☆`6,211`
 - Translation manager with in-context editing [tolgee/tolgee-platform](https://github.com/tolgee/tolgee-platform) ☆`4,173`
 - Translation manager for app strings [ever-co/traduora](https://github.com/ever-co/traduora) ☆`2,140`
 - Git-based translation management system [generaltranslation/inlang](https://github.com/generaltranslation/inlang) ☆`2,017`
-- Translation manager that stores strings in version control [mozilla/pontoon](https://github.com/mozilla/pontoon) ☆`1,682`
-- Translation history and a UI for translators [mirego/accent](https://github.com/mirego/accent) ☆`1,496`
+- Translation manager that stores strings in version control [mozilla/pontoon](https://github.com/mozilla/pontoon) ☆`1,684`
+- Translation history and a UI for translators [mirego/accent](https://github.com/mirego/accent) ☆`1,497`
 - Translation management tool and content management system [Lessify/localess](https://github.com/Lessify/localess) ☆`75`
 
 <a id="development--low-code"></a>
 **Low Code**
 
-- Low-code platform for enterprise apps [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) ☆`48,796`
-- Builds internal tools and admin panels [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) ☆`41,386`
-- Builds admin panels and internal tools [appsmithorg/appsmith](https://github.com/appsmithorg/appsmith) ☆`41,378`
-- Builds apps, agents, and automations [Budibase/budibase](https://github.com/Budibase/budibase) ☆`28,471`
+- Low-code platform for enterprise apps [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) ☆`48,804`
+- Builds internal tools and admin panels [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) ☆`41,390`
+- Builds admin panels and internal tools [appsmithorg/appsmith](https://github.com/appsmithorg/appsmith) ☆`41,384`
+- Builds apps, agents, and automations [Budibase/budibase](https://github.com/Budibase/budibase) ☆`28,474`
 - Builds apps from a YAML config file [lowdefy/lowdefy](https://github.com/lowdefy/lowdefy) ☆`3,027`
 - Web pages, forms, and charts written in SQL [sqlpage/SQLPage](https://github.com/sqlpage/SQLPage) ☆`2,592`
-- No-code builder for database applications [saltcorn/saltcorn](https://github.com/saltcorn/saltcorn) ☆`2,100`
+- No-code builder for database applications [saltcorn/saltcorn](https://github.com/saltcorn/saltcorn) ☆`2,101`
 - Low-code applications you host yourself [r3-team/r3](https://github.com/r3-team/r3) ☆`590`
 - Low-code framework for database applications [limbas/limbas](https://github.com/limbas/limbas) ☆`59`
 
 <a id="development--git"></a>
 **Git**
 
-- Git hosting on your own server [go-gitea/gitea](https://github.com/go-gitea/gitea) ☆`59,653`
+- Git hosting on your own server [go-gitea/gitea](https://github.com/go-gitea/gitea) ☆`59,666`
 - Git service you run from one binary [gogs/gogs](https://github.com/gogs/gogs) ☆`48,051`
-- Git hosting, CI, and development environments [harness/harness](https://github.com/harness/harness) ☆`39,096`
-- Git hosting with issues and CI [gitlabhq/gitlabhq](https://github.com/gitlabhq/gitlabhq) ☆`24,539`
-- Code review, CI, and an issue board [theonedev/onedev](https://github.com/theonedev/onedev) ☆`15,411`
+- Git hosting, CI, and development environments [harness/harness](https://github.com/harness/harness) ☆`39,110`
+- Git hosting with issues and CI [gitlabhq/gitlabhq](https://github.com/gitlabhq/gitlabhq) ☆`24,541`
+- Code review, CI, and an issue board [theonedev/onedev](https://github.com/theonedev/onedev) ☆`15,412`
 - Git platform on Scala, compatible with the GitHub API [gitbucket/gitbucket](https://github.com/gitbucket/gitbucket) ☆`9,434`
 - Inbox for GitHub notifications, with archives [octobox/octobox](https://github.com/octobox/octobox) ☆`4,496`
 - Code and document review [reviewboard/reviewboard](https://github.com/reviewboard/reviewboard) ☆`1,739`
@@ -1037,38 +1037,38 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="development--trackers"></a>
 **Trackers**
 
-- Issue tracker for a software team [makeplane/plane](https://github.com/makeplane/plane) ☆`64,297`
-- Framework for chat, projects, CRM, and HR [hcengineering/platform](https://github.com/hcengineering/platform) ☆`28,348`
-- Project management for teams and organizations [opf/openproject](https://github.com/opf/openproject) ☆`18,358`
-- Goals focused project management system for non-project managers [Leantime/leantime](https://github.com/Leantime/leantime) ☆`12,232`
-- Distributed, offline-first bug tracker integrated in git [git-bug/git-bug](https://github.com/git-bug/git-bug) ☆`10,916`
-- Project board with list, calendar, and Gantt views [usekaneo/kaneo](https://github.com/usekaneo/kaneo) ☆`10,076`
-- Web application for project management [redmine/redmine](https://github.com/redmine/redmine) ☆`6,114`
-- Project board where people and agents share tasks [Paca-AI/paca](https://github.com/Paca-AI/paca) ☆`2,201`
+- Issue tracker for a software team [makeplane/plane](https://github.com/makeplane/plane) ☆`64,338`
+- Framework for chat, projects, CRM, and HR [hcengineering/platform](https://github.com/hcengineering/platform) ☆`28,351`
+- Project management for teams and organizations [opf/openproject](https://github.com/opf/openproject) ☆`18,385`
+- Goals focused project management system for non-project managers [Leantime/leantime](https://github.com/Leantime/leantime) ☆`12,235`
+- Distributed, offline-first bug tracker integrated in git [git-bug/git-bug](https://github.com/git-bug/git-bug) ☆`10,918`
+- Project board with list, calendar, and Gantt views [usekaneo/kaneo](https://github.com/usekaneo/kaneo) ☆`10,093`
+- Web application for project management [redmine/redmine](https://github.com/redmine/redmine) ☆`6,115`
+- Project board where people and agents share tasks [Paca-AI/paca](https://github.com/Paca-AI/paca) ☆`2,204`
 - Tracks software bugs and their details [mantisbt/mantisbt](https://github.com/mantisbt/mantisbt) ☆`1,818`
-- Project management from planning through quality [easysoft/zentaopms](https://github.com/easysoft/zentaopms) ☆`1,740`
+- Project management from planning through quality [easysoft/zentaopms](https://github.com/easysoft/zentaopms) ☆`1,739`
 - Web bug tracker used by many projects [bugzilla/bugzilla](https://github.com/bugzilla/bugzilla) ☆`871`
 - Shared canvas for notes, files, and tasks [3xpyth0n/ideon](https://github.com/3xpyth0n/ideon) ☆`712`
 - Tracks issues for projects, written in PHP [nirix/traq](https://github.com/nirix/traq) ☆`207`
 - Team brainstorming board with anonymous voting [b310-digital/mindwendel](https://github.com/b310-digital/mindwendel) ☆`144`
-- Visual feedback on a site for the team [siteping/siteping](https://github.com/siteping/siteping) ☆`101`
+- Visual feedback on a site for the team [siteping/siteping](https://github.com/siteping/siteping) ☆`102`
 - Captures screenshots and annotated bug reports [aranticlabs/bugpin](https://github.com/aranticlabs/bugpin) ☆`55`
 
 <a id="development--testing"></a>
 **Testing**
 
-- Sandboxed execution of submitted code [judge0/judge0](https://github.com/judge0/judge0) ☆`4,539`
+- Sandboxed execution of submitted code [judge0/judge0](https://github.com/judge0/judge0) ☆`4,540`
 - Catches performance regressions before they merge [bencherdev/bencher](https://github.com/bencherdev/bencher) ☆`944`
 - Records webhooks at a generated URL and sets the reply [tarampampam/webhook-tester](https://github.com/tarampampam/webhook-tester) ☆`560`
 ## DNS
 
-- DNS sinkhole that blocks ads for the whole network [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) ☆`62,789`
-- DNS server that blocks ads and trackers network-wide [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) ☆`39,338`
-- DNS server you extend by chaining plugins [coredns/coredns](https://github.com/coredns/coredns) ☆`14,516`
-- DNS server that picks the fastest result [pymumu/smartdns](https://github.com/pymumu/smartdns) ☆`11,527`
-- Authoritative and recursive DNS server [TechnitiumSoftware/DnsServer](https://github.com/TechnitiumSoftware/DnsServer) ☆`10,616`
-- DNS proxy and ad blocker for the local network [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ☆`7,328`
-- DNS resolver with ad blocking and local names [razvandimescu/numa](https://github.com/razvandimescu/numa) ☆`2,054`
+- DNS sinkhole that blocks ads for the whole network [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) ☆`62,799`
+- DNS server that blocks ads and trackers network-wide [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) ☆`39,352`
+- DNS server you extend by chaining plugins [coredns/coredns](https://github.com/coredns/coredns) ☆`14,522`
+- DNS server that picks the fastest result [pymumu/smartdns](https://github.com/pymumu/smartdns) ☆`11,529`
+- Authoritative and recursive DNS server [TechnitiumSoftware/DnsServer](https://github.com/TechnitiumSoftware/DnsServer) ☆`10,622`
+- DNS proxy and ad blocker for the local network [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ☆`7,331`
+- DNS resolver with ad blocking and local names [razvandimescu/numa](https://github.com/razvandimescu/numa) ☆`2,058`
 - Blocks ads on this machine with a hosts list [tanrax/maza-ad-blocking](https://github.com/tanrax/maza-ad-blocking) ☆`1,873`
 - Tracker for the domain names you own [lissy93/domain-locker](https://github.com/lissy93/domain-locker) ☆`1,577`
 - Watches WHOIS records for your domains [nwesterhausen/domain-monitor](https://github.com/nwesterhausen/domain-monitor) ☆`164`
@@ -1079,10 +1079,10 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="documents--digital-libraries"></a>
 **Digital Libraries**
 
-- Catalog and portal for open data [ckan/ckan](https://github.com/ckan/ckan) ☆`5,175`
-- Turnkey repository for institutional digital works [DSpace/DSpace](https://github.com/DSpace/DSpace) ☆`1,121`
+- Catalog and portal for open data [ckan/ckan](https://github.com/ckan/ckan) ☆`5,174`
+- Turnkey repository for institutional digital works [DSpace/DSpace](https://github.com/DSpace/DSpace) ☆`1,122`
 - Publishes digital collections for museums and archives [omeka/Omeka](https://github.com/omeka/Omeka) ☆`565`
-- Publishes exhibits that share one pool of items [omeka/omeka-s](https://github.com/omeka/omeka-s) ☆`539`
+- Publishes exhibits that share one pool of items [omeka/omeka-s](https://github.com/omeka/omeka-s) ☆`540`
 - Manages archives, manuscripts, and digital objects [archivesspace/archivesspace](https://github.com/archivesspace/archivesspace) ☆`453`
 - Catalogs museum and archive collections and their media [collectiveaccess/providence](https://github.com/collectiveaccess/providence) ☆`391`
 - Stores and serves digital content [fcrepo/fcrepo](https://github.com/fcrepo/fcrepo) ☆`255`
@@ -1094,16 +1094,16 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="documents--e-books"></a>
 **E-books**
 
-- Manages, converts, and catalogs ebooks [kovidgoyal/calibre](https://github.com/kovidgoyal/calibre) ☆`26,734`
-- Browser for ebooks in a Calibre library [janeczku/calibre-web](https://github.com/janeczku/calibre-web) ☆`18,694`
-- Automates imports and conversion on Calibre-Web [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) ☆`6,774`
-- Reads, annotates, and shares an ebook library [booklore-app/booklore](https://github.com/booklore-app/booklore) ☆`1,425`
-- Serves, searches, and manages ZIM files [kiwix/kiwix-tools](https://github.com/kiwix/kiwix-tools) ☆`1,033`
-- Tracks books you have read and want to read [bayang/jelu](https://github.com/bayang/jelu) ☆`764`
-- Tracks the books in a personal library [Mozzo1000/booklogr](https://github.com/Mozzo1000/booklogr) ☆`644`
+- Manages, converts, and catalogs ebooks [kovidgoyal/calibre](https://github.com/kovidgoyal/calibre) ☆`26,761`
+- Browser for ebooks in a Calibre library [janeczku/calibre-web](https://github.com/janeczku/calibre-web) ☆`18,697`
+- Automates imports and conversion on Calibre-Web [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) ☆`6,778`
+- Reads, annotates, and shares an ebook library [booklore-app/booklore](https://github.com/booklore-app/booklore) ☆`1,426`
+- Serves, searches, and manages ZIM files [kiwix/kiwix-tools](https://github.com/kiwix/kiwix-tools) ☆`1,034`
+- Tracks books you have read and want to read [bayang/jelu](https://github.com/bayang/jelu) ☆`765`
+- Tracks the books in a personal library [Mozzo1000/booklogr](https://github.com/Mozzo1000/booklogr) ☆`643`
 - Finds missing Readarr books on Library Genesis [TheWicklowWolf/BookBounty](https://github.com/TheWicklowWolf/BookBounty) ☆`296`
-- Ebook library server with built-in reader, KOReader sync, OPDS feed [bndct-devops/tome](https://github.com/bndct-devops/tome) ☆`145`
-- OPDS catalog from a folder of books [dubyte/dir2opds](https://github.com/dubyte/dir2opds) ☆`135`
+- Ebook library server with built-in reader, KOReader sync, OPDS feed [bndct-devops/tome](https://github.com/bndct-devops/tome) ☆`148`
+- OPDS catalog from a folder of books [dubyte/dir2opds](https://github.com/dubyte/dir2opds) ☆`136`
 - Ebook library with KOReader sync [Sudashiii/Sake](https://github.com/Sudashiii/Sake) ☆`118`
 - Reading progress server for KOReader [vanadium23/kompanion](https://github.com/vanadium23/kompanion) ☆`131`
 - Converts ebooks and comics dropped into a folder [jarynclouatre/bindery](https://github.com/jarynclouatre/bindery) ☆`68`
@@ -1111,10 +1111,10 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="documents--comics"></a>
 **Comics**
 
-- Server for comics, manga, and books [Kareadita/Kavita](https://github.com/Kareadita/Kavita) ☆`12,307`
-- Server for comics, manga, and magazines [gotson/komga](https://github.com/gotson/komga) ☆`6,932`
-- Library for ebooks, comics, and audiobooks [grimmory-tools/grimmory](https://github.com/grimmory-tools/grimmory) ☆`5,021`
-- Server for comics, manga, and books [stumpapp/stump](https://github.com/stumpapp/stump) ☆`2,827`
+- Server for comics, manga, and books [Kareadita/Kavita](https://github.com/Kareadita/Kavita) ☆`12,315`
+- Server for comics, manga, and magazines [gotson/komga](https://github.com/gotson/komga) ☆`6,938`
+- Library for ebooks, comics, and audiobooks [grimmory-tools/grimmory](https://github.com/grimmory-tools/grimmory) ☆`5,031`
+- Server for comics, manga, and books [stumpapp/stump](https://github.com/stumpapp/stump) ☆`2,828`
 - Comic library in the style of the arr apps [Casvt/Kapowarr](https://github.com/Casvt/Kapowarr) ☆`1,135`
 - Serves manga, comics, and light novels [Atsumeru-xyz/Atsumeru](https://github.com/Atsumeru-xyz/Atsumeru) ☆`200`
 - Serves manga and downloads new chapters [AngeloSha/uchiyomi](https://github.com/AngeloSha/uchiyomi) ☆`135`
@@ -1132,27 +1132,27 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="documents--archive"></a>
 **Archive**
 
-- Turns scans into a searchable document archive [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) ☆`49,358`
+- Turns scans into a searchable document archive [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) ☆`49,393`
 - Archives documents with tags and full-text search [papra-hq/papra](https://github.com/papra-hq/papra) ☆`5,851`
 - Document manager with full-text search [sismics/docs](https://github.com/sismics/docs) ☆`2,576`
-- Organizes documents and extracts their text [eikek/docspell](https://github.com/eikek/docspell) ☆`2,366`
+- Organizes documents and extracts their text [eikek/docspell](https://github.com/eikek/docspell) ☆`2,365`
 - Manages document drafts, approval, and publication [hashicorp-forge/hermes](https://github.com/hashicorp-forge/hermes) ☆`1,912`
 - Guided interviews that produce documents [jhpyle/docassemble](https://github.com/jhpyle/docassemble) ☆`1,027`
 - Organizes scanned documents with OCR and full-text search [papermerge/papermerge-core](https://github.com/papermerge/papermerge-core) ☆`560`
 - Organizes private PDFs in folders, with full-text search [jonashellmann/everydocs-core](https://github.com/jonashellmann/everydocs-core) ☆`448`
-- Manages a PDF library, with OCR [mkucej/i-librarian-free](https://github.com/mkucej/i-librarian-free) ☆`358`
+- Manages a PDF library, with OCR [mkucej/i-librarian-free](https://github.com/mkucej/i-librarian-free) ☆`359`
 - Sorts small-business documents with tags and workspaces [simpledms/simpledms](https://github.com/simpledms/simpledms) ☆`171`
 - Stores document scans from the mobile app [gman-au/bottle-rocket-server](https://github.com/gman-au/bottle-rocket-server) ☆`16`
 
 <a id="documents--pdf"></a>
 **PDF**
 
-- Edits, signs, redacts, and converts PDFs [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) ☆`98,979`
-- Collects signatures on PDF documents [docusealco/docuseal](https://github.com/docusealco/docuseal) ☆`19,348`
-- Edits and merges PDFs in the browser, with no server [alam00000/bentopdf](https://github.com/alam00000/bentopdf) ☆`16,718`
-- Signs PDF documents [documenso/documenso](https://github.com/documenso/documenso) ☆`16,117`
-- Converts web pages and office files to PDF, then merges and signs [gotenberg/gotenberg](https://github.com/gotenberg/gotenberg) ☆`13,799`
-- Signs PDFs, with templates and a completion certificate [OpenSignLabs/OpenSign](https://github.com/OpenSignLabs/OpenSign) ☆`7,442`
+- Edits, signs, redacts, and converts PDFs [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) ☆`99,053`
+- Collects signatures on PDF documents [docusealco/docuseal](https://github.com/docusealco/docuseal) ☆`19,354`
+- Edits and merges PDFs in the browser, with no server [alam00000/bentopdf](https://github.com/alam00000/bentopdf) ☆`16,728`
+- Signs PDF documents [documenso/documenso](https://github.com/documenso/documenso) ☆`16,126`
+- Converts web pages and office files to PDF, then merges and signs [gotenberg/gotenberg](https://github.com/gotenberg/gotenberg) ☆`13,803`
+- Signs PDFs, with templates and a completion certificate [OpenSignLabs/OpenSign](https://github.com/OpenSignLabs/OpenSign) ☆`7,445`
 - Signs PDFs with other people, and merges or compresses them [24eme/signaturepdf](https://github.com/24eme/signaturepdf) ☆`841`
 ## Feed Readers
 
@@ -1160,13 +1160,13 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="feed-readers--readers"></a>
 **Readers**
 
-- RSS aggregator that scrapes sites with no feed [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) ☆`16,794`
-- Minimalist and opinionated feed reader [miniflux/v2](https://github.com/miniflux/v2) ☆`10,040`
+- RSS aggregator that scrapes sites with no feed [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) ☆`16,798`
+- Minimalist and opinionated feed reader [miniflux/v2](https://github.com/miniflux/v2) ☆`10,043`
 - News reader that learns what you like and shares stories [samuelclay/NewsBlur](https://github.com/samuelclay/NewsBlur) ☆`7,721`
 - RSS reader with no sharing and no recommendations [stringer-rss/stringer](https://github.com/stringer-rss/stringer) ☆`4,127`
 - Web feed aggregator in one binary, with no dependencies [nkanaev/yarr](https://github.com/nkanaev/yarr) ☆`4,130`
-- Personal RSS reader in the style of Google Reader [Athou/commafeed](https://github.com/Athou/commafeed) ☆`3,660`
-- RSS reader with search, a Fever API, and no AI [0x2E/fusion](https://github.com/0x2E/fusion) ☆`2,474`
+- Personal RSS reader in the style of Google Reader [Athou/commafeed](https://github.com/Athou/commafeed) ☆`3,659`
+- RSS reader with search, a Fever API, and no AI [0x2E/fusion](https://github.com/0x2E/fusion) ☆`2,472`
 - Web reader for RSS and Atom feeds [tt-rss/tt-rss](https://github.com/tt-rss/tt-rss) ☆`907`
 - Groups reports of one event and explains the ranking [pietheinstrengholt/rssmonster](https://github.com/pietheinstrengholt/rssmonster) ☆`580`
 - Python library that retrieves, stores, and manages feeds [lemon24/reader](https://github.com/lemon24/reader) ☆`562`
@@ -1176,13 +1176,13 @@ Free software you run on your own server instead of a hosted service. This aweso
 - PHP feed reader in one file, with no database [tontof/kriss_feed](https://github.com/tontof/kriss_feed) ☆`293`
 - Minimal RSS and Atom reader [LeedRSS/Leed](https://github.com/LeedRSS/Leed) ☆`237`
 - Turns RSS and Atom feeds into an email digest [slurdge/goeland](https://github.com/slurdge/goeland) ☆`211`
-- RSS reader in one binary [kue02/Krss](https://github.com/kue02/Krss) ☆`164`
+- RSS reader in one binary [kue02/Krss](https://github.com/kue02/Krss) ☆`165`
 
 <a id="feed-readers--generators"></a>
 **Generators**
 
-- Aggregates many sources and serves them as RSS [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) ☆`47,691`
-- The RSS feed for websites missing it [RSS-Bridge/rss-bridge](https://github.com/RSS-Bridge/rss-bridge) ☆`9,408`
+- Aggregates many sources and serves them as RSS [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) ☆`47,701`
+- The RSS feed for websites missing it [RSS-Bridge/rss-bridge](https://github.com/RSS-Bridge/rss-bridge) ☆`9,411`
 - Generates RSS of popular posts from Reddit, Lemmy, and Hacker News [johnwarne/upvote-rss](https://github.com/johnwarne/upvote-rss) ☆`532`
 - Filters, merges, and rewrites feeds, or builds one from HTML [shouya/rss-funnel](https://github.com/shouya/rss-funnel) ☆`161`
 ## Files
@@ -1191,14 +1191,14 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="files--file-managers"></a>
 **File Managers**
 
-- File server with resumable uploads and WebDAV [9001/copyparty](https://github.com/9001/copyparty) ☆`47,647`
-- Web file manager for many storage backends [mickael-kerjean/filestash](https://github.com/mickael-kerjean/filestash) ☆`14,979`
-- Web file manager with multiple sources, sharing, and preview [gtsteffaniak/filebrowser](https://github.com/gtsteffaniak/filebrowser) ☆`9,629`
-- Serves files and directories over HTTP [svenstaro/miniserve](https://github.com/svenstaro/miniserve) ☆`8,244`
+- File server with resumable uploads and WebDAV [9001/copyparty](https://github.com/9001/copyparty) ☆`47,656`
+- Web file manager for many storage backends [mickael-kerjean/filestash](https://github.com/mickael-kerjean/filestash) ☆`14,980`
+- Web file manager with multiple sources, sharing, and preview [gtsteffaniak/filebrowser](https://github.com/gtsteffaniak/filebrowser) ☆`9,643`
+- Serves files and directories over HTTP [svenstaro/miniserve](https://github.com/svenstaro/miniserve) ☆`8,245`
 - Single-file PHP file manager [prasathmani/tinyfilemanager](https://github.com/prasathmani/tinyfilemanager) ☆`6,036`
-- File manager that organizes by tags [tagspaces/tagspaces](https://github.com/tagspaces/tagspaces) ☆`5,431`
-- Web file manager for many users, with roles and home folders [filegator/filegator](https://github.com/filegator/filegator) ☆`3,102`
-- Browses and shares the files in a web folder [DirectoryLister/DirectoryLister](https://github.com/DirectoryLister/DirectoryLister) ☆`2,550`
+- File manager that organizes by tags [tagspaces/tagspaces](https://github.com/tagspaces/tagspaces) ☆`5,430`
+- Web file manager for many users, with roles and home folders [filegator/filegator](https://github.com/filegator/filegator) ☆`3,101`
+- Browses and shares the files in a web folder [DirectoryLister/DirectoryLister](https://github.com/DirectoryLister/DirectoryLister) ☆`2,551`
 - File storage, sync, and sharing [Sync-in/server](https://github.com/Sync-in/server) ☆`2,036`
 - Web file manager with WebDAV and sharing [error311/FileRise](https://github.com/error311/FileRise) ☆`1,032`
 - Browses remote files and streams them to a player [zer0tonin/Mikochi](https://github.com/zer0tonin/Mikochi) ☆`386`
@@ -1208,41 +1208,41 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="files--hosting"></a>
 **Hosting**
 
-- Keeps files, apps, and games in the browser [HeyPuter/puter](https://github.com/HeyPuter/puter) ☆`44,387`
-- Stores and syncs files, contacts, and calendars [nextcloud/server](https://github.com/nextcloud/server) ☆`37,870`
-- Manages and shares files on local disks and clouds [cloudreve/cloudreve](https://github.com/cloudreve/cloudreve) ☆`29,088`
-- File sync and sharing, with custom file properties [haiwen/seafile](https://github.com/haiwen/seafile) ☆`15,546`
-- SFTP, FTP, and WebDAV server [drakkan/sftpgo](https://github.com/drakkan/sftpgo) ☆`12,947`
-- File storage and sync, with WebDAV, CalDAV, and CardDAV [owncloud/core](https://github.com/owncloud/core) ☆`8,857`
-- Platform for file management, sharing and collaboration [opencloud-eu/opencloud](https://github.com/opencloud-eu/opencloud) ☆`6,532`
+- Keeps files, apps, and games in the browser [HeyPuter/puter](https://github.com/HeyPuter/puter) ☆`44,392`
+- Stores and syncs files, contacts, and calendars [nextcloud/server](https://github.com/nextcloud/server) ☆`37,879`
+- Manages and shares files on local disks and clouds [cloudreve/cloudreve](https://github.com/cloudreve/cloudreve) ☆`29,090`
+- File sync and sharing, with custom file properties [haiwen/seafile](https://github.com/haiwen/seafile) ☆`15,545`
+- SFTP, FTP, and WebDAV server [drakkan/sftpgo](https://github.com/drakkan/sftpgo) ☆`12,953`
+- File storage and sync, with WebDAV, CalDAV, and CardDAV [owncloud/core](https://github.com/owncloud/core) ☆`8,856`
+- Platform for file management, sharing and collaboration [opencloud-eu/opencloud](https://github.com/opencloud-eu/opencloud) ☆`6,539`
 - Shares files for an organization [pydio/cells](https://github.com/pydio/cells) ☆`2,258`
 - Stores files and contacts, and runs a calendar [bewcloud/bewcloud](https://github.com/bewcloud/bewcloud) ☆`1,265`
 
 <a id="files--object-storage"></a>
 **Object Storage**
 
-- Distributed object storage with an S3 API [rustfs/rustfs](https://github.com/rustfs/rustfs) ☆`37,283`
-- Distributed storage with an S3 API and a file system [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) ☆`36,593`
-- Container registry with scanning and access control [goharbor/harbor](https://github.com/goharbor/harbor) ☆`30,207`
-- Distributed storage for objects, blocks, and files [ceph/ceph](https://github.com/ceph/ceph) ☆`17,333`
-- Distributed storage for many small files [happyfish100/fastdfs](https://github.com/happyfish100/fastdfs) ☆`9,261`
+- Distributed object storage with an S3 API [rustfs/rustfs](https://github.com/rustfs/rustfs) ☆`37,324`
+- Distributed storage with an S3 API and a file system [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) ☆`36,621`
+- Container registry with scanning and access control [goharbor/harbor](https://github.com/goharbor/harbor) ☆`30,210`
+- Distributed storage for objects, blocks, and files [ceph/ceph](https://github.com/ceph/ceph) ☆`17,335`
+- Distributed storage for many small files [happyfish100/fastdfs](https://github.com/happyfish100/fastdfs) ☆`9,264`
 - Distributed storage with object, block, and file access [gluster/glusterfs](https://github.com/gluster/glusterfs) ☆`5,276`
-- S3-compatible object storage [deuxfleurs-org/garage](https://github.com/deuxfleurs-org/garage) ☆`5,024`
-- OCI container registry [project-zot/zot](https://github.com/project-zot/zot) ☆`3,217`
-- Object storage with an S3 API [scality/cloudserver](https://github.com/scality/cloudserver) ☆`1,958`
+- S3-compatible object storage [deuxfleurs-org/garage](https://github.com/deuxfleurs-org/garage) ☆`5,033`
+- OCI container registry [project-zot/zot](https://github.com/project-zot/zot) ☆`3,220`
+- Object storage with an S3 API [scality/cloudserver](https://github.com/scality/cloudserver) ☆`1,959`
 - Storage orchestration layer presenting many S3/blob providers [afreidah/s3-orchestrator](https://github.com/afreidah/s3-orchestrator) ☆`90`
 
 <a id="files--peer-to-peer"></a>
 **Peer-to-Peer**
 
-- BitTorrent client in Qt [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) ☆`42,727`
-- Shares files with nearby devices in the browser [SnapDrop/snapdrop](https://github.com/SnapDrop/snapdrop) ☆`19,706`
-- BitTorrent client with a web UI and a daemon [transmission/transmission](https://github.com/transmission/transmission) ☆`15,558`
-- Sends files directly between devices, with no cloud copy [tonyantony300/dashbeam](https://github.com/tonyantony300/dashbeam) ☆`10,507`
-- Web UI for qBittorrent [autobrr/qui](https://github.com/autobrr/qui) ☆`4,914`
-- Client-server application for the Soulseek file sharing network [slskd/slskd](https://github.com/slskd/slskd) ☆`4,446`
-- BitTorrent tracker, both client and server [webtorrent/bittorrent-tracker](https://github.com/webtorrent/bittorrent-tracker) ☆`1,938`
-- Streams a torrent in the browser [webtor-io/self-hosted](https://github.com/webtor-io/self-hosted) ☆`744`
+- BitTorrent client in Qt [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) ☆`42,768`
+- Shares files with nearby devices in the browser [SnapDrop/snapdrop](https://github.com/SnapDrop/snapdrop) ☆`19,704`
+- BitTorrent client with a web UI and a daemon [transmission/transmission](https://github.com/transmission/transmission) ☆`15,565`
+- Sends files directly between devices, with no cloud copy [tonyantony300/dashbeam](https://github.com/tonyantony300/dashbeam) ☆`10,510`
+- Web UI for qBittorrent [autobrr/qui](https://github.com/autobrr/qui) ☆`4,916`
+- Client-server application for the Soulseek file sharing network [slskd/slskd](https://github.com/slskd/slskd) ☆`4,445`
+- BitTorrent tracker, both client and server [webtorrent/bittorrent-tracker](https://github.com/webtorrent/bittorrent-tracker) ☆`1,937`
+- Streams a torrent in the browser [webtor-io/self-hosted](https://github.com/webtor-io/self-hosted) ☆`745`
 - Browser-to-browser file transfer over WebRTC [hariharjeevan/cheezypizza](https://github.com/hariharjeevan/cheezypizza) ☆`201`
 - Peer-to-peer file drop over WebRTC [BioHazard786/warpdrop](https://github.com/BioHazard786/warpdrop) ☆`157`
 - Sends files and text between browsers, with no relay [david-bai00/PrivyDrop](https://github.com/david-bai00/PrivyDrop) ☆`150`
@@ -1250,7 +1250,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="files--sync"></a>
 **Sync**
 
-- Syncs files continuously between two or more computers [syncthing/syncthing](https://github.com/syncthing/syncthing) ☆`91,748`
+- Syncs files continuously between two or more computers [syncthing/syncthing](https://github.com/syncthing/syncthing) ☆`91,781`
 - Syncs two copies of a folder after each one changes [bcpierce00/unison](https://github.com/bcpierce00/unison) ☆`5,634`
 - Encrypted peer-to-peer filesystem with a private social network [Peergos/Peergos](https://github.com/Peergos/Peergos) ☆`2,567`
 
@@ -1260,21 +1260,21 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Shares files from the command line [dutchcoders/transfer.sh](https://github.com/dutchcoders/transfer.sh) ☆`15,912`
 - Shares files, hosts a website, and chats over Tor [onionshare/onionshare](https://github.com/onionshare/onionshare) ☆`7,272`
 - Uploads images and files, and shortens URLs [diced/zipline](https://github.com/diced/zipline) ☆`3,553`
-- File sharing with expiry and encryption [Forceu/Gokapi](https://github.com/Forceu/Gokapi) ☆`3,066`
-- Uploads files and shares them by link, with folders and tags [chibisafe/chibisafe](https://github.com/chibisafe/chibisafe) ☆`2,825`
+- File sharing with expiry and encryption [Forceu/Gokapi](https://github.com/Forceu/Gokapi) ☆`3,069`
+- Uploads files and shares them by link, with folders and tags [chibisafe/chibisafe](https://github.com/chibisafe/chibisafe) ☆`2,826`
 - Gives each client a private page of files you uploaded [projectsend/projectsend](https://github.com/projectsend/projectsend) ☆`2,085`
 - Shares files with no account, and the link can expire [psi-4ward/psitransfer](https://github.com/psi-4ward/psitransfer) ☆`1,993`
-- Accepts a temporary upload and returns a link [root-gg/plik](https://github.com/root-gg/plik) ☆`1,863`
-- Image hosting and sharing platform with private links [andrii-kryvoviaz/slink](https://github.com/andrii-kryvoviaz/slink) ☆`1,642`
+- Accepts a temporary upload and returns a link [root-gg/plik](https://github.com/root-gg/plik) ☆`1,864`
+- Image hosting and sharing platform with private links [andrii-kryvoviaz/slink](https://github.com/andrii-kryvoviaz/slink) ☆`1,641`
 - Shares a file by link, or lets others upload to you [eikek/sharry](https://github.com/eikek/sharry) ☆`1,364`
-- Temporary file host, with no account required [nokonoko/Uguu](https://github.com/nokonoko/Uguu) ☆`1,273`
+- Temporary file host, with no account required [nokonoko/Uguu](https://github.com/nokonoko/Uguu) ☆`1,272`
 - Uploads files for ShareX and shares them by a short link [sergix44/xbackbone](https://github.com/sergix44/xbackbone) ☆`1,172`
 - Shares files by link, and the upload skips the server [safebucket/safebucket](https://github.com/safebucket/safebucket) ☆`1,026`
 - Image host with resizing [HaschekSolutions/pictshare](https://github.com/HaschekSolutions/pictshare) ☆`955`
-- Shares files between different devices [ihexxa/quickshare](https://github.com/ihexxa/quickshare) ☆`644`
+- Shares files between different devices [ihexxa/quickshare](https://github.com/ihexxa/quickshare) ☆`645`
 - File sharing with expiring links [smp46/pingvin-share-x](https://github.com/smp46/pingvin-share-x) ☆`627`
 - Shares files on the local network [Tanq16/local-content-share](https://github.com/Tanq16/local-content-share) ☆`499`
-- Accepts a one-time upload of a file or a text [keven1024/015](https://github.com/keven1024/015) ☆`438`
+- Accepts a one-time upload of a file or a text [keven1024/015](https://github.com/keven1024/015) ☆`437`
 - Sends a file bundle with a preview link and a download link [axeloz/filesharing](https://github.com/axeloz/filesharing) ☆`295`
 - Hosts screenshots, pastes, and short links [FlintSH/Flare](https://github.com/FlintSH/Flare) ☆`140`
 - Shares files, links, and pastes, and the link can expire [TuroYT/snowshare](https://github.com/TuroYT/snowshare) ☆`115`
@@ -1287,14 +1287,14 @@ Free software you run on your own server instead of a hosted service. This aweso
 **Server Panels**
 
 - Panel for running game servers [pterodactyl/panel](https://github.com/pterodactyl/panel) ☆`9,671`
-- Panel for Minecraft and other game servers [MCSManager/MCSManager](https://github.com/MCSManager/MCSManager) ☆`5,033`
+- Panel for Minecraft and other game servers [MCSManager/MCSManager](https://github.com/MCSManager/MCSManager) ☆`5,035`
 - Installs and runs game servers from the shell [GameServerManagers/LinuxGSM](https://github.com/GameServerManagers/LinuxGSM) ☆`4,944`
 - Game server panel in the Pterodactyl ecosystem, on Docker [pelican/panel](https://github.com/pelican/panel) ☆`2,493`
 - Manages many game servers and hands each user their own [pufferpanel/pufferpanel](https://github.com/pufferpanel/pufferpanel) ☆`1,775`
 - Game server management panel built in Rust [calagopus/panel](https://github.com/calagopus/panel) ☆`972`
 - Pterodactyl panel rebuilt for a smaller, faster interface [pyrohost/pyrodactyl](https://github.com/pyrohost/pyrodactyl) ☆`879`
 - Cross-platform Minecraft server manager [macarooni-man/auto-mcs](https://github.com/macarooni-man/auto-mcs) ☆`515`
-- Control panel for Minecraft servers [anefzaoui/minecraft-server-manager](https://github.com/anefzaoui/minecraft-server-manager) ☆`159`
+- Control panel for Minecraft servers [anefzaoui/minecraft-server-manager](https://github.com/anefzaoui/minecraft-server-manager) ☆`161`
 - Control panel for a Zomboid server [fpsacha/zomboid-control-panel](https://github.com/fpsacha/zomboid-control-panel) ☆`152`
 - Deploys and manages game servers from one binary [gameap/gameap](https://github.com/gameap/gameap) ☆`143`
 
@@ -1330,9 +1330,9 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Ace of Spades 0.75 server, based on PySnip [piqueserver/piqueserver](https://github.com/piqueserver/piqueserver) ☆`238`
 ## Genealogy
 
-- Genealogy program for hobby and professional use [gramps-project/gramps](https://github.com/gramps-project/gramps) ☆`3,229`
+- Genealogy program for hobby and professional use [gramps-project/gramps](https://github.com/gramps-project/gramps) ☆`3,233`
 - Records a family tree in the browser, and imports GEDCOM [fisharebest/webtrees](https://github.com/fisharebest/webtrees) ☆`848`
-- Draws a family tree and stores a record for each person [qiaoshouqing/familytree](https://github.com/qiaoshouqing/familytree) ☆`565`
+- Draws a family tree and stores a record for each person [qiaoshouqing/familytree](https://github.com/qiaoshouqing/familytree) ☆`564`
 - Genealogy you run locally or on the web, with GEDCOM [geneweb/geneweb](https://github.com/geneweb/geneweb) ☆`413`
 - Records family members and their relationships [MGeurts/genealogy](https://github.com/MGeurts/genealogy) ☆`379`
 - REST API that reads and edits a Gramps family tree [gramps-project/gramps-web-api](https://github.com/gramps-project/gramps-web-api) ☆`239`
@@ -1344,7 +1344,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Groupware for citizens to organize on the Web [agorakit/agorakit](https://github.com/agorakit/agorakit) ☆`457`
 - Groupware for calendars, mail, and files [EGroupware/egroupware](https://github.com/EGroupware/egroupware) ☆`304`
 - Files, pages, and threads for a team [tracim/tracim](https://github.com/tracim/tracim) ☆`274`
-- Team suite for mail, docs, chat, and files [smgdkngt/dobase](https://github.com/smgdkngt/dobase) ☆`182`
+- Team suite for mail, docs, chat, and files [smgdkngt/dobase](https://github.com/smgdkngt/dobase) ☆`183`
 - Mail, files, docs, and calendar you host [eigen-is/eigen](https://github.com/eigen-is/eigen) ☆`109`
 - Groupware for a company, plus add-ons for the team [tine-groupware/tine](https://github.com/tine-groupware/tine) ☆`24`
 ## Health
@@ -1361,7 +1361,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 **Wellness**
 
 - Tracks workouts, diet, and body weight [wger-project/wger](https://github.com/wger-project/wger) ☆`7,413`
-- Buddy to help caregivers track sleep, feedings, diaper changes [babybuddy/babybuddy](https://github.com/babybuddy/babybuddy) ☆`2,970`
+- Buddy to help caregivers track sleep, feedings, diaper changes [babybuddy/babybuddy](https://github.com/babybuddy/babybuddy) ☆`2,971`
 - Dashboard for sports and fitness files [dreeveapp/dreeve](https://github.com/dreeveapp/dreeve) ☆`2,249`
 - Workout log with maps and statistics [jovandeginste/workout-tracker](https://github.com/jovandeginste/workout-tracker) ☆`1,256`
 - Log of runs, rides, and other outdoor activities [SamR1/FitTrackee](https://github.com/SamR1/FitTrackee) ☆`1,182`
@@ -1378,7 +1378,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Device management and data collection for IoT [thingsboard/thingsboard](https://github.com/thingsboard/thingsboard) ☆`22,796`
 - MQTT broker for IoT devices [emqx/emqx](https://github.com/emqx/emqx) ☆`17,016`
 - Uses Zigbee devices without the vendor bridge, over MQTT [Koenkk/zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) ☆`15,929`
-- Firmware builder for ESP devices [esphome/esphome](https://github.com/esphome/esphome) ☆`12,291`
+- Firmware builder for ESP devices [esphome/esphome](https://github.com/esphome/esphome) ☆`12,295`
 - Home automation for sensors and switches [domoticz/domoticz](https://github.com/domoticz/domoticz) ☆`3,858`
 - Smart home assistant that runs on your own machine [GladysAssistant/Gladys](https://github.com/GladysAssistant/Gladys) ☆`3,299`
 - Gateway for home devices and rules [WebThingsIO/gateway](https://github.com/WebThingsIO/gateway) ☆`2,642`
@@ -1387,7 +1387,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Z-Wave control panel and MQTT gateway [zwave-js/zwave-js-ui](https://github.com/zwave-js/zwave-js-ui) ☆`1,270`
 - Framework of bundles that the openHAB distribution runs [openhab/openhab-core](https://github.com/openhab/openhab-core) ☆`1,172`
 - Hosts Node-RED for a team, with remote deployment [FlowFuse/flowfuse](https://github.com/FlowFuse/flowfuse) ☆`402`
-- NUT server for a UPS on ESP32 [maverick1982/esp32-nut](https://github.com/maverick1982/esp32-nut) ☆`200`
+- NUT server for a UPS on ESP32 [maverick1982/esp32-nut](https://github.com/maverick1982/esp32-nut) ☆`201`
 - Photovoltaic dashboard for monitoring solar production [solectrus/solectrus](https://github.com/solectrus/solectrus) ☆`167`
 ## Human Resources
 
@@ -1396,7 +1396,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 **Staff**
 
 - Manages employees, leave, onboarding, and payroll [frappe/hrms](https://github.com/frappe/hrms) ☆`9,277`
-- Onboards a new hire in Slack or in the dashboard [chiefonboarding/ChiefOnboarding](https://github.com/chiefonboarding/ChiefOnboarding) ☆`945`
+- Onboards a new hire in Slack or in the dashboard [chiefonboarding/ChiefOnboarding](https://github.com/chiefonboarding/ChiefOnboarding) ☆`944`
 - HR system you host and connect to your own agents [minthcm/minthcm](https://github.com/minthcm/minthcm) ☆`441`
 - Employee onboarding and policy checks [lantingzhang1119/cohort-harbor](https://github.com/lantingzhang1119/cohort-harbor) ☆`176`
 
@@ -1412,10 +1412,10 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Single sign-on and multi-factor portal for web apps [authelia/authelia](https://github.com/authelia/authelia) ☆`29,943`
 - Signs users in with SAML, OAuth, LDAP, and RADIUS [goauthentik/authentik](https://github.com/goauthentik/authentik) ☆`26,686`
 - Signs users in with passkeys, OIDC, SAML, and SCIM [zitadel/zitadel](https://github.com/zitadel/zitadel) ☆`15,829`
-- Proxy that adds OAuth login [oauth2-proxy/oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy) ☆`15,470`
-- Identity service for SSO and users [casdoor/casdoor](https://github.com/casdoor/casdoor) ☆`15,101`
-- Login and user management service [logto-io/logto](https://github.com/logto-io/logto) ☆`15,058`
-- Single sign-on over CAS, SAML, OAuth, and OpenID [apereo/cas](https://github.com/apereo/cas) ☆`11,419`
+- Proxy that adds OAuth login [oauth2-proxy/oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy) ☆`15,480`
+- Identity service for SSO and users [casdoor/casdoor](https://github.com/casdoor/casdoor) ☆`15,109`
+- Login and user management service [logto-io/logto](https://github.com/logto-io/logto) ☆`15,061`
+- Single sign-on over CAS, SAML, OAuth, and OpenID [apereo/cas](https://github.com/apereo/cas) ☆`11,420`
 - LDAP login server with a web page for users [lldap/lldap](https://github.com/lldap/lldap) ☆`6,724`
 - Stores users and signs them in for your other apps [kanidm/kanidm](https://github.com/kanidm/kanidm) ☆`5,678`
 - Monorepo for Mozilla Accounts (formerly Firefox Accounts) [mozilla/fxa](https://github.com/mozilla/fxa) ☆`698`
@@ -1429,14 +1429,14 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Home inventory and organization [sysadminsmedia/homebox](https://github.com/sysadminsmedia/homebox) ☆`8,132`
 - Tracks warranties and their expiry dates [sassanix/Warracker](https://github.com/sassanix/Warracker) ☆`1,592`
 - Tracks assets, their parts, warranties, and upkeep [DumbWareio/DumbAssets](https://github.com/DumbWareio/DumbAssets) ☆`1,249`
-- Catalogs what a household owns, and where it sits [lmmendes/attic](https://github.com/lmmendes/attic) ☆`188`
-- Pantry tracker with expiry dates [dadaloop82/EverShelf](https://github.com/dadaloop82/EverShelf) ☆`161`
+- Catalogs what a household owns, and where it sits [lmmendes/attic](https://github.com/lmmendes/attic) ☆`187`
+- Pantry tracker with expiry dates [dadaloop82/EverShelf](https://github.com/dadaloop82/EverShelf) ☆`162`
 
 <a id="inventory--parts"></a>
 **Parts**
 
 - Tracks parts and stock, with a web UI and an API [inventree/InvenTree](https://github.com/inventree/InvenTree) ☆`8,205`
-- Warehouse management for stock and orders [GreaterWMS/GreaterWMS](https://github.com/GreaterWMS/GreaterWMS) ☆`4,489`
+- Warehouse management for stock and orders [GreaterWMS/GreaterWMS](https://github.com/GreaterWMS/GreaterWMS) ☆`4,493`
 - Tracks 3D-printer filament spools and how much is left [Donkie/Spoolman](https://github.com/Donkie/Spoolman) ☆`3,183`
 - Inventory for electronic parts [Part-DB/Part-DB-server](https://github.com/Part-DB/Part-DB-server) ☆`1,885`
 - Warehouse inventory [Inventoros/Inventoros](https://github.com/Inventoros/Inventoros) ☆`126`
@@ -1445,11 +1445,11 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="inventory--collections"></a>
 **Collections**
 
-- Catalog for collections of any kind [benjaminjonard/koillection](https://github.com/benjaminjonard/koillection) ☆`1,366`
+- Catalog for collections of any kind [benjaminjonard/koillection](https://github.com/benjaminjonard/koillection) ☆`1,368`
 - Catalogs records, books, films, games, and other things [Kyonew/DVinyl](https://github.com/Kyonew/DVinyl) ☆`325`
 ## Knowledge
 
-- Workspace for notes, wikis, and projects [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) ☆`80,459`
+- Workspace for notes, wikis, and projects [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) ☆`80,515`
 - Knowledge workspace for notes and documents [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) ☆`47,715`
 - Hierarchical notes for a large personal knowledge base [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) ☆`39,507`
 - Stores and organizes documentation [BookStackApp/BookStack](https://github.com/BookStackApp/BookStack) ☆`19,182`
@@ -1458,7 +1458,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Writes and organizes markdown notes on your server [gamosoft/NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) ☆`2,903`
 - Searches documents and structured data, and the people in them [alephdata/aleph](https://github.com/alephdata/aleph) ☆`2,532`
 - Local-first workspace for documents, tables, and files [ontola/atomic-server](https://github.com/ontola/atomic-server) ☆`1,652`
-- Lab notebook for experiments, plus a database of lab objects [elabftw/elabftw](https://github.com/elabftw/elabftw) ☆`1,516`
+- Lab notebook for experiments, plus a database of lab objects [elabftw/elabftw](https://github.com/elabftw/elabftw) ☆`1,517`
 - Hosts documentation projects, each in several versions [docat-org/docat](https://github.com/docat-org/docat) ☆`917`
 - Catalogs tables, dashboards, and pipelines, and their owners [marmotdata/marmot](https://github.com/marmotdata/marmot) ☆`652`
 - Shared mind maps for a team [b310-digital/teammapper](https://github.com/b310-digital/teammapper) ☆`536`
@@ -1470,7 +1470,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Tools for learning Japanese through immersion [svdC1/mirumoji](https://github.com/svdC1/mirumoji) ☆`47`
 ## Learning
 
-- Learning site for teachers, administrators, and students [moodle/moodle](https://github.com/moodle/moodle) ☆`7,718`
+- Learning site for teachers, administrators, and students [moodle/moodle](https://github.com/moodle/moodle) ☆`7,720`
 - Learning management system from Instructure [instructure/canvas-lms](https://github.com/instructure/canvas-lms) ☆`6,949`
 - Learning platform for courses and classes [chamilo/chamilo-lms](https://github.com/chamilo/chamilo-lms) ☆`1,061`
 - Runs a programming contest with ICPC and IOI scoring [DOMjudge/domjudge](https://github.com/DOMjudge/domjudge) ☆`931`
@@ -1488,7 +1488,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="manufacturing--3d-printing"></a>
 **3D Printing**
 
-- 3D-printer firmware that plans motion on a host computer [Klipper3d/klipper](https://github.com/Klipper3d/klipper) ☆`12,190`
+- 3D-printer firmware that plans motion on a host computer [Klipper3d/klipper](https://github.com/Klipper3d/klipper) ☆`12,193`
 - Web interface for controlling a consumer 3D printer [OctoPrint/OctoPrint](https://github.com/OctoPrint/OctoPrint) ☆`9,263`
 - Lightweight web interface for a Klipper printer [mainsail-crew/mainsail](https://github.com/mainsail-crew/mainsail) ☆`2,262`
 - Manages a collection of 3D models for printing [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) ☆`2,290`
@@ -1531,7 +1531,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Stores location data published by the OwnTracks apps [owntracks/recorder](https://github.com/owntracks/recorder) ☆`1,234`
 - Personal flight tracker and viewer [pbogre/jetlog](https://github.com/pbogre/jetlog) ☆`356`
 - Organizes a family trip and the files that go with it [rohitkumbhar/surmai](https://github.com/rohitkumbhar/surmai) ☆`293`
-- Tracks flight, hotel, and rental prices [affromero/flight-finder](https://github.com/affromero/flight-finder) ☆`198`
+- Tracks flight, hotel, and rental prices [affromero/flight-finder](https://github.com/affromero/flight-finder) ☆`199`
 ## Media
 
 
@@ -1542,7 +1542,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Streams a music library, with playlists, radio, and podcasts [koel/koel](https://github.com/koel/koel) ☆`17,379`
 - Music library manager and MusicBrainz tagger [beetbox/beets](https://github.com/beetbox/beets) ☆`16,087`
 - Self-hosted audiobook and podcast server [advplyr/audiobookshelf](https://github.com/advplyr/audiobookshelf) ☆`15,346`
-- Desktop and web player for Navidrome, Jellyfin, and Subsonic [jeffvli/feishin](https://github.com/jeffvli/feishin) ☆`10,674`
+- Desktop and web player for Navidrome, Jellyfin, and Subsonic [jeffvli/feishin](https://github.com/jeffvli/feishin) ☆`10,680`
 - Extensible music server written in Python [mopidy/mopidy](https://github.com/mopidy/mopidy) ☆`8,619`
 - Synchronous multiroom audio player [snapcast/snapcast](https://github.com/snapcast/snapcast) ☆`8,151`
 - Terminal music player and streaming server [clangen/musikcube](https://github.com/clangen/musikcube) ☆`4,873`
@@ -1585,14 +1585,14 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - Grabs new TV episodes from Usenet and BitTorrent [Sonarr/Sonarr](https://github.com/Sonarr/Sonarr) ☆`18,056`
 - Proxies tracker searches for Sonarr, Radarr, and others [Jackett/Jackett](https://github.com/Jackett/Jackett) ☆`16,513`
-- Scrapes video metadata and manages the local library [peach-mitao/peach](https://github.com/peach-mitao/peach) ☆`16,013`
+- Scrapes video metadata and manages the local library [peach-mitao/peach](https://github.com/peach-mitao/peach) ☆`16,062`
 - Grabs movies from Usenet and BitTorrent [Radarr/Radarr](https://github.com/Radarr/Radarr) ☆`15,010`
 - Media requests for Jellyfin, Plex, and Emby [seerr-team/seerr](https://github.com/seerr-team/seerr) ☆`13,542`
 - Indexer manager for the arr apps [Prowlarr/Prowlarr](https://github.com/Prowlarr/Prowlarr) ☆`7,779`
 - Monitors a Plex server and what people watch [Tautulli/Tautulli](https://github.com/Tautulli/Tautulli) ☆`6,658`
 - Grabs music from Usenet and BitTorrent [Lidarr/Lidarr](https://github.com/Lidarr/Lidarr) ☆`5,893`
 - Downloads subtitles for Sonarr and Radarr [morpheus65535/bazarr](https://github.com/morpheus65535/bazarr) ☆`4,500`
-- BitTorrent indexer and DHT crawler [bitmagnet-io/bitmagnet](https://github.com/bitmagnet-io/bitmagnet) ☆`4,507`
+- BitTorrent indexer and DHT crawler [bitmagnet-io/bitmagnet](https://github.com/bitmagnet-io/bitmagnet) ☆`4,510`
 - Lets people request movies, shows, and music [Ombi-app/Ombi](https://github.com/Ombi-app/Ombi) ☆`4,111`
 - Downloads, checks, and unpacks Usenet files [sabnzbd/sabnzbd](https://github.com/sabnzbd/sabnzbd) ☆`3,231`
 - Finds TV episodes and files them with metadata [pymedusa/Medusa](https://github.com/pymedusa/Medusa) ☆`2,006`
@@ -1606,12 +1606,12 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="media--downloaders"></a>
 **Downloaders**
 
-- Command-line downloader for audio and video from many sites [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) ☆`215,669`
+- Command-line downloader for audio and video from many sites [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) ☆`215,943`
 - Downloads a public file from a pasted link [imputnet/cobalt](https://github.com/imputnet/cobalt) ☆`47,993`
-- API for Douyin and TikTok downloads [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) ☆`21,932`
+- API for Douyin and TikTok downloads [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) ☆`21,948`
 - Video downloader for YouTube and other sites (web UI for yt-dlp) [alexta69/metube](https://github.com/alexta69/metube) ☆`15,495`
 - Downloads YouTube channels and playlists on a schedule [kieraneglin/pinchflat](https://github.com/kieraneglin/pinchflat) ☆`5,500`
-- Manages downloads from file hosts, with a web UI [pyload/pyload](https://github.com/pyload/pyload) ☆`3,922`
+- Manages downloads from file hosts, with a web UI [pyload/pyload](https://github.com/pyload/pyload) ☆`3,924`
 - Syncs YouTube channels and playlists to a locally hosted media server [meeb/tubesync](https://github.com/meeb/tubesync) ☆`2,824`
 - Downloads and organizes YouTube videos [DialmasterOrg/Youtarr](https://github.com/DialmasterOrg/Youtarr) ☆`1,892`
 - Downloads videos into a Plex or Jellyfin library [EgalitarianMonkey/hometube](https://github.com/EgalitarianMonkey/hometube) ☆`1,580`
@@ -1629,19 +1629,19 @@ Free software you run on your own server instead of a hosted service. This aweso
 **Watchlists**
 
 - Tracks movies, shows, anime, manga, and games [FuzzyGrim/Yamtrack](https://github.com/FuzzyGrim/Yamtrack) ☆`3,946`
-- Tracks books, shows, games, and workouts [IgnisDa/ryot](https://github.com/IgnisDa/ryot) ☆`3,700`
+- Tracks books, shows, games, and workouts [IgnisDa/ryot](https://github.com/IgnisDa/ryot) ☆`3,703`
 - Watched list for all your content (movies, tv series, anime, games) [sbondCo/Watcharr](https://github.com/sbondCo/Watcharr) ☆`1,632`
 - Watchlist for movies and series [bonukai/MediaTracker](https://github.com/bonukai/MediaTracker) ☆`939`
 - Log of movies you watched, with ratings [leepeuker/movary](https://github.com/leepeuker/movary) ☆`803`
-- Tracks movies and series you watch [ellite/scrob](https://github.com/ellite/scrob) ☆`645`
+- Tracks movies and series you watch [ellite/scrob](https://github.com/ellite/scrob) ☆`646`
 - Alerts when artists you follow release music [emlopezr/trackwatch](https://github.com/emlopezr/trackwatch) ☆`27`
 - Rates movies and shows, and ranks your top lists [golmenero/ratelog](https://github.com/golmenero/ratelog) ☆`21`
 
 <a id="media--multimedia"></a>
 **Multimedia**
 
-- Streams your media library to players and apps [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) ☆`60,536`
-- Media player and library for local files [xbmc/xbmc](https://github.com/xbmc/xbmc) ☆`21,625`
+- Streams your media library to players and apps [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) ☆`60,574`
+- Media player and library for local files [xbmc/xbmc](https://github.com/xbmc/xbmc) ☆`21,629`
 - Live media server for RTSP, RTMP, and WebRTC [bluenviron/mediamtx](https://github.com/bluenviron/mediamtx) ☆`20,945`
 - Organizer for your porn, written in Go [stashapp/stash](https://github.com/stashapp/stash) ☆`13,584`
 - Media server for your own videos [streamaserver/streama](https://github.com/streamaserver/streama) ☆`9,825`
@@ -1677,7 +1677,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Gallery and site for photos, video, and audio [zenphoto/zenphoto](https://github.com/zenphoto/zenphoto) ☆`319`
 - Guests share photos and videos of an event [Memtly/Memtly.Community](https://github.com/Memtly/Memtly.Community) ☆`312`
 - Simple private image server [gbbirkisson/spis](https://github.com/gbbirkisson/spis) ☆`216`
-- Tag-based gallery for your images, video, and manga [monbooru/monbooru](https://github.com/monbooru/monbooru) ☆`185`
+- Tag-based gallery for your images, video, and manga [monbooru/monbooru](https://github.com/monbooru/monbooru) ☆`186`
 - Static photo galleries [dougdonohoe/ddphotos](https://github.com/dougdonohoe/ddphotos) ☆`186`
 - Slideshow of photos from this week in past years [RouHim/this-week-in-past](https://github.com/RouHim/this-week-in-past) ☆`104`
 
@@ -1690,14 +1690,14 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Live video stream and chat for one broadcaster [owncast/owncast](https://github.com/owncast/owncast) ☆`11,760`
 - Live video streaming server in golang [gwuhaolin/livego](https://github.com/gwuhaolin/livego) ☆`10,178`
 - Indexes a saved YouTube collection for search [tubearchivist/tubearchivist](https://github.com/tubearchivist/tubearchivist) ☆`8,665`
-- Skips sponsors and ads on YouTube TV apps [dmunozv04/iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) ☆`7,434`
+- Skips sponsors and ads on YouTube TV apps [dmunozv04/iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) ☆`7,441`
 - Video and media library for a website [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) ☆`5,213`
 - Streams a camera or a live video out to other sites [datarhei/restreamer](https://github.com/datarhei/restreamer) ☆`5,264`
 - Live streaming server with low latency [OvenMediaLabs/OvenMediaEngine](https://github.com/OvenMediaLabs/OvenMediaEngine) ☆`3,319`
-- Video platform for a private library [biolend83/tubehaus](https://github.com/biolend83/tubehaus) ☆`3,141`
+- Video platform for a private library [biolend83/tubehaus](https://github.com/biolend83/tubehaus) ☆`3,178`
 - Archives Twitch streams, with chat [Zibbp/ganymede](https://github.com/Zibbp/ganymede) ☆`1,032`
 - Plays videos from torrents in the browser [hauxir/rapidbay](https://github.com/hauxir/rapidbay) ☆`912`
-- Coordinates HandBrake workers from a web page [TheNickOfTime/handbrake-web](https://github.com/TheNickOfTime/handbrake-web) ☆`810`
+- Coordinates HandBrake workers from a web page [TheNickOfTime/handbrake-web](https://github.com/TheNickOfTime/handbrake-web) ☆`811`
 - Plays a video for a group, with chat [RblSb/SyncTube](https://github.com/RblSb/SyncTube) ☆`402`
 - Video sharing site you run, in the style of YouTube [MacWarrior/clipbucket-v5](https://github.com/MacWarrior/clipbucket-v5) ☆`182`
 - Streams torrents into Plex and Jellyfin [MrRobotoGit/tiramisu](https://github.com/MrRobotoGit/tiramisu) ☆`168`
@@ -1710,16 +1710,16 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - Live metrics, logs, and traces from your machines [netdata/netdata](https://github.com/netdata/netdata) ☆`81,927`
 - Dashboards and alerts for metrics you already store [grafana/grafana](https://github.com/grafana/grafana) ☆`78,567`
-- Collects metrics on a schedule and alerts on rules [prometheus/prometheus](https://github.com/prometheus/prometheus) ☆`68,381`
+- Collects metrics on a schedule and alerts on rules [prometheus/prometheus](https://github.com/prometheus/prometheus) ☆`68,391`
 - Metrics, traces, and logs on OpenTelemetry [SigNoz/signoz](https://github.com/SigNoz/signoz) ☆`32,854`
 - Aggregates logs and indexes labels for each stream [grafana/loki](https://github.com/grafana/loki) ☆`29,605`
 - Server monitoring with history and alerts [henrygd/beszel](https://github.com/henrygd/beszel) ☆`28,165`
-- Traces requests across services and shows the topology [apache/skywalking](https://github.com/apache/skywalking) ☆`25,046`
-- Records distributed traces across services [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) ☆`23,521`
+- Traces requests across services and shows the topology [apache/skywalking](https://github.com/apache/skywalking) ☆`25,047`
+- Records distributed traces across services [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) ☆`23,524`
 - Logs, metrics, and traces [openobserve/openobserve](https://github.com/openobserve/openobserve) ☆`23,444`
 - Collects resource usage of running containers [google/cadvisor](https://github.com/google/cadvisor) ☆`19,597`
 - Collects metrics and writes them to a database [influxdata/telegraf](https://github.com/influxdata/telegraf) ☆`17,957`
-- Time-series database and monitoring [VictoriaMetrics/VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) ☆`18,359`
+- Time-series database and monitoring [VictoriaMetrics/VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) ☆`18,365`
 - Shows live Docker logs without storing them [amir20/dozzle](https://github.com/amir20/dozzle) ☆`15,162`
 - Error tracker that speaks the Sentry protocol [rustrak/rustrak](https://github.com/rustrak/rustrak) ☆`2,201`
 - Measures the four DORA metrics for a software team [middlewarehq/middleware](https://github.com/middlewarehq/middleware) ☆`1,633`
@@ -1728,21 +1728,21 @@ Free software you run on your own server instead of a hosted service. This aweso
 **Monitoring**
 
 - Checks uptime of sites and services, with a status page [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) ☆`95,620`
-- Health checks with a status page [TwiN/gatus](https://github.com/TwiN/gatus) ☆`13,139`
-- Alerts when a cron job misses its ping [healthchecks/healthchecks](https://github.com/healthchecks/healthchecks) ☆`10,621`
-- Status page and uptime monitoring [openstatusHQ/openstatus](https://github.com/openstatusHQ/openstatus) ☆`9,312`
-- Monitoring for hosts, services, and alerts [apache/hertzbeat](https://github.com/apache/hertzbeat) ☆`7,500`
+- Health checks with a status page [TwiN/gatus](https://github.com/TwiN/gatus) ☆`13,148`
+- Alerts when a cron job misses its ping [healthchecks/healthchecks](https://github.com/healthchecks/healthchecks) ☆`10,626`
+- Status page and uptime monitoring [openstatusHQ/openstatus](https://github.com/openstatusHQ/openstatus) ☆`9,318`
+- Monitoring for hosts, services, and alerts [apache/hertzbeat](https://github.com/apache/hertzbeat) ☆`7,502`
 - Monitors servers, networks, and applications [zabbix/zabbix](https://github.com/zabbix/zabbix) ☆`6,691`
 - Discovers network devices over SNMP and graphs them [librenms/librenms](https://github.com/librenms/librenms) ☆`5,069`
-- Dashboard for host and service metrics [tianshiyeben/wgcloud](https://github.com/tianshiyeben/wgcloud) ☆`5,204`
+- Dashboard for host and service metrics [tianshiyeben/wgcloud](https://github.com/tianshiyeben/wgcloud) ☆`5,203`
 - Monitors servers, containers, and cloud apps [Checkmk/checkmk](https://github.com/Checkmk/checkmk) ☆`2,679`
 - Monitors hosts and services and alerts on outages [Icinga/icinga2](https://github.com/Icinga/icinga2) ☆`2,256`
 - Monitors hosts and network services [NagiosEnterprises/nagioscore](https://github.com/NagiosEnterprises/nagioscore) ☆`2,075`
 - Graphs network data stored in RRDtool [Cacti/cacti](https://github.com/Cacti/cacti) ☆`1,902`
-- Summarizes what changed on your server [Higangssh/homebutler](https://github.com/Higangssh/homebutler) ☆`426`
+- Summarizes what changed on your server [Higangssh/homebutler](https://github.com/Higangssh/homebutler) ☆`430`
 - Host, container, and uptime monitoring [karlo-ks/Infradeck](https://github.com/karlo-ks/Infradeck) ☆`205`
 - One status page for many services [caglaryalcin/OmniSight](https://github.com/caglaryalcin/OmniSight) ☆`131`
-- Uptime checks and a status page [XingLingQAQ/UptimePolaris](https://github.com/XingLingQAQ/UptimePolaris) ☆`121`
+- Uptime checks and a status page [XingLingQAQ/UptimePolaris](https://github.com/XingLingQAQ/UptimePolaris) ☆`124`
 ## Money
 
 
@@ -1752,12 +1752,12 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Tracks personal finances locally, and can sync devices [actualbudget/actual](https://github.com/actualbudget/actual) ☆`30,889`
 - Tracks income, spending, and budgets [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) ☆`25,508`
 - Tracks cash flow, net worth, and spending [we-promise/sure](https://github.com/we-promise/sure) ☆`19,541`
-- Portfolio tracker for investments [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) ☆`9,989`
+- Portfolio tracker for investments [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) ☆`9,998`
 - Tracks stocks, ETFs, and other holdings [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) ☆`9,868`
 - Tracks the subscriptions you pay [ellite/Wallos](https://github.com/ellite/Wallos) ☆`8,992`
 - Personal finance log [mayswind/ezbookkeeping](https://github.com/mayswind/ezbookkeeping) ☆`6,277`
-- Personal finance tracker [securo-finance/securo](https://github.com/securo-finance/securo) ☆`4,910`
-- Personal finance tracker with reports [ananthakumaran/paisa](https://github.com/ananthakumaran/paisa) ☆`3,250`
+- Personal finance tracker [securo-finance/securo](https://github.com/securo-finance/securo) ☆`4,918`
+- Personal finance tracker with reports [ananthakumaran/paisa](https://github.com/ananthakumaran/paisa) ☆`3,251`
 - Web interface for Beancount double-entry books [beancount/fava](https://github.com/beancount/fava) ☆`2,643`
 - Tracks shared spending and who owes whom [spiral-project/ihatemoney](https://github.com/spiral-project/ihatemoney) ☆`1,399`
 - Budgeting by the bucket method [TheAxelander/OpenBudgeteer](https://github.com/TheAxelander/OpenBudgeteer) ☆`981`
@@ -1778,9 +1778,9 @@ Free software you run on your own server instead of a hosted service. This aweso
 **Billing**
 
 - Routes each payment to one of many processors [juspay/hyperswitch](https://github.com/juspay/hyperswitch) ☆`46,910`
-- Invoices, time tracking, and files [midday-ai/midday](https://github.com/midday-ai/midday) ☆`15,156`
+- Invoices, time tracking, and files [midday-ai/midday](https://github.com/midday-ai/midday) ☆`15,157`
 - Usage-based billing and metering [getlago/lago](https://github.com/getlago/lago) ☆`10,997`
-- Tracks invoices and taxes [vas3k/TaxHacker](https://github.com/vas3k/TaxHacker) ☆`6,950`
+- Tracks invoices and taxes [vas3k/TaxHacker](https://github.com/vas3k/TaxHacker) ☆`6,953`
 - Bills subscriptions and collects the payments [killbill/killbill](https://github.com/killbill/killbill) ☆`5,894`
 - Accounting and inventory for a small business [bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital) ☆`4,329`
 - Invoices, quotes, clients, and payments [InvoicePlane/InvoicePlane](https://github.com/InvoicePlane/InvoicePlane) ☆`3,322`
@@ -1788,7 +1788,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Billing for a hosting business [FOSSBilling/FOSSBilling](https://github.com/FOSSBilling/FOSSBilling) ☆`1,779`
 - Quotes, invoices, and recurring billing [SolidInvoice/SolidInvoice](https://github.com/SolidInvoice/SolidInvoice) ☆`1,004`
 - Stores vouchers and coupons [l4rm4nd/VoucherVault](https://github.com/l4rm4nd/VoucherVault) ☆`518`
-- Hosting billing and a client portal [Panelica/pnlcs](https://github.com/Panelica/pnlcs) ☆`161`
+- Hosting billing and a client portal [Panelica/pnlcs](https://github.com/Panelica/pnlcs) ☆`162`
 - Invoices and expenses for freelancers [pigontech/inkvoice](https://github.com/pigontech/inkvoice) ☆`158`
 
 <a id="money--crypto"></a>
@@ -1815,9 +1815,9 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="network--discovery"></a>
 **Discovery**
 
-- Scans the LAN and lists devices [aceberg/WatchYourLAN](https://github.com/aceberg/WatchYourLAN) ☆`7,682`
+- Scans the LAN and lists devices [aceberg/WatchYourLAN](https://github.com/aceberg/WatchYourLAN) ☆`7,683`
 - Discovers network devices and alerts on changes [netalertx/NetAlertX](https://github.com/netalertx/NetAlertX) ☆`7,527`
-- Shows which servers your LAN talks to [291-Group/LAN-Sheriff](https://github.com/291-Group/LAN-Sheriff) ☆`174`
+- Shows which servers your LAN talks to [291-Group/LAN-Sheriff](https://github.com/291-Group/LAN-Sheriff) ☆`175`
 - Map of devices on your network [xoriin/NetMap](https://github.com/xoriin/NetMap) ☆`160`
 
 <a id="network--tools"></a>
@@ -1831,11 +1831,11 @@ Free software you run on your own server instead of a hosted service. This aweso
 ## Notes
 
 - Notes, captured quickly and kept on your server [usememos/memos](https://github.com/usememos/memos) ☆`65,123`
-- Notes app that syncs across your devices [laurent22/joplin](https://github.com/laurent22/joplin) ☆`57,617`
-- Notes encrypted on the client [streetwriters/notesnook](https://github.com/streetwriters/notesnook) ☆`15,064`
+- Notes app that syncs across your devices [laurent22/joplin](https://github.com/laurent22/joplin) ☆`57,640`
+- Notes encrypted on the client [streetwriters/notesnook](https://github.com/streetwriters/notesnook) ☆`15,071`
 - Card notes with an AI assistant [blinkospace/blinko](https://github.com/blinkospace/blinko) ☆`11,305`
 - Collaborative markdown notes in real time [hedgedoc/hedgedoc](https://github.com/hedgedoc/hedgedoc) ☆`7,625`
-- Notes client with end-to-end encryption [standardnotes/app](https://github.com/standardnotes/app) ☆`6,763`
+- Notes client with end-to-end encryption [standardnotes/app](https://github.com/standardnotes/app) ☆`6,764`
 - Markdown notes stored as files, with search and tags [dullage/flatnotes](https://github.com/dullage/flatnotes) ☆`3,298`
 - Checklists and notes, with optional encryption [fccview/jotty](https://github.com/fccview/jotty) ☆`2,073`
 - Markdown notes in vaults, also saved as files [brufdev/many-notes](https://github.com/brufdev/many-notes) ☆`1,104`
@@ -1856,7 +1856,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Spreadsheet backed by a relational database [gristlabs/grist-core](https://github.com/gristlabs/grist-core) ☆`12,208`
 - Collaborative office suite, encrypted end to end [cryptpad/cryptpad](https://github.com/cryptpad/cryptpad) ☆`8,143`
 - Editors for documents, spreadsheets, and slides [ONLYOFFICE/DocumentServer](https://github.com/ONLYOFFICE/DocumentServer) ☆`7,220`
-- Slide deck that is a single HTML file [nyblnet/bento](https://github.com/nyblnet/bento) ☆`5,774`
+- Slide deck that is a single HTML file [nyblnet/bento](https://github.com/nyblnet/bento) ☆`5,776`
 ## Credentials
 
 
@@ -1872,7 +1872,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Team password manager with folder access control [nilsteampassnet/TeamPass](https://github.com/nilsteampassnet/TeamPass) ☆`1,918`
 - Team password manager [passwordcockpit/passwordcockpit](https://github.com/passwordcockpit/passwordcockpit) ☆`138`
 - Shared credential manager [pinkpixel-dev/keyper](https://github.com/pinkpixel-dev/keyper) ☆`117`
-- Password manager you host yourself [Liso-Vault/liso](https://github.com/Liso-Vault/liso) ☆`106`
+- Password manager you host yourself [Liso-Vault/liso](https://github.com/Liso-Vault/liso) ☆`107`
 - Two-factor codes with zero-knowledge storage [SeaweedbrainCY/zero-totp](https://github.com/SeaweedbrainCY/zero-totp) ☆`26`
 
 <a id="credentials--secrets"></a>
@@ -1881,14 +1881,14 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Stores secrets, certificates, and access policies [Infisical/infisical](https://github.com/Infisical/infisical) ☆`34,190`
 - Stores and distributes secrets [openbao/openbao](https://github.com/openbao/openbao) ☆`9,657`
 - One-time links for passwords and files [pglombardo/PasswordPusher](https://github.com/pglombardo/PasswordPusher) ☆`3,278`
-- Shares a secret by link, once or until expiry [jhaals/yopass](https://github.com/jhaals/yopass) ☆`3,274`
-- Link that shows a secret once, then deletes it [onetimesecret/onetimesecret](https://github.com/onetimesecret/onetimesecret) ☆`3,012`
-- Loads secrets from files or secret stores into the environment [jdx/fnox](https://github.com/jdx/fnox) ☆`2,486`
-- Encrypts a secret in the browser and deletes it after one read [Luzifer/ots](https://github.com/Luzifer/ots) ☆`821`
+- Shares a secret by link, once or until expiry [jhaals/yopass](https://github.com/jhaals/yopass) ☆`3,277`
+- Link that shows a secret once, then deletes it [onetimesecret/onetimesecret](https://github.com/onetimesecret/onetimesecret) ☆`3,013`
+- Loads secrets from files or secret stores into the environment [jdx/fnox](https://github.com/jdx/fnox) ☆`2,494`
+- Encrypts a secret in the browser and deletes it after one read [Luzifer/ots](https://github.com/Luzifer/ots) ☆`822`
 - One-time secret messages stored in Vault [algolia/sup3rS3cretMes5age](https://github.com/algolia/sup3rS3cretMes5age) ☆`568`
-- Shares an encrypted secret once [AndrewPaglusch/FlashPaper](https://github.com/AndrewPaglusch/FlashPaper) ☆`530`
+- Shares an encrypted secret once [AndrewPaglusch/FlashPaper](https://github.com/AndrewPaglusch/FlashPaper) ☆`531`
 - Shares a secret without leaving it in the chat log [smallwat3r/shhh](https://github.com/smallwat3r/shhh) ☆`419`
-- One-time links for secrets and files [shingrus/1time.io](https://github.com/shingrus/1time.io) ☆`164`
+- One-time links for secrets and files [shingrus/1time.io](https://github.com/shingrus/1time.io) ☆`165`
 ## Pastebins
 
 - Pastebin where the server cannot read the text [PrivateBin/PrivateBin](https://github.com/PrivateBin/PrivateBin) ☆`8,808`
@@ -1910,11 +1910,11 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - Runs in-app, website, link, and email surveys [formbricks/formbricks](https://github.com/formbricks/formbricks) ☆`13,395`
 - Builds conversational forms, surveys, quizzes, and polls [heyform/heyform](https://github.com/heyform/heyform) ☆`9,113`
-- Polls to find a time that works for a group [lukevella/rallly](https://github.com/lukevella/rallly) ☆`5,408`
-- Collects feature requests and suggestions [getfider/fider](https://github.com/getfider/fider) ☆`4,684`
+- Polls to find a time that works for a group [lukevella/rallly](https://github.com/lukevella/rallly) ☆`5,410`
+- Collects feature requests and suggestions [getfider/fider](https://github.com/getfider/fider) ☆`4,686`
 - Form builder with logic, analytics, and embeds [OpnForm/OpnForm](https://github.com/OpnForm/OpnForm) ☆`4,069`
 - Surveys with skip logic, templates, and many languages [LimeSurvey/LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) ☆`3,821`
-- Questionnaires, exams, polls, and quizzes with analysis [didi/xiaoju-survey](https://github.com/didi/xiaoju-survey) ☆`3,809`
+- Questionnaires, exams, polls, and quizzes with analysis [didi/xiaoju-survey](https://github.com/didi/xiaoju-survey) ☆`3,808`
 - Polls, quizzes, Q&A, and captions on a slide deck [ClaperCo/Claper](https://github.com/ClaperCo/Claper) ☆`843`
 - Collects product feedback from users [clearflask/clearflask](https://github.com/clearflask/clearflask) ☆`455`
 - Polls on dates, times, and general questions [fsinfuhh/Bitpoll](https://github.com/fsinfuhh/Bitpoll) ☆`322`
@@ -1944,21 +1944,21 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Exposes a local service through a relay [fatedier/frp](https://github.com/fatedier/frp) ☆`111,170`
 - Implementation of the Tailscale control server [juanfont/headscale](https://github.com/juanfont/headscale) ☆`46,918`
 - WireGuard network with identity-based access [netbirdio/netbird](https://github.com/netbirdio/netbird) ☆`31,822`
-- Ansible scripts for a personal WireGuard and IPsec VPN [trailofbits/algo](https://github.com/trailofbits/algo) ☆`30,516`
-- Installer for an IPsec VPN server [hwdsl2/setup-ipsec-vpn](https://github.com/hwdsl2/setup-ipsec-vpn) ☆`29,273`
+- Ansible scripts for a personal WireGuard and IPsec VPN [trailofbits/algo](https://github.com/trailofbits/algo) ☆`30,523`
+- Installer for an IPsec VPN server [hwdsl2/setup-ipsec-vpn](https://github.com/hwdsl2/setup-ipsec-vpn) ☆`29,289`
 - WireGuard VPN with a web UI to manage clients [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy) ☆`27,771`
 - Role-based access to private apps over WireGuard [fosrl/pangolin](https://github.com/fosrl/pangolin) ☆`24,289`
 - Identity-based WireGuard access to private resources [firezone/firezone](https://github.com/firezone/firezone) ☆`9,223`
-- Zero-trust network for your services [openziti/ziti](https://github.com/openziti/ziti) ☆`4,548`
+- Zero-trust network for your services [openziti/ziti](https://github.com/openziti/ziti) ☆`4,552`
 - Panel for WireGuard and AmneziaWG [Azumi67/WG_Panel](https://github.com/Azumi67/WG_Panel) ☆`106`
 
 <a id="remote-access--desktop"></a>
 **Desktop**
 
-- Remote desktop you can host yourself [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) ☆`135,484`
-- Hosts a game stream for Moonlight clients [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) ☆`44,924`
-- Streams a shared browser or desktop over WebRTC [m1k1o/neko](https://github.com/m1k1o/neko) ☆`22,816`
-- Low-latency screen sharing over WebRTC [screego/server](https://github.com/screego/server) ☆`10,763`
+- Remote desktop you can host yourself [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) ☆`135,714`
+- Hosts a game stream for Moonlight clients [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) ☆`44,977`
+- Streams a shared browser or desktop over WebRTC [m1k1o/neko](https://github.com/m1k1o/neko) ☆`22,826`
+- Low-latency screen sharing over WebRTC [screego/server](https://github.com/screego/server) ☆`10,765`
 - Remote desktop, terminal, and files through an installed agent [Ylianst/MeshCentral](https://github.com/Ylianst/MeshCentral) ☆`7,914`
 - Server side of the Guacamole remote desktop gateway [apache/guacamole-server](https://github.com/apache/guacamole-server) ☆`4,081`
 - Screen sharing for remote pair programming [gethopp/hopp](https://github.com/gethopp/hopp) ☆`759`
@@ -1972,7 +1972,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Browser terminal over HTTP, with an SSH option [butlerx/wetty](https://github.com/butlerx/wetty) ☆`5,499`
 - SSH and Telnet client in the browser [nirui/sshwifty](https://github.com/nirui/sshwifty) ☆`3,135`
 - SSH access to machines behind NAT [shellhub-io/shellhub](https://github.com/shellhub-io/shellhub) ☆`2,269`
-- SSH manager that keeps commands, output, and file diffs [Priyanshu-1622/skiff](https://github.com/Priyanshu-1622/skiff) ☆`173`
+- SSH manager that keeps commands, output, and file diffs [Priyanshu-1622/skiff](https://github.com/Priyanshu-1622/skiff) ☆`172`
 - SSH gateway for standard clients, with OIDC and recording [engity-com/bifroest](https://github.com/engity-com/bifroest) ☆`102`
 - SSH bastion that records sessions [hectorm/cardea](https://github.com/hectorm/cardea) ☆`39`
 ## Search
@@ -1982,7 +1982,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 **Engines**
 
 - Search engine for full-text, semantic, and hybrid queries [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) ☆`60,228`
-- Vector database for search [qdrant/qdrant](https://github.com/qdrant/qdrant) ☆`36,048`
+- Vector database for search [qdrant/qdrant](https://github.com/qdrant/qdrant) ☆`36,061`
 - Search engine for text and vectors [typesense/typesense](https://github.com/typesense/typesense) ☆`27,246`
 - Search and observability suite for unstructured data [opensearch-project/OpenSearch](https://github.com/opensearch-project/OpenSearch) ☆`14,156`
 - Search database for text and vectors [manticoresoftware/manticoresearch](https://github.com/manticoresoftware/manticoresearch) ☆`12,121`
@@ -2005,15 +2005,15 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - Web application firewall for sites you host [chaitin/SafeLine](https://github.com/chaitin/SafeLine) ☆`23,635`
 - Web application firewall and reverse proxy on NGINX [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb) ☆`11,399`
-- Web application firewall engine [owasp-modsecurity/ModSecurity](https://github.com/owasp-modsecurity/ModSecurity) ☆`9,915`
+- Web application firewall engine [owasp-modsecurity/ModSecurity](https://github.com/owasp-modsecurity/ModSecurity) ☆`9,918`
 - Web application firewall with semantic and runtime checks [Safe3/uusec-waf](https://github.com/Safe3/uusec-waf) ☆`1,726`
 
 <a id="security--honeypots"></a>
 **Honeypots**
 
 - Multi-protocol honeypot that alerts when someone connects [thinkst/opencanary](https://github.com/thinkst/opencanary) ☆`3,196`
-- Deploys decoy services and records attacker actions [beelzebub-labs/beelzebub](https://github.com/beelzebub-labs/beelzebub) ☆`2,300`
-- Tripwires and decoys that alert on contact [andreicscs/HoneyWire](https://github.com/andreicscs/HoneyWire) ☆`121`
+- Deploys decoy services and records attacker actions [beelzebub-labs/beelzebub](https://github.com/beelzebub-labs/beelzebub) ☆`2,302`
+- Tripwires and decoys that alert on contact [andreicscs/HoneyWire](https://github.com/andreicscs/HoneyWire) ☆`122`
 
 <a id="security--detection"></a>
 **Detection**
@@ -2025,19 +2025,19 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Issues TLS and SSH certificates, and serves ACME [smallstep/certificates](https://github.com/smallstep/certificates) ☆`9,154`
 - Antivirus engine for trojans, viruses, and other malware [Cisco-Talos/clamav](https://github.com/Cisco-Talos/clamav) ☆`7,875`
 - Detects intrusions, blocks them, and monitors traffic [OISF/suricata](https://github.com/OISF/suricata) ☆`7,029`
-- Anonymous whistleblowing platform [globaleaks/globaleaks-whistleblowing-software](https://github.com/globaleaks/globaleaks-whistleblowing-software) ☆`1,537`
+- Anonymous whistleblowing platform [globaleaks/globaleaks-whistleblowing-software](https://github.com/globaleaks/globaleaks-whistleblowing-software) ☆`1,538`
 - Checks form fields against rules and blocks spam [mosparo/mosparo](https://github.com/mosparo/mosparo) ☆`320`
-- Threat feeds, AWS posture checks, and vulnerability tracking [fabriziosalmi/wildbox](https://github.com/fabriziosalmi/wildbox) ☆`133`
+- Threat feeds, AWS posture checks, and vulnerability tracking [fabriziosalmi/wildbox](https://github.com/fabriziosalmi/wildbox) ☆`134`
 ## Tasks
 
 
 <a id="tasks--personal"></a>
 **Personal**
 
-- To-do list, time tracker and daily planner [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) ☆`24,640`
+- To-do list, time tracker and daily planner [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) ☆`24,669`
 - Habit tracker styled as a role-playing game [HabitRPG/habitica](https://github.com/HabitRPG/habitica) ☆`14,374`
 - Task manager you install yourself [go-vikunja/vikunja](https://github.com/go-vikunja/vikunja) ☆`6,373`
-- Backend for notes, contacts, passwords, and records [Volmarg/personal-management-system](https://github.com/Volmarg/personal-management-system) ☆`4,207`
+- Backend for notes, contacts, passwords, and records [Volmarg/personal-management-system](https://github.com/Volmarg/personal-management-system) ☆`4,211`
 - Organizes tasks, notes, and projects [chrisvel/tududi](https://github.com/chrisvel/tududi) ☆`3,614`
 - Chores and recurring tasks for a household [donetick/donetick](https://github.com/donetick/donetick) ☆`2,830`
 - Habit tracker without a goals feature [daya0576/beaverhabits](https://github.com/daya0576/beaverhabits) ☆`1,875`
@@ -2057,30 +2057,30 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Boards for tasks, in the style of Trello [mattermost-community/focalboard](https://github.com/mattermost-community/focalboard) ☆`26,589`
 - Kanban board for a person or a team [wekan/wekan](https://github.com/wekan/wekan) ☆`21,190`
 - Kanban project management software [kanboard/kanboard](https://github.com/kanboard/kanboard) ☆`10,014`
-- Kanban board for issues and ideas [basecamp/fizzy](https://github.com/basecamp/fizzy) ☆`8,346`
+- Kanban board for issues and ideas [basecamp/fizzy](https://github.com/basecamp/fizzy) ☆`8,347`
 - Kanban boards with Trello import, labels, and comments [kanbn/kan](https://github.com/kanbn/kan) ☆`6,155`
 - Board of cards and lanes, stored as Markdown files [BaldissaraMatheus/Tasks.md](https://github.com/BaldissaraMatheus/Tasks.md) ☆`2,229`
-- Kanban boards for tasks [RARgames/4gaBoards](https://github.com/RARgames/4gaBoards) ☆`746`
+- Kanban boards for tasks [RARgames/4gaBoards](https://github.com/RARgames/4gaBoards) ☆`747`
 - Single-user kanban that imports Trello boards [Voldrix/Tellor](https://github.com/Voldrix/Tellor) ☆`16`
 ## Ticketing
 
 - Customer support inbox and live chat [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) ☆`41,534`
-- Helpdesk for support tickets [uvdesk/community-skeleton](https://github.com/uvdesk/community-skeleton) ☆`19,743`
-- IT asset management and helpdesk [glpi-project/glpi](https://github.com/glpi-project/glpi) ☆`6,754`
+- Helpdesk for support tickets [uvdesk/community-skeleton](https://github.com/uvdesk/community-skeleton) ☆`19,748`
+- IT asset management and helpdesk [glpi-project/glpi](https://github.com/glpi-project/glpi) ☆`6,760`
 - Helpdesk for email, chat, phone, and social media [zammad/zammad](https://github.com/zammad/zammad) ☆`6,204`
 - Email, live chat, and WhatsApp desk in one binary [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) ☆`5,336`
 - Shared inbox and help desk [freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout) ☆`4,719`
-- Tickets from email, phone, and web forms [osTicket/osTicket](https://github.com/osTicket/osTicket) ☆`4,028`
+- Tickets from email, phone, and web forms [osTicket/osTicket](https://github.com/osTicket/osTicket) ☆`4,029`
 - Ticket desk with automation for customer questions [frappe/helpdesk](https://github.com/frappe/helpdesk) ☆`3,550`
 - Issue and ticket tracking for a support team [bestpractical/rt](https://github.com/bestpractical/rt) ☆`1,179`
 - Tickets, assets, contracts, and billing for an IT shop [itflow-org/itflow](https://github.com/itflow-org/itflow) ☆`1,095`
-- Live chat and a shared inbox [useopendesk/opendesk](https://github.com/useopendesk/opendesk) ☆`537`
+- Live chat and a shared inbox [useopendesk/opendesk](https://github.com/useopendesk/opendesk) ☆`538`
 - Ticketing fork of OTRS, with a knowledge base [RotherOSS/otobo](https://github.com/RotherOSS/otobo) ☆`349`
 ## Time Tracking
 
-- Records what you do and keeps the time log [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch) ☆`20,083`
+- Records what you do and keeps the time log [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch) ☆`20,102`
 - Time tracking by project for freelancers and agencies [solidtime-io/solidtime](https://github.com/solidtime-io/solidtime) ☆`9,182`
-- Turns Mac screen activity into a timeline of the day [JerryZLiu/Dayflow](https://github.com/JerryZLiu/Dayflow) ☆`7,580`
+- Turns Mac screen activity into a timeline of the day [JerryZLiu/Dayflow](https://github.com/JerryZLiu/Dayflow) ☆`7,585`
 - Time tracking for teams and freelancers [kimai/kimai](https://github.com/kimai/kimai) ☆`5,217`
 - WakaTime-compatible backend for coding statistics [muety/wakapi](https://github.com/muety/wakapi) ☆`4,490`
 - Time tracker that uses tags instead of projects [almarklein/timetagger](https://github.com/almarklein/timetagger) ☆`1,822`
@@ -2096,7 +2096,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 - Shortens URLs on a domain you choose [getshlink/shlink](https://github.com/getshlink/shlink) ☆`5,480`
 - Shortens and organizes links [yourselfhosted/slash](https://github.com/yourselfhosted/slash) ☆`3,192`
 - Small URL shortener with no extra features [SinTan1729/chhoto-url](https://github.com/SinTan1729/chhoto-url) ☆`1,040`
-- Short links and QR codes whose target you can change [flyfish-dev/shortlink](https://github.com/flyfish-dev/shortlink) ☆`170`
+- Short links and QR codes whose target you can change [flyfish-dev/shortlink](https://github.com/flyfish-dev/shortlink) ☆`171`
 - URL shortener with little tracking [sjdonado/bit](https://github.com/sjdonado/bit) ☆`116`
 - Redirects domains and shortens URLs [re-Director/re-director](https://github.com/re-Director/re-director) ☆`50`
 ## Utilities
@@ -2115,7 +2115,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 **Converters**
 
 - Converts files across more than a thousand formats [C4illin/ConvertX](https://github.com/C4illin/ConvertX) ☆`19,884`
-- Compresses, converts, and transcribes PDFs and media files [snapotter-hq/SnapOtter](https://github.com/snapotter-hq/SnapOtter) ☆`3,107`
+- Compresses, converts, and transcribes PDFs and media files [snapotter-hq/SnapOtter](https://github.com/snapotter-hq/SnapOtter) ☆`3,105`
 - Converts and compresses images, video, audio, and documents [transmute-app/transmute](https://github.com/transmute-app/transmute) ☆`1,530`
 - Converts text between formats in the browser [recurser/string-is](https://github.com/recurser/string-is) ☆`308`
 
@@ -2124,11 +2124,11 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - Tools for developers and IT work, in the browser [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) ☆`41,502`
 - Encodes, decodes, and analyzes data in the browser [gchq/CyberChef](https://github.com/gchq/CyberChef) ☆`36,759`
-- Packs a Google font and its CSS for your server [majodev/google-webfonts-helper](https://github.com/majodev/google-webfonts-helper) ☆`13,099`
+- Packs a Google font and its CSS for your server [majodev/google-webfonts-helper](https://github.com/majodev/google-webfonts-helper) ☆`13,096`
 - Everyday tools that process files in the browser [iib0011/omni-tools](https://github.com/iib0011/omni-tools) ☆`10,909`
 - Hosts terminal recordings and live streams [asciinema/asciinema-server](https://github.com/asciinema/asciinema-server) ☆`2,511`
-- In-app tours, checklists, and surveys [usertour/usertour](https://github.com/usertour/usertour) ☆`2,346`
-- Syncs the clipboard across your devices [Sathvik-Rao/ClipCascade](https://github.com/Sathvik-Rao/ClipCascade) ☆`2,007`
+- In-app tours, checklists, and surveys [usertour/usertour](https://github.com/usertour/usertour) ☆`2,347`
+- Syncs the clipboard across your devices [Sathvik-Rao/ClipCascade](https://github.com/Sathvik-Rao/ClipCascade) ☆`2,008`
 - Printing system for Linux and other Unix-like systems [OpenPrinting/cups](https://github.com/OpenPrinting/cups) ☆`1,820`
 - Reads documents aloud, with highlighting [richardr1126/openreader](https://github.com/richardr1126/openreader) ☆`623`
 - Charts stars, commits, and issues for a repository [emanuelef/daily-stars-explorer](https://github.com/emanuelef/daily-stars-explorer) ☆`416`
@@ -2146,12 +2146,12 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 - NVR with realtime local object detection for IP cameras [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ☆`38,654`
 - Camera streaming server for many protocols [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) ☆`14,920`
-- Video platform for GB28181 and JT/T 808 cameras [648540858/wvp-GB28181-pro](https://github.com/648540858/wvp-GB28181-pro) ☆`7,476`
+- Video platform for GB28181 and JT/T 808 cameras [648540858/wvp-GB28181-pro](https://github.com/648540858/wvp-GB28181-pro) ☆`7,477`
 - Video surveillance for cameras [ZoneMinder/zoneminder](https://github.com/ZoneMinder/zoneminder) ☆`6,004`
 - Web interface for the motion surveillance daemon [motioneye-project/motioneye](https://github.com/motioneye-project/motioneye) ☆`4,740`
 - Local NVR with object detection and face recognition [roflcoopter/viseron](https://github.com/roflcoopter/viseron) ☆`3,754`
 - Local camera analysis: detection, faces, and re-identification [SharpAI/DeepCamera](https://github.com/SharpAI/DeepCamera) ☆`3,164`
-- Detection, tracking, and search for a security camera [roryclear/clearcam](https://github.com/roryclear/clearcam) ☆`3,000`
+- Detection, tracking, and search for a security camera [roryclear/clearcam](https://github.com/roryclear/clearcam) ☆`3,003`
 - Private Raspberry Pi camera with encrypted remote access [secluso/core](https://github.com/secluso/core) ☆`1,703`
 - Finds camera streams and writes a Frigate config [eduard256/Strix](https://github.com/eduard256/Strix) ☆`965`
 - Server for the Bluecherry surveillance system [bluecherrydvr/bluecherry-apps](https://github.com/bluecherrydvr/bluecherry-apps) ☆`277`
@@ -2166,10 +2166,10 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="web-servers--servers"></a>
 **Servers**
 
-- Web server that turns on TLS by default [caddyserver/caddy](https://github.com/caddyserver/caddy) ☆`80,143`
+- Web server that turns on TLS by default [caddyserver/caddy](https://github.com/caddyserver/caddy) ☆`80,168`
 - Web server, load balancer, reverse proxy, and cache [nginx/nginx](https://github.com/nginx/nginx) ☆`34,508`
 - Nginx-compatible web server and reverse proxy [alibaba/tengine](https://github.com/alibaba/tengine) ☆`13,461`
-- PHP application server built on Caddy [php/frankenphp](https://github.com/php/frankenphp) ☆`11,590`
+- PHP application server built on Caddy [php/frankenphp](https://github.com/php/frankenphp) ☆`11,588`
 - Web server with Lua, Markdown, and HTTP/2 [xyproto/algernon](https://github.com/xyproto/algernon) ☆`3,031`
 - Web server for static files [static-web-server/static-web-server](https://github.com/static-web-server/static-web-server) ☆`2,449`
 - Web server with request traces and automatic TLS [ferronweb/ferron](https://github.com/ferronweb/ferron) ☆`2,262`
@@ -2177,24 +2177,24 @@ Free software you run on your own server instead of a hosted service. This aweso
 <a id="web-servers--reverse-proxies"></a>
 **Reverse Proxies**
 
-- HTTP reverse proxy and load balancer that configures itself [traefik/traefik](https://github.com/traefik/traefik) ☆`65,971`
+- HTTP reverse proxy and load balancer that configures itself [traefik/traefik](https://github.com/traefik/traefik) ☆`65,987`
 - Web UI for Nginx proxy hosts and certificates [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) ☆`35,054`
-- Nginx reverse proxy that follows Docker containers [nginx-proxy/nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) ☆`19,957`
+- Nginx reverse proxy that follows Docker containers [nginx-proxy/nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) ☆`19,960`
 - Reverse proxy and forwarding tool [tobychui/zoraxy](https://github.com/tobychui/zoraxy) ☆`5,616`
 - Identity-aware reverse proxy without a VPN client [pomerium/pomerium](https://github.com/pomerium/pomerium) ☆`5,144`
 - Reverse proxy that discovers containers and wakes them [yusing/godoxy](https://github.com/yusing/godoxy) ☆`4,225`
 - Nginx reverse proxy with certificates, PHP, and fail2ban [linuxserver/docker-swag](https://github.com/linuxserver/docker-swag) ☆`3,771`
+- Reverse proxy that wakes a host [darksworm/doormouse](https://github.com/darksworm/doormouse) ☆`162`
 - Reverse proxy with Telegram and SSH login [Jipok/Jauth](https://github.com/Jipok/Jauth) ☆`187`
-- Reverse proxy that wakes a host [darksworm/doormouse](https://github.com/darksworm/doormouse) ☆`161`
 - DNS and proxy routes from Docker labels [mostafa-wahied/autoxpose](https://github.com/mostafa-wahied/autoxpose) ☆`157`
 
 <a id="web-servers--forward-proxies"></a>
 **Forward Proxies**
 
-- Panel for Xray proxy inbounds [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) ☆`51,689`
-- Interactive proxy that intercepts HTTP and WebSockets [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) ☆`47,664`
-- Security tunnel for HTTP and SOCKS, now in maintenance [ginuerzh/gost](https://github.com/ginuerzh/gost) ☆`18,298`
-- HTTP, HTTPS, and SOCKS proxy, forward or reverse [snail007/goproxy](https://github.com/snail007/goproxy) ☆`17,166`
+- Panel for Xray proxy inbounds [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) ☆`51,735`
+- Interactive proxy that intercepts HTTP and WebSockets [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) ☆`47,689`
+- Security tunnel for HTTP and SOCKS, now in maintenance [ginuerzh/gost](https://github.com/ginuerzh/gost) ☆`18,300`
+- HTTP, HTTPS, and SOCKS proxy, forward or reverse [snail007/goproxy](https://github.com/snail007/goproxy) ☆`17,167`
 - Proxy that solves Cloudflare and DDoS-GUARD checks [FlareSolverr/FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) ☆`16,495`
 - Shadowsocks proxy with an API for access keys [OutlineFoundation/outline-server](https://github.com/OutlineFoundation/outline-server) ☆`6,265`
 - Small HTTP and HTTPS proxy [tinyproxy/tinyproxy](https://github.com/tinyproxy/tinyproxy) ☆`6,105`
@@ -2216,106 +2216,106 @@ Free software you run on your own server instead of a hosted service. This aweso
 
 > The most starred projects in this list, sorted by GitHub stars.
 
-1. Command-line downloader for audio and video from many sites [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) ☆`215,669`
-1. Runs open models on your machine or in the cloud [ollama/ollama](https://github.com/ollama/ollama) ☆`190,220`
-1. Generates and edits Stable Diffusion images [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ☆`165,436`
-1. Visual builder for AI agents and workflows [langflow-ai/langflow](https://github.com/langflow-ai/langflow) ☆`157,313`
-1. Node editor for image and video generation [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) ☆`151,395`
-1. Virtual whiteboard for sketching hand-drawn like diagrams [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) ☆`137,514`
-1. Remote desktop you can host yourself [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) ☆`135,484`
+1. Command-line downloader for audio and video from many sites [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) ☆`215,943`
+1. Runs open models on your machine or in the cloud [ollama/ollama](https://github.com/ollama/ollama) ☆`190,348`
+1. Generates and edits Stable Diffusion images [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ☆`165,431`
+1. Visual builder for AI agents and workflows [langflow-ai/langflow](https://github.com/langflow-ai/langflow) ☆`157,343`
+1. Node editor for image and video generation [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) ☆`151,553`
+1. Virtual whiteboard for sketching hand-drawn like diagrams [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) ☆`137,571`
+1. Remote desktop you can host yourself [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) ☆`135,714`
 1. Photo and video library [immich-app/immich](https://github.com/immich-app/immich) ☆`121,583`
-1. Postgres database with auth, storage, and APIs [supabase/supabase](https://github.com/supabase/supabase) ☆`116,023`
+1. Postgres database with auth, storage, and APIs [supabase/supabase](https://github.com/supabase/supabase) ☆`116,067`
 1. Exposes a local service through a relay [fatedier/frp](https://github.com/fatedier/frp) ☆`111,170`
-1. Edits, signs, redacts, and converts PDFs [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) ☆`98,979`
-1. High-throughput and memory-efficient inference and serving engine [vllm-project/vllm](https://github.com/vllm-project/vllm) ☆`98,929`
+1. Edits, signs, redacts, and converts PDFs [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) ☆`99,053`
+1. High-throughput and memory-efficient inference and serving engine [vllm-project/vllm](https://github.com/vllm-project/vllm) ☆`99,007`
+1. Retrieval-augmented generation over your documents [infiniflow/ragflow](https://github.com/infiniflow/ragflow) ☆`95,634`
 1. Checks uptime of sites and services, with a status page [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) ☆`95,620`
-1. Retrieval-augmented generation over your documents [infiniflow/ragflow](https://github.com/infiniflow/ragflow) ☆`95,587`
 1. Home automation that runs in your house [home-assistant/core](https://github.com/home-assistant/core) ☆`92,912`
-1. Syncs files continuously between two or more computers [syncthing/syncthing](https://github.com/syncthing/syncthing) ☆`91,748`
+1. Syncs files continuously between two or more computers [syncthing/syncthing](https://github.com/syncthing/syncthing) ☆`91,781`
 1. Live metrics, logs, and traces from your machines [netdata/netdata](https://github.com/netdata/netdata) ☆`81,927`
-1. API client that runs in the browser [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) ☆`81,108`
-1. Workspace for notes, wikis, and projects [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) ☆`80,459`
-1. Web server that turns on TLS by default [caddyserver/caddy](https://github.com/caddyserver/caddy) ☆`80,143`
-1. VS Code in the browser [coder/code-server](https://github.com/coder/code-server) ☆`80,089`
+1. API client that runs in the browser [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) ☆`81,118`
+1. Workspace for notes, wikis, and projects [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) ☆`80,515`
+1. Web server that turns on TLS by default [caddyserver/caddy](https://github.com/caddyserver/caddy) ☆`80,168`
+1. VS Code in the browser [coder/code-server](https://github.com/coder/code-server) ☆`80,096`
 1. Dashboards and alerts for metrics you already store [grafana/grafana](https://github.com/grafana/grafana) ☆`78,567`
-1. Explores data and builds charts [apache/superset](https://github.com/apache/superset) ☆`75,960`
-1. Headless CMS with an API for your content [strapi/strapi](https://github.com/strapi/strapi) ☆`73,631`
+1. Explores data and builds charts [apache/superset](https://github.com/apache/superset) ☆`75,985`
+1. Headless CMS with an API for your content [strapi/strapi](https://github.com/strapi/strapi) ☆`73,628`
 1. HTML slides you write and present in the browser [hakimel/reveal.js](https://github.com/hakimel/reveal.js) ☆`72,778`
 1. Server compatible with Bitwarden clients [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) ☆`72,714`
-1. Chat with your documents, for several users [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) ☆`69,292`
-1. Collects metrics on a schedule and alerts on rules [prometheus/prometheus](https://github.com/prometheus/prometheus) ☆`68,381`
-1. Platform for deploying apps on your own servers [coollabsio/coolify](https://github.com/coollabsio/coolify) ☆`68,357`
-1. HTTP reverse proxy and load balancer that configures itself [traefik/traefik](https://github.com/traefik/traefik) ☆`65,971`
+1. Chat with your documents, for several users [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) ☆`69,326`
+1. Platform for deploying apps on your own servers [coollabsio/coolify](https://github.com/coollabsio/coolify) ☆`68,399`
+1. Collects metrics on a schedule and alerts on rules [prometheus/prometheus](https://github.com/prometheus/prometheus) ☆`68,391`
+1. HTTP reverse proxy and load balancer that configures itself [traefik/traefik](https://github.com/traefik/traefik) ☆`65,987`
 1. Notes, captured quickly and kept on your server [usememos/memos](https://github.com/usememos/memos) ☆`65,123`
-1. Issue tracker for a software team [makeplane/plane](https://github.com/makeplane/plane) ☆`64,297`
-1. Design and prototype tool for product teams [penpot/penpot](https://github.com/penpot/penpot) ☆`63,526`
-1. DNS sinkhole that blocks ads for the whole network [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) ☆`62,789`
-1. CRM you build and version with your stack [twentyhq/twenty](https://github.com/twentyhq/twenty) ☆`62,311`
-1. Streams your media library to players and apps [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) ☆`60,536`
+1. Issue tracker for a software team [makeplane/plane](https://github.com/makeplane/plane) ☆`64,338`
+1. Design and prototype tool for product teams [penpot/penpot](https://github.com/penpot/penpot) ☆`63,563`
+1. DNS sinkhole that blocks ads for the whole network [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) ☆`62,799`
+1. CRM you build and version with your stack [twentyhq/twenty](https://github.com/twentyhq/twenty) ☆`62,341`
+1. Streams your media library to players and apps [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) ☆`60,574`
 1. Search engine for full-text, semantic, and hybrid queries [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) ☆`60,228`
-1. Git hosting on your own server [go-gitea/gitea](https://github.com/go-gitea/gitea) ☆`59,653`
-1. Backend for auth, databases, and storage [appwrite/appwrite](https://github.com/appwrite/appwrite) ☆`58,952`
-1. Notes app that syncs across your devices [laurent22/joplin](https://github.com/laurent22/joplin) ☆`57,617`
+1. Git hosting on your own server [go-gitea/gitea](https://github.com/go-gitea/gitea) ☆`59,666`
+1. Backend for auth, databases, and storage [appwrite/appwrite](https://github.com/appwrite/appwrite) ☆`58,988`
+1. Notes app that syncs across your devices [laurent22/joplin](https://github.com/laurent22/joplin) ☆`57,640`
 1. Suite of business apps for CRM, warehouse, and HR [odoo/odoo](https://github.com/odoo/odoo) ☆`56,520`
 1. Publishing platform for memberships and subscriptions [TryGhost/Ghost](https://github.com/TryGhost/Ghost) ☆`56,051`
-1. API gateway for LLM providers [QuantumNous/new-api](https://github.com/QuantumNous/new-api) ☆`53,540`
-1. Panel for Xray proxy inbounds [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) ☆`51,689`
-1. Ask questions about company data and chart the answers [metabase/metabase](https://github.com/metabase/metabase) ☆`50,966`
-1. Community Cal.com for personal scheduling, not production [calcom/cal.diy](https://github.com/calcom/cal.diy) ☆`50,891`
-1. OpenAI-compatible API for models on your hardware [mudler/LocalAI](https://github.com/mudler/LocalAI) ☆`50,890`
-1. Create agents that monitor and act on your behalf [huginn/huginn](https://github.com/huginn/huginn) ☆`50,784`
-1. Federated microblog for text, photos, and video [mastodon/mastodon](https://github.com/mastodon/mastodon) ☆`50,669`
-1. Turns scans into a searchable document archive [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) ☆`49,358`
-1. Low-code platform for enterprise apps [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) ☆`48,796`
-1. Chat UI for many models, with agents and tools [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`48,244`
-1. Community forum with real-time discussion [discourse/discourse](https://github.com/discourse/discourse) ☆`48,198`
+1. API gateway for LLM providers [QuantumNous/new-api](https://github.com/QuantumNous/new-api) ☆`53,615`
+1. Panel for Xray proxy inbounds [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) ☆`51,735`
+1. Ask questions about company data and chart the answers [metabase/metabase](https://github.com/metabase/metabase) ☆`50,978`
+1. Community Cal.com for personal scheduling, not production [calcom/cal.diy](https://github.com/calcom/cal.diy) ☆`50,916`
+1. OpenAI-compatible API for models on your hardware [mudler/LocalAI](https://github.com/mudler/LocalAI) ☆`50,910`
+1. Create agents that monitor and act on your behalf [huginn/huginn](https://github.com/huginn/huginn) ☆`50,789`
+1. Federated microblog for text, photos, and video [mastodon/mastodon](https://github.com/mastodon/mastodon) ☆`50,679`
+1. Turns scans into a searchable document archive [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) ☆`49,393`
+1. Low-code platform for enterprise apps [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) ☆`48,804`
+1. Chat UI for many models, with agents and tools [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) ☆`48,275`
+1. Community forum with real-time discussion [discourse/discourse](https://github.com/discourse/discourse) ☆`48,202`
 1. Git service you run from one binary [gogs/gogs](https://github.com/gogs/gogs) ☆`48,051`
 1. Downloads a public file from a pasted link [imputnet/cobalt](https://github.com/imputnet/cobalt) ☆`47,993`
-1. Schedules and monitors data pipelines [apache/airflow](https://github.com/apache/airflow) ☆`47,949`
-1. Desktop app for local language models, with an API [oobabooga/textgen](https://github.com/oobabooga/textgen) ☆`47,763`
+1. Schedules and monitors data pipelines [apache/airflow](https://github.com/apache/airflow) ☆`47,958`
+1. Desktop app for local language models, with an API [oobabooga/textgen](https://github.com/oobabooga/textgen) ☆`47,766`
 1. Knowledge workspace for notes and documents [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) ☆`47,715`
-1. Aggregates many sources and serves them as RSS [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) ☆`47,691`
-1. Interactive proxy that intercepts HTTP and WebSockets [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) ☆`47,664`
-1. File server with resumable uploads and WebDAV [9001/copyparty](https://github.com/9001/copyparty) ☆`47,647`
+1. Aggregates many sources and serves them as RSS [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) ☆`47,701`
+1. Interactive proxy that intercepts HTTP and WebSockets [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) ☆`47,689`
+1. File server with resumable uploads and WebDAV [9001/copyparty](https://github.com/9001/copyparty) ☆`47,656`
 1. Implementation of the Tailscale control server [juanfont/headscale](https://github.com/juanfont/headscale) ☆`46,918`
 1. Routes each payment to one of many processors [juspay/hyperswitch](https://github.com/juspay/hyperswitch) ☆`46,910`
 1. Resumes, cover letters, and job applications [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) ☆`46,648`
-1. Team chat with voice calls and federation [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) ☆`46,592`
-1. Next.js CMS that installs inside your app [payloadcms/payload](https://github.com/payloadcms/payload) ☆`46,286`
-1. Hosts a game stream for Moonlight clients [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) ☆`44,924`
-1. API gateway for HTTP, LLM, and MCP traffic [Kong/kong](https://github.com/Kong/kong) ☆`44,494`
-1. Keeps files, apps, and games in the browser [HeyPuter/puter](https://github.com/HeyPuter/puter) ☆`44,387`
-1. Schedules social posts and shows analytics [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) ☆`43,865`
-1. BitTorrent client in Qt [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) ☆`42,727`
+1. Team chat with voice calls and federation [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) ☆`46,618`
+1. Next.js CMS that installs inside your app [payloadcms/payload](https://github.com/payloadcms/payload) ☆`46,299`
+1. Hosts a game stream for Moonlight clients [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) ☆`44,977`
+1. API gateway for HTTP, LLM, and MCP traffic [Kong/kong](https://github.com/Kong/kong) ☆`44,500`
+1. Keeps files, apps, and games in the browser [HeyPuter/puter](https://github.com/HeyPuter/puter) ☆`44,392`
+1. Schedules social posts and shows analytics [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) ☆`43,953`
+1. BitTorrent client in Qt [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) ☆`42,768`
 1. Invoices, stock, and people in one system [frappe/erpnext](https://github.com/frappe/erpnext) ☆`42,199`
-1. Collects analytics, errors, and session replays [PostHog/posthog](https://github.com/PostHog/posthog) ☆`41,591`
+1. Collects analytics, errors, and session replays [PostHog/posthog](https://github.com/PostHog/posthog) ☆`41,601`
 1. Customer support inbox and live chat [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) ☆`41,534`
 1. Tools for developers and IT work, in the browser [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) ☆`41,502`
-1. Builds internal tools and admin panels [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) ☆`41,386`
-1. Builds admin panels and internal tools [appsmithorg/appsmith](https://github.com/appsmithorg/appsmith) ☆`41,378`
-1. Web analytics without cookies [umami-software/umami](https://github.com/umami-software/umami) ☆`40,838`
-1. Site builder for blogs, docs, and shops [halo-dev/halo](https://github.com/halo-dev/halo) ☆`40,701`
+1. Builds internal tools and admin panels [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) ☆`41,390`
+1. Builds admin panels and internal tools [appsmithorg/appsmith](https://github.com/appsmithorg/appsmith) ☆`41,384`
+1. Web analytics without cookies [umami-software/umami](https://github.com/umami-software/umami) ☆`40,862`
+1. Site builder for blogs, docs, and shops [halo-dev/halo](https://github.com/halo-dev/halo) ☆`40,713`
 1. Metasearch that aggregates other search engines [searxng/searxng](https://github.com/searxng/searxng) ☆`40,570`
 1. Organizes photos and videos, and tags them for search [photoprism/photoprism](https://github.com/photoprism/photoprism) ☆`40,551`
+1. Sends product and agent messages to many channels [novuhq/novu](https://github.com/novuhq/novu) ☆`40,523`
 1. Database diagram editor and SQL generator [drawdb-io/drawdb](https://github.com/drawdb-io/drawdb) ☆`40,518`
-1. Sends product and agent messages to many channels [novuhq/novu](https://github.com/novuhq/novu) ☆`40,517`
-1. Team chat for an organization [mattermost/mattermost](https://github.com/mattermost/mattermost) ☆`39,857`
+1. Team chat for an organization [mattermost/mattermost](https://github.com/mattermost/mattermost) ☆`39,868`
 1. Hierarchical notes for a large personal knowledge base [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) ☆`39,507`
-1. DNS server that blocks ads and trackers network-wide [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) ☆`39,338`
-1. Git hosting, CI, and development environments [harness/harness](https://github.com/harness/harness) ☆`39,096`
-1. Deploys applications, databases, and servers [Dokploy/dokploy](https://github.com/Dokploy/dokploy) ☆`39,095`
-1. Container UI for Docker, Swarm, Podman, and Kubernetes [portainer/portainer](https://github.com/portainer/portainer) ☆`38,999`
-1. Knowledge base and chat UI for local models [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) ☆`38,721`
-1. Dashboard that gathers your feeds in one place [glanceapp/glance](https://github.com/glanceapp/glance) ☆`38,676`
-1. Traces and evaluates LLM applications [langfuse/langfuse](https://github.com/langfuse/langfuse) ☆`38,675`
+1. DNS server that blocks ads and trackers network-wide [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) ☆`39,352`
+1. Git hosting, CI, and development environments [harness/harness](https://github.com/harness/harness) ☆`39,110`
+1. Deploys applications, databases, and servers [Dokploy/dokploy](https://github.com/Dokploy/dokploy) ☆`39,105`
+1. Container UI for Docker, Swarm, Podman, and Kubernetes [portainer/portainer](https://github.com/portainer/portainer) ☆`39,007`
+1. Traces and evaluates LLM applications [langfuse/langfuse](https://github.com/langfuse/langfuse) ☆`38,734`
+1. Knowledge base and chat UI for local models [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) ☆`38,719`
+1. Dashboard that gathers your feeds in one place [glanceapp/glance](https://github.com/glanceapp/glance) ☆`38,692`
 1. NVR with realtime local object detection for IP cameras [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ☆`38,654`
-1. Answers from the web on your hardware and cites sources [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) ☆`38,547`
-1. Answers from your documents and the web, and runs agents [khoj-ai/khoj](https://github.com/khoj-ai/khoj) ☆`38,451`
+1. Answers from the web on your hardware and cites sources [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) ☆`38,559`
+1. Answers from your documents and the web, and runs agents [khoj-ai/khoj](https://github.com/khoj-ai/khoj) ☆`38,462`
 1. Identity and access management for applications [keycloak/keycloak](https://github.com/keycloak/keycloak) ☆`38,398`
-1. Fast, secure, efficient backup program [restic/restic](https://github.com/restic/restic) ☆`37,881`
-1. Dashboard for apps on a home server [IceWhaleTech/CasaOS](https://github.com/IceWhaleTech/CasaOS) ☆`37,873`
-1. Stores and syncs files, contacts, and calendars [nextcloud/server](https://github.com/nextcloud/server) ☆`37,870`
-1. Commerce platform you can extend [medusajs/medusa](https://github.com/medusajs/medusa) ☆`37,732`
+1. Fast, secure, efficient backup program [restic/restic](https://github.com/restic/restic) ☆`37,914`
+1. Stores and syncs files, contacts, and calendars [nextcloud/server](https://github.com/nextcloud/server) ☆`37,879`
+1. Dashboard for apps on a home server [IceWhaleTech/CasaOS](https://github.com/IceWhaleTech/CasaOS) ☆`37,874`
+1. Commerce platform you can extend [medusajs/medusa](https://github.com/medusajs/medusa) ☆`37,740`
 
 
 ---
@@ -2333,7 +2333,7 @@ Free software you run on your own server instead of a hosted service. This aweso
 1. Stores and returns the locations of your devices [onloc-app/onloc-api](https://github.com/onloc-app/onloc-api) ☆`11`
 1. Publishes lists of items for a person or a team [jeffrpowell/listaway](https://github.com/jeffrpowell/listaway) ☆`11`
 1. Collects HTTP requests so you can inspect them [jesusnoseq/request-inbox](https://github.com/jesusnoseq/request-inbox) ☆`6`
-1. Data catalog that runs from static files [datannur/datannur](https://github.com/datannur/datannur) ☆`4`
+1. Data catalog that runs from static files [datannur/datannur](https://github.com/datannur/datannur) ☆`5`
 1. Ingests data and serves hybrid search over one API [amgix/amgix-server](https://github.com/amgix/amgix-server) ☆`12`
 
 
