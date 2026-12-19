@@ -1858,6 +1858,8 @@ categories:
             description: "Laboratory information system for clinics"
           - url: https://github.com/openemr/openemr
             description: "Electronic health records, scheduling, and billing"
+          - url: https://github.com/thetahealth/mirobody
+            description: "Self-hosted health record from labs and wearables"
       - name: Wellness
         repos:
           - url: https://github.com/babybuddy/babybuddy
@@ -1878,6 +1880,14 @@ categories:
             description: "Menstrual cycle tracker"
           - url: https://github.com/TraceApps/lifttrace
             description: "Workout log for weightlifting"
+          - url: https://github.com/the-momentum/open-wearables
+            description: "Unifies wearable health data behind one API"
+          - url: https://github.com/soma-intelligence/open-health-sync
+            description: "Self-hosted aggregator for health platforms"
+          - url: https://github.com/DuarteSantos8/openGym
+            description: "Self-hosted gym and body-weight tracker"
+          - url: https://github.com/irvinlim/apple-health-ingester
+            description: "Stores Health Auto Export uploads in files or InfluxDB"
   - name: Home Automation
     repos:
       - url: https://github.com/arendst/Tasmota
