@@ -43,6 +43,8 @@ categories:
             description: "Kubernetes operator for models on NVIDIA, AMD, and Apple Silicon"
           - url: https://github.com/mnfst/llm-gateway
             description: "Sends each request to the right model through one API"
+          - url: https://github.com/ai-dashboad/ai-panel
+            description: "Routes LLM requests across upstream keys with failover and billing"
           - url: https://github.com/av/harbor
             description: "CLI that starts a local stack of LLM tools"
           - url: https://github.com/lutzroeder/netron
