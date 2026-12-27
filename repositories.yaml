@@ -1233,6 +1233,8 @@ categories:
             description: "Hosts webhooks, APIs, and scheduled scripts"
           - url: https://github.com/QuantumNous/new-api
             description: "API gateway for LLM providers"
+          - url: https://github.com/logicplanes/kaeso
+            description: "AI gateway for OpenAI, Anthropic, Gemini, and ElevenLabs SDKs"
           - url: https://github.com/apache/apisix
             description: "API gateway with dynamic routing and plugins"
           - url: https://github.com/songquanpeng/one-api
